@@ -2231,41 +2231,41 @@
     "GBP/USD|2026-11-25T13:30:00Z|Prelim GDP q/q"
   ],
   "news": [],
-  "updated": "2026-11-29T01:30:27Z",
+  "updated": "2026-11-29T02:30:27Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.0942,
+      "price": 1.0944,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 43.7,
-      "adx": 28.4,
-      "atr_pips": 18.8,
+      "rsi": 49.7,
+      "adx": 29.5,
+      "atr_pips": 19.0,
       "high_48h": 1.09847,
       "low_48h": 1.09288
     },
     {
       "pair": "GBP/USD",
-      "price": 1.31006,
+      "price": 1.30997,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 43.2,
-      "adx": 8.1,
-      "atr_pips": 4.8,
+      "rsi": 46.9,
+      "adx": 7.8,
+      "atr_pips": 4.6,
       "high_48h": 1.31365,
       "low_48h": 1.30904
     },
     {
       "pair": "USD/JPY",
-      "price": 159.565,
+      "price": 159.561,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 56.4,
-      "adx": 24.6,
-      "atr_pips": 5.3,
+      "rsi": 54.8,
+      "adx": 23.7,
+      "atr_pips": 5.1,
       "high_48h": 159.618,
       "low_48h": 159.141
     },
@@ -2275,14 +2275,14 @@
       "trend_1h": "up",
       "trend_4h": "flat",
       "trend_daily": "down",
-      "rsi": 60.5,
+      "rsi": 60.6,
       "adx": 18.7,
-      "atr_pips": 22.9,
+      "atr_pips": 21.4,
       "high_48h": 3684.87,
-      "low_48h": 3556.04
+      "low_48h": 3590.31
     }
   ],
-  "snapshot_time": "2026-11-29T01:30:27Z",
+  "snapshot_time": "2026-11-29T02:30:27Z",
   "news_log": [
     {
       "time": "2026-11-10T13:30:00Z",
