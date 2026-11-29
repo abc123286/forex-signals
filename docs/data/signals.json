@@ -2232,14 +2232,6 @@
   ],
   "news": [
     {
-      "time": "2026-11-29T10:15:00Z",
-      "currency": "All",
-      "impact": "Medium",
-      "title": "OPEC-JMMC Meetings",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-11-29T11:15:00Z",
       "currency": "All",
       "impact": "Medium",
@@ -2424,7 +2416,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-11-29T11:30:27Z",
+  "updated": "2026-11-29T12:20:19Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
