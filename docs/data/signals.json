@@ -2230,8 +2230,201 @@
     "GBP/USD|2026-11-25T13:30:00Z|Core PCE Price Index m/m",
     "GBP/USD|2026-11-25T13:30:00Z|Prelim GDP q/q"
   ],
-  "news": [],
-  "updated": "2026-11-29T05:30:37Z",
+  "news": [
+    {
+      "time": "2026-11-29T10:15:00Z",
+      "currency": "All",
+      "impact": "Medium",
+      "title": "OPEC-JMMC Meetings",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-11-29T11:15:00Z",
+      "currency": "All",
+      "impact": "Medium",
+      "title": "OPEC Meetings",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-11-30T01:05:00Z",
+      "currency": "JPY",
+      "impact": "High",
+      "title": "BOJ Gov Ueda Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-11-30T07:29:00Z",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "German Prelim CPI m/m",
+      "forecast": "-0.3%",
+      "previous": "-0.2%"
+    },
+    {
+      "time": "2026-11-30T13:30:00Z",
+      "currency": "CAD",
+      "impact": "High",
+      "title": "GDP m/m",
+      "forecast": "-0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "time": "2026-11-30T14:30:00Z",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-11-30T16:30:00Z",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-12-01T08:15:00Z",
+      "currency": "AUD",
+      "impact": "High",
+      "title": "RBA Gov Bullock Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-12-01T10:00:00Z",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "Core CPI Flash Estimate y/y",
+      "forecast": "2.6%",
+      "previous": "2.5%"
+    },
+    {
+      "time": "2026-12-01T10:00:00Z",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "CPI Flash Estimate y/y",
+      "forecast": "3.8%",
+      "previous": "4.0%"
+    },
+    {
+      "time": "2026-12-01T15:00:00Z",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "ISM Manufacturing PMI",
+      "forecast": "55.2",
+      "previous": "55.5"
+    },
+    {
+      "time": "2026-12-01T15:00:00Z",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "JOLTS Job Openings",
+      "forecast": "7.49M",
+      "previous": "7.52M"
+    },
+    {
+      "time": "2026-12-02T00:30:00Z",
+      "currency": "AUD",
+      "impact": "High",
+      "title": "GDP q/q",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "time": "2026-12-02T07:30:00Z",
+      "currency": "CHF",
+      "impact": "High",
+      "title": "CPI m/m",
+      "forecast": "-0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "time": "2026-12-02T08:40:00Z",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-12-03T09:00:00Z",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-12-03T15:00:00Z",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "ISM Services PMI",
+      "forecast": "54.6",
+      "previous": "54.5"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "CAD",
+      "impact": "High",
+      "title": "Employment Change",
+      "forecast": "20.3K",
+      "previous": "-4.7K"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "CAD",
+      "impact": "High",
+      "title": "Unemployment Rate",
+      "forecast": "6.7%",
+      "previous": "6.7%"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Average Hourly Earnings m/m",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Non-Farm Employment Change",
+      "forecast": "92K",
+      "previous": "165K"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Unemployment Rate",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "time": "2026-12-04T15:00:00Z",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Prelim UoM Consumer Sentiment",
+      "forecast": "53.1",
+      "previous": "51.0"
+    },
+    {
+      "time": "2026-12-04T15:00:00Z",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Prelim UoM Inflation Expectations",
+      "forecast": "",
+      "previous": "4.3%"
+    }
+  ],
+  "updated": "2026-11-29T05:50:18Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -2403,6 +2596,56 @@
       "time": "2026-11-25T13:30:00Z",
       "currency": "USD",
       "title": "Prelim GDP q/q"
+    },
+    {
+      "time": "2026-11-30T01:05:00Z",
+      "currency": "JPY",
+      "title": "BOJ Gov Ueda Speaks"
+    },
+    {
+      "time": "2026-11-30T13:30:00Z",
+      "currency": "CAD",
+      "title": "GDP m/m"
+    },
+    {
+      "time": "2026-12-01T08:15:00Z",
+      "currency": "AUD",
+      "title": "RBA Gov Bullock Speaks"
+    },
+    {
+      "time": "2026-12-02T00:30:00Z",
+      "currency": "AUD",
+      "title": "GDP q/q"
+    },
+    {
+      "time": "2026-12-02T07:30:00Z",
+      "currency": "CHF",
+      "title": "CPI m/m"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "CAD",
+      "title": "Employment Change"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "CAD",
+      "title": "Unemployment Rate"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "USD",
+      "title": "Average Hourly Earnings m/m"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "USD",
+      "title": "Non-Farm Employment Change"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "USD",
+      "title": "Unemployment Rate"
     }
   ],
   "skipped_setups": {}
