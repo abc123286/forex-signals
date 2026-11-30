@@ -2172,12 +2172,34 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
       "created": "2026-11-26T00:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-11-30T13:00:00Z",
+      "exit_price": 1.30548,
       "price_at_alert": 1.31114,
       "alerted_at": "2026-11-26T00:00:38Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "Reached TP in about 110h.",
+          "It went against you first (-25.1 pips, 0.89R of the way to SL) before turning: a narrow escape.",
+          "The 4-hour trend supported it."
+        ],
+        "hours": 110,
+        "mfe_r": 2.2,
+        "mae_r": 0.89,
+        "mfe_pips": 62.3,
+        "mae_pips": 25.1,
+        "spread_only": false,
+        "tags": {
+          "news_during": false,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "low-XAUUSD-202611271600",
@@ -2542,7 +2564,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-11-30T12:30:42Z",
+  "updated": "2026-11-30T13:10:24Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
