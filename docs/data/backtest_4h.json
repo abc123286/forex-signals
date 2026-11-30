@@ -31,6 +31,7 @@
   "notes": [
     "Typical broker spreads are included. Commissions and slippage are not, so real results may be slightly worse.",
     "The Forex Factory news filter is not included (no free history of past news).",
+    "Fake price quotes sent while the market is closed (weekends) are removed.",
     "Past results do not guarantee future results."
   ],
   "profiles": {

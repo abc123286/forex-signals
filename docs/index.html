@@ -223,7 +223,7 @@ function renderBacktest(){
           ${Object.entries(f.by_pair||{}).map(([k,v])=>`<tr><td>${k}</td><td>${v.trades}</td><td>${pct(v.win_rate)}</td><td>${sign(v.net_r)}</td></tr>`).join("")}
         </table></div></div>
     </div>
-    ${e.review_stats ? `<h2 style="margin-top:16px">What usually happens before a win or loss (past 8 months)</h2>
+    ${e.review_stats ? `<h2 style="margin-top:16px">What usually happens before a win or loss (whole test period)</h2>
     <div class="chips">
       <span class="chip">Losses that were +0.5R in profit first: <b>${pct(e.review_stats.loss_in_profit_half_r)}</b></span>
       <span class="chip">Losses that were +1R in profit first: <b>${pct(e.review_stats.loss_in_profit_1r)}</b></span>
@@ -248,6 +248,8 @@ function renderTime(){
   const f = a.filter, cls = f.profitable ? "win" : f.helps ? "expired" : "loss";
   const label = f.profitable ? "PASSED" : f.helps ? "PARTLY HELPED" : "DID NOT PASS";
   const day = s => fmt(s).split(",")[0];
+  const r0 = Object.values(src.ranges||{})[0] || {};
+  const months = (x, y) => (x && y) ? Math.round((new Date(y) - new Date(x)) / 2629800000) : "?";
   const tbl = (title, rows) => `<div class="wrap"><table>
       <tr><th>${title}</th><th>Practice trades</th><th>Practice win %</th><th>Practice net R</th><th>Exam trades</th><th>Exam win %</th><th>Exam net R</th></tr>
       ${rows.map(r=>`<tr><td>${r.name}${(f.sessions.includes(r.name)||f.pairs.includes(r.name))?" ✅":""}</td>
@@ -255,8 +257,8 @@ function renderTime(){
         <td>${r.exam.trades}</td><td>${pct(r.exam.win_rate)}</td><td>${sign(r.exam.net_r)}</td></tr>`).join("")}
     </table></div>`;
   el.innerHTML = `
-    <p class="mute" style="margin-top:0">Practice = first ~5 months (used to pick the good sessions/pairs).
-      Final exam = last ~3 months from ${day(a.split)}, which the strategy never saw. Only the exam shows if it really works.</p>
+    <p class="mute" style="margin-top:0">Practice = first ~${months(r0.from, a.split)} months (used to pick the good sessions/pairs).
+      Final exam = last ~${months(a.split, r0.to)} months from ${day(a.split)}, which the strategy never saw. Only the exam shows if it really works.</p>
     <div class="sig" style="margin-bottom:14px">
       <div class="row"><b>Time & pair filter</b><span class="pill ${cls}">${label}</span></div>
       <div class="note" style="margin:6px 0">Keep sessions: <b>${f.sessions.join(", ")||"none"}</b> · Keep pairs: <b>${f.pairs.join(", ")||"none"}</b></div>
