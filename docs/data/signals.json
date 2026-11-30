@@ -2532,7 +2532,7 @@
       "currency": "CAD",
       "impact": "High",
       "title": "Employment Change",
-      "forecast": "20.3K",
+      "forecast": "19.2K",
       "previous": "-4.7K"
     },
     {
@@ -2556,7 +2556,7 @@
       "currency": "USD",
       "impact": "High",
       "title": "Non-Farm Employment Change",
-      "forecast": "92K",
+      "forecast": "94K",
       "previous": "165K"
     },
     {
@@ -2572,7 +2572,7 @@
       "currency": "USD",
       "impact": "Medium",
       "title": "Prelim UoM Consumer Sentiment",
-      "forecast": "53.1",
+      "forecast": "53.4",
       "previous": "51.0"
     },
     {
@@ -2584,7 +2584,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-11-30T20:30:28Z",
+  "updated": "2026-11-30T20:50:23Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
