@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T10:10:34Z",
+  "generated": "2026-11-30T05:46:36Z",
   "levels": [
     0.25,
     0.5,
@@ -9,472 +9,472 @@
     "low": {
       "all": {
         "on_time": {
-          "trades": 109,
-          "wins": 54,
-          "losses": 55,
-          "win_rate": 49.5,
-          "net_r": -1.0,
-          "avg_r": -0.009
+          "trades": 156,
+          "wins": 77,
+          "losses": 79,
+          "win_rate": 49.4,
+          "net_r": -2.0,
+          "avg_r": -0.013
         },
         "late_0.25": {
-          "trades": 91,
-          "wins": 36,
-          "losses": 55,
-          "win_rate": 39.6,
-          "net_r": 3.7,
-          "avg_r": 0.041
+          "trades": 131,
+          "wins": 52,
+          "losses": 79,
+          "win_rate": 39.7,
+          "net_r": 5.7,
+          "avg_r": 0.044
         },
         "same_signals_on_time_0.25": {
-          "trades": 91,
-          "wins": 36,
-          "losses": 55,
-          "win_rate": 39.6,
-          "net_r": -19.0,
-          "avg_r": -0.209
+          "trades": 131,
+          "wins": 52,
+          "losses": 79,
+          "win_rate": 39.7,
+          "net_r": -27.0,
+          "avg_r": -0.206
         },
         "late_0.5": {
-          "trades": 79,
-          "wins": 24,
-          "losses": 55,
-          "win_rate": 30.4,
-          "net_r": 8.5,
-          "avg_r": 0.108
+          "trades": 108,
+          "wins": 29,
+          "losses": 79,
+          "win_rate": 26.9,
+          "net_r": 4.0,
+          "avg_r": 0.037
         },
         "same_signals_on_time_0.5": {
-          "trades": 79,
-          "wins": 24,
-          "losses": 55,
-          "win_rate": 30.4,
-          "net_r": -31.0,
-          "avg_r": -0.392
+          "trades": 108,
+          "wins": 29,
+          "losses": 79,
+          "win_rate": 26.9,
+          "net_r": -50.0,
+          "avg_r": -0.463
         },
         "late_0.75": {
-          "trades": 63,
-          "wins": 8,
-          "losses": 55,
-          "win_rate": 12.7,
-          "net_r": 0.2,
-          "avg_r": 0.004
+          "trades": 91,
+          "wins": 12,
+          "losses": 79,
+          "win_rate": 13.2,
+          "net_r": 1.2,
+          "avg_r": 0.014
         },
         "same_signals_on_time_0.75": {
-          "trades": 63,
-          "wins": 8,
-          "losses": 55,
-          "win_rate": 12.7,
-          "net_r": -47.0,
-          "avg_r": -0.746
+          "trades": 91,
+          "wins": 12,
+          "losses": 79,
+          "win_rate": 13.2,
+          "net_r": -67.0,
+          "avg_r": -0.736
         }
       },
       "gold": {
         "on_time": {
-          "trades": 24,
-          "wins": 13,
-          "losses": 11,
-          "win_rate": 54.2,
-          "net_r": 2.0,
-          "avg_r": 0.083
+          "trades": 40,
+          "wins": 20,
+          "losses": 20,
+          "win_rate": 50.0,
+          "net_r": 0.0,
+          "avg_r": 0.0
         },
         "late_0.25": {
-          "trades": 19,
-          "wins": 8,
-          "losses": 11,
-          "win_rate": 42.1,
-          "net_r": 1.8,
-          "avg_r": 0.092
+          "trades": 36,
+          "wins": 16,
+          "losses": 20,
+          "win_rate": 44.4,
+          "net_r": 5.0,
+          "avg_r": 0.139
         },
         "same_signals_on_time_0.25": {
-          "trades": 19,
-          "wins": 8,
-          "losses": 11,
-          "win_rate": 42.1,
-          "net_r": -3.0,
-          "avg_r": -0.158
+          "trades": 36,
+          "wins": 16,
+          "losses": 20,
+          "win_rate": 44.4,
+          "net_r": -4.0,
+          "avg_r": -0.111
         },
         "late_0.5": {
-          "trades": 14,
-          "wins": 3,
-          "losses": 11,
-          "win_rate": 21.4,
+          "trades": 26,
+          "wins": 6,
+          "losses": 20,
+          "win_rate": 23.1,
           "net_r": -1.0,
-          "avg_r": -0.071
+          "avg_r": -0.038
         },
         "same_signals_on_time_0.5": {
-          "trades": 14,
-          "wins": 3,
-          "losses": 11,
-          "win_rate": 21.4,
-          "net_r": -8.0,
-          "avg_r": -0.571
+          "trades": 26,
+          "wins": 6,
+          "losses": 20,
+          "win_rate": 23.1,
+          "net_r": -14.0,
+          "avg_r": -0.538
         },
         "late_0.75": {
-          "trades": 11,
-          "wins": 0,
-          "losses": 11,
-          "win_rate": 0.0,
-          "net_r": -2.8,
-          "avg_r": -0.25
+          "trades": 23,
+          "wins": 3,
+          "losses": 20,
+          "win_rate": 13.0,
+          "net_r": 0.2,
+          "avg_r": 0.011
         },
         "same_signals_on_time_0.75": {
-          "trades": 11,
-          "wins": 0,
-          "losses": 11,
-          "win_rate": 0.0,
-          "net_r": -11.0,
-          "avg_r": -1.0
+          "trades": 23,
+          "wins": 3,
+          "losses": 20,
+          "win_rate": 13.0,
+          "net_r": -17.0,
+          "avg_r": -0.739
         }
       }
     },
     "moderate": {
       "all": {
         "on_time": {
-          "trades": 333,
-          "wins": 134,
-          "losses": 199,
-          "win_rate": 40.2,
-          "net_r": 2.0,
-          "avg_r": 0.006
+          "trades": 372,
+          "wins": 141,
+          "losses": 230,
+          "win_rate": 38.0,
+          "net_r": -17.8,
+          "avg_r": -0.048
         },
         "late_0.25": {
-          "trades": 283,
-          "wins": 84,
-          "losses": 199,
-          "win_rate": 29.7,
-          "net_r": -2.2,
-          "avg_r": -0.008
+          "trades": 317,
+          "wins": 87,
+          "losses": 230,
+          "win_rate": 27.4,
+          "net_r": -20.2,
+          "avg_r": -0.064
         },
         "same_signals_on_time_0.25": {
-          "trades": 283,
-          "wins": 84,
-          "losses": 199,
-          "win_rate": 29.7,
-          "net_r": -73.0,
-          "avg_r": -0.258
+          "trades": 317,
+          "wins": 86,
+          "losses": 230,
+          "win_rate": 27.2,
+          "net_r": -100.4,
+          "avg_r": -0.317
         },
         "late_0.5": {
-          "trades": 249,
+          "trades": 280,
           "wins": 50,
-          "losses": 199,
-          "win_rate": 20.1,
-          "net_r": 0.5,
-          "avg_r": 0.002
+          "losses": 230,
+          "win_rate": 17.9,
+          "net_r": -15.0,
+          "avg_r": -0.054
         },
         "same_signals_on_time_0.5": {
-          "trades": 249,
+          "trades": 280,
           "wins": 50,
-          "losses": 199,
-          "win_rate": 20.1,
-          "net_r": -124.0,
-          "avg_r": -0.498
+          "losses": 230,
+          "win_rate": 17.9,
+          "net_r": -155.0,
+          "avg_r": -0.554
         },
         "late_0.75": {
-          "trades": 221,
-          "wins": 22,
-          "losses": 199,
-          "win_rate": 10.0,
-          "net_r": -0.2,
-          "avg_r": -0.001
+          "trades": 257,
+          "wins": 27,
+          "losses": 230,
+          "win_rate": 10.5,
+          "net_r": 3.3,
+          "avg_r": 0.013
         },
         "same_signals_on_time_0.75": {
-          "trades": 221,
-          "wins": 22,
-          "losses": 199,
-          "win_rate": 10.0,
-          "net_r": -166.0,
-          "avg_r": -0.751
+          "trades": 257,
+          "wins": 27,
+          "losses": 230,
+          "win_rate": 10.5,
+          "net_r": -189.5,
+          "avg_r": -0.737
         }
       },
       "gold": {
         "on_time": {
-          "trades": 62,
-          "wins": 30,
-          "losses": 32,
-          "win_rate": 48.4,
-          "net_r": 13.0,
-          "avg_r": 0.21
+          "trades": 69,
+          "wins": 26,
+          "losses": 42,
+          "win_rate": 38.2,
+          "net_r": -2.4,
+          "avg_r": -0.034
         },
         "late_0.25": {
-          "trades": 49,
-          "wins": 17,
-          "losses": 32,
-          "win_rate": 34.7,
-          "net_r": 5.8,
-          "avg_r": 0.117
+          "trades": 60,
+          "wins": 18,
+          "losses": 42,
+          "win_rate": 30.0,
+          "net_r": -0.0,
+          "avg_r": -0.0
         },
         "same_signals_on_time_0.25": {
-          "trades": 49,
+          "trades": 60,
           "wins": 17,
-          "losses": 32,
-          "win_rate": 34.7,
-          "net_r": -6.5,
-          "avg_r": -0.133
+          "losses": 42,
+          "win_rate": 28.8,
+          "net_r": -15.9,
+          "avg_r": -0.264
         },
         "late_0.5": {
-          "trades": 43,
-          "wins": 11,
-          "losses": 32,
-          "win_rate": 25.6,
-          "net_r": 6.0,
-          "avg_r": 0.14
+          "trades": 55,
+          "wins": 13,
+          "losses": 42,
+          "win_rate": 23.6,
+          "net_r": 5.0,
+          "avg_r": 0.091
         },
         "same_signals_on_time_0.5": {
-          "trades": 43,
-          "wins": 11,
-          "losses": 32,
-          "win_rate": 25.6,
-          "net_r": -15.5,
-          "avg_r": -0.36
+          "trades": 55,
+          "wins": 13,
+          "losses": 42,
+          "win_rate": 23.6,
+          "net_r": -22.5,
+          "avg_r": -0.409
         },
         "late_0.75": {
-          "trades": 36,
-          "wins": 4,
-          "losses": 32,
-          "win_rate": 11.1,
-          "net_r": 1.0,
-          "avg_r": 0.028
+          "trades": 50,
+          "wins": 8,
+          "losses": 42,
+          "win_rate": 16.0,
+          "net_r": 7.5,
+          "avg_r": 0.15
         },
         "same_signals_on_time_0.75": {
-          "trades": 36,
-          "wins": 4,
-          "losses": 32,
-          "win_rate": 11.1,
-          "net_r": -26.0,
-          "avg_r": -0.722
+          "trades": 50,
+          "wins": 8,
+          "losses": 42,
+          "win_rate": 16.0,
+          "net_r": -30.0,
+          "avg_r": -0.6
         }
       }
     },
     "focused": {
       "all": {
         "on_time": {
-          "trades": 90,
-          "wins": 43,
-          "losses": 47,
-          "win_rate": 47.8,
-          "net_r": 17.5,
-          "avg_r": 0.194
+          "trades": 89,
+          "wins": 38,
+          "losses": 50,
+          "win_rate": 43.2,
+          "net_r": 7.6,
+          "avg_r": 0.086
         },
         "late_0.25": {
-          "trades": 69,
-          "wins": 22,
-          "losses": 47,
-          "win_rate": 31.9,
-          "net_r": 3.3,
-          "avg_r": 0.047
+          "trades": 74,
+          "wins": 24,
+          "losses": 50,
+          "win_rate": 32.4,
+          "net_r": 4.5,
+          "avg_r": 0.061
         },
         "same_signals_on_time_0.25": {
-          "trades": 69,
-          "wins": 22,
-          "losses": 47,
-          "win_rate": 31.9,
-          "net_r": -14.0,
-          "avg_r": -0.203
+          "trades": 74,
+          "wins": 23,
+          "losses": 50,
+          "win_rate": 31.5,
+          "net_r": -14.9,
+          "avg_r": -0.201
         },
         "late_0.5": {
-          "trades": 59,
+          "trades": 62,
           "wins": 12,
-          "losses": 47,
-          "win_rate": 20.3,
-          "net_r": 0.5,
-          "avg_r": 0.008
+          "losses": 50,
+          "win_rate": 19.4,
+          "net_r": -1.0,
+          "avg_r": -0.016
         },
         "same_signals_on_time_0.5": {
-          "trades": 59,
+          "trades": 62,
           "wins": 12,
-          "losses": 47,
-          "win_rate": 20.3,
-          "net_r": -29.0,
-          "avg_r": -0.492
+          "losses": 50,
+          "win_rate": 19.4,
+          "net_r": -32.0,
+          "avg_r": -0.516
         },
         "late_0.75": {
-          "trades": 51,
-          "wins": 4,
-          "losses": 47,
-          "win_rate": 7.8,
-          "net_r": -2.8,
-          "avg_r": -0.054
+          "trades": 57,
+          "wins": 7,
+          "losses": 50,
+          "win_rate": 12.3,
+          "net_r": 3.3,
+          "avg_r": 0.057
         },
         "same_signals_on_time_0.75": {
-          "trades": 51,
-          "wins": 4,
-          "losses": 47,
-          "win_rate": 7.8,
-          "net_r": -41.0,
-          "avg_r": -0.804
+          "trades": 57,
+          "wins": 7,
+          "losses": 50,
+          "win_rate": 12.3,
+          "net_r": -39.5,
+          "avg_r": -0.693
         }
       },
       "gold": {
         "on_time": {
-          "trades": 37,
+          "trades": 38,
           "wins": 18,
           "losses": 19,
           "win_rate": 48.6,
-          "net_r": 8.0,
-          "avg_r": 0.216
+          "net_r": 8.6,
+          "avg_r": 0.227
         },
         "late_0.25": {
-          "trades": 29,
-          "wins": 10,
+          "trades": 32,
+          "wins": 13,
           "losses": 19,
-          "win_rate": 34.5,
-          "net_r": 3.2,
-          "avg_r": 0.112
+          "win_rate": 40.6,
+          "net_r": 8.5,
+          "avg_r": 0.266
         },
         "same_signals_on_time_0.25": {
-          "trades": 29,
-          "wins": 10,
+          "trades": 32,
+          "wins": 12,
           "losses": 19,
-          "win_rate": 34.5,
-          "net_r": -4.0,
-          "avg_r": -0.138
+          "win_rate": 38.7,
+          "net_r": -0.4,
+          "avg_r": -0.011
         },
         "late_0.5": {
-          "trades": 25,
-          "wins": 6,
+          "trades": 27,
+          "wins": 8,
           "losses": 19,
-          "win_rate": 24.0,
-          "net_r": 2.5,
-          "avg_r": 0.1
+          "win_rate": 29.6,
+          "net_r": 6.5,
+          "avg_r": 0.241
         },
         "same_signals_on_time_0.5": {
-          "trades": 25,
-          "wins": 6,
+          "trades": 27,
+          "wins": 8,
           "losses": 19,
-          "win_rate": 24.0,
-          "net_r": -10.0,
-          "avg_r": -0.4
+          "win_rate": 29.6,
+          "net_r": -7.0,
+          "avg_r": -0.259
         },
         "late_0.75": {
-          "trades": 21,
-          "wins": 2,
+          "trades": 23,
+          "wins": 4,
           "losses": 19,
-          "win_rate": 9.5,
-          "net_r": -0.2,
-          "avg_r": -0.012
+          "win_rate": 17.4,
+          "net_r": 4.2,
+          "avg_r": 0.185
         },
         "same_signals_on_time_0.75": {
-          "trades": 21,
-          "wins": 2,
+          "trades": 23,
+          "wins": 4,
           "losses": 19,
-          "win_rate": 9.5,
-          "net_r": -16.0,
-          "avg_r": -0.762
+          "win_rate": 17.4,
+          "net_r": -13.0,
+          "avg_r": -0.565
         }
       }
     },
     "high": {
       "all": {
         "on_time": {
-          "trades": 659,
-          "wins": 204,
-          "losses": 455,
-          "win_rate": 31.0,
-          "net_r": -47.0,
-          "avg_r": -0.071
+          "trades": 760,
+          "wins": 246,
+          "losses": 514,
+          "win_rate": 32.4,
+          "net_r": -21.9,
+          "avg_r": -0.029
         },
         "late_0.25": {
-          "trades": 585,
-          "wins": 130,
-          "losses": 455,
-          "win_rate": 22.2,
-          "net_r": -48.8,
-          "avg_r": -0.083
+          "trades": 686,
+          "wins": 172,
+          "losses": 514,
+          "win_rate": 25.1,
+          "net_r": 1.5,
+          "avg_r": 0.002
         },
         "same_signals_on_time_0.25": {
-          "trades": 585,
-          "wins": 130,
-          "losses": 455,
-          "win_rate": 22.2,
-          "net_r": -195.0,
-          "avg_r": -0.333
+          "trades": 686,
+          "wins": 172,
+          "losses": 514,
+          "win_rate": 25.1,
+          "net_r": -170.0,
+          "avg_r": -0.248
         },
         "late_0.5": {
-          "trades": 537,
-          "wins": 82,
-          "losses": 455,
-          "win_rate": 15.3,
-          "net_r": -22.5,
-          "avg_r": -0.042
+          "trades": 618,
+          "wins": 104,
+          "losses": 514,
+          "win_rate": 16.8,
+          "net_r": 3.0,
+          "avg_r": 0.005
         },
         "same_signals_on_time_0.5": {
-          "trades": 537,
-          "wins": 82,
-          "losses": 455,
-          "win_rate": 15.3,
-          "net_r": -291.0,
-          "avg_r": -0.542
+          "trades": 618,
+          "wins": 104,
+          "losses": 514,
+          "win_rate": 16.8,
+          "net_r": -306.0,
+          "avg_r": -0.495
         },
         "late_0.75": {
-          "trades": 500,
-          "wins": 45,
-          "losses": 455,
-          "win_rate": 9.0,
-          "net_r": 10.0,
-          "avg_r": 0.02
+          "trades": 561,
+          "wins": 47,
+          "losses": 514,
+          "win_rate": 8.4,
+          "net_r": 0.8,
+          "avg_r": 0.001
         },
         "same_signals_on_time_0.75": {
-          "trades": 500,
-          "wins": 45,
-          "losses": 455,
-          "win_rate": 9.0,
-          "net_r": -365.0,
-          "avg_r": -0.73
+          "trades": 561,
+          "wins": 47,
+          "losses": 514,
+          "win_rate": 8.4,
+          "net_r": -420.0,
+          "avg_r": -0.749
         }
       },
       "gold": {
         "on_time": {
-          "trades": 139,
-          "wins": 54,
-          "losses": 85,
-          "win_rate": 38.8,
-          "net_r": 23.0,
-          "avg_r": 0.165
+          "trades": 172,
+          "wins": 58,
+          "losses": 114,
+          "win_rate": 33.7,
+          "net_r": 2.0,
+          "avg_r": 0.012
         },
         "late_0.25": {
-          "trades": 120,
-          "wins": 35,
-          "losses": 85,
-          "win_rate": 29.2,
-          "net_r": 15.0,
-          "avg_r": 0.125
+          "trades": 156,
+          "wins": 42,
+          "losses": 114,
+          "win_rate": 26.9,
+          "net_r": 9.0,
+          "avg_r": 0.058
         },
         "same_signals_on_time_0.25": {
-          "trades": 120,
-          "wins": 35,
-          "losses": 85,
-          "win_rate": 29.2,
-          "net_r": -15.0,
-          "avg_r": -0.125
+          "trades": 156,
+          "wins": 42,
+          "losses": 114,
+          "win_rate": 26.9,
+          "net_r": -30.0,
+          "avg_r": -0.192
         },
         "late_0.5": {
-          "trades": 105,
-          "wins": 20,
-          "losses": 85,
-          "win_rate": 19.0,
-          "net_r": 7.5,
-          "avg_r": 0.071
+          "trades": 138,
+          "wins": 24,
+          "losses": 114,
+          "win_rate": 17.4,
+          "net_r": 3.0,
+          "avg_r": 0.022
         },
         "same_signals_on_time_0.5": {
-          "trades": 105,
-          "wins": 20,
-          "losses": 85,
-          "win_rate": 19.0,
-          "net_r": -45.0,
-          "avg_r": -0.429
+          "trades": 138,
+          "wins": 24,
+          "losses": 114,
+          "win_rate": 17.4,
+          "net_r": -66.0,
+          "avg_r": -0.478
         },
         "late_0.75": {
-          "trades": 93,
-          "wins": 8,
-          "losses": 85,
-          "win_rate": 8.6,
-          "net_r": 0.8,
-          "avg_r": 0.008
+          "trades": 121,
+          "wins": 7,
+          "losses": 114,
+          "win_rate": 5.8,
+          "net_r": -9.2,
+          "avg_r": -0.076
         },
         "same_signals_on_time_0.75": {
-          "trades": 93,
-          "wins": 8,
-          "losses": 85,
-          "win_rate": 8.6,
-          "net_r": -69.0,
-          "avg_r": -0.742
+          "trades": 121,
+          "wins": 7,
+          "losses": 114,
+          "win_rate": 5.8,
+          "net_r": -100.0,
+          "avg_r": -0.826
         }
       }
     }
