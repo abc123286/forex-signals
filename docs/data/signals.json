@@ -2349,14 +2349,6 @@
   ],
   "news": [
     {
-      "time": "2026-11-30T07:29:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "German Prelim CPI m/m",
-      "forecast": "-0.3%",
-      "previous": "-0.2%"
-    },
-    {
       "time": "2026-11-30T13:30:00Z",
       "currency": "CAD",
       "impact": "High",
@@ -2517,58 +2509,58 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-11-30T08:30:28Z",
+  "updated": "2026-11-30T09:30:28Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.09176,
+      "price": 1.09197,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 31.6,
-      "adx": 34.5,
-      "atr_pips": 9.6,
+      "rsi": 33.5,
+      "adx": 34.2,
+      "atr_pips": 9.9,
       "high_48h": 1.0989,
       "low_48h": 1.09045
     },
     {
       "pair": "GBP/USD",
-      "price": 1.30704,
+      "price": 1.30848,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 33.9,
-      "adx": 32.0,
-      "atr_pips": 11.8,
+      "rsi": 37.4,
+      "adx": 33.3,
+      "atr_pips": 12.1,
       "high_48h": 1.31365,
-      "low_48h": 1.30714
+      "low_48h": 1.30677
     },
     {
       "pair": "USD/JPY",
-      "price": 159.688,
+      "price": 159.725,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 60.3,
-      "adx": 16.8,
-      "atr_pips": 11.1,
+      "rsi": 63.3,
+      "adx": 17.9,
+      "atr_pips": 11.0,
       "high_48h": 159.745,
-      "low_48h": 159.106
+      "low_48h": 159.13
     },
     {
       "pair": "XAU/USD",
-      "price": 3655.25,
+      "price": 3657.69,
       "trend_1h": "down",
       "trend_4h": "flat",
       "trend_daily": "down",
-      "rsi": 52.1,
-      "adx": 28.9,
-      "atr_pips": 194.2,
+      "rsi": 52.2,
+      "adx": 27.7,
+      "atr_pips": 192.1,
       "high_48h": 3703.98,
       "low_48h": 3551.89
     }
   ],
-  "snapshot_time": "2026-11-30T08:30:28Z",
+  "snapshot_time": "2026-11-30T09:30:28Z",
   "news_log": [
     {
       "time": "2026-11-10T13:30:00Z",
