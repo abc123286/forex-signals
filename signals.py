@@ -75,7 +75,7 @@ PROFILES = {
         "news_before": 120, "news_after": 60, "news_medium": True,
         "desc": "4-hour candles. Very picky: only strong, clear trends where the daily chart agrees, after a deep "
                 "pullback, with a confidence score of 70+. Wide stop loss and TP equal to SL. Pauses 2h before "
-                "to 1h after high AND medium impact news. Backtest (2.6 years, with spreads): about break-even (0R).",
+                "to 1h after high AND medium impact news. Backtest (3.5 years, spreads, weekend quotes removed): about break-even (-2R).",
     },
     "moderate": {
         "label": "Moderate", "icon": "⚖️", "interval": 4,
@@ -89,7 +89,7 @@ PROFILES = {
         "news_before": 60, "news_after": 30, "news_medium": False,
         "desc": "4-hour candles. Balanced: trend + normal pullback, daily trend not against it, confidence 55+. "
                 "TP is 1.5x the SL. Pauses 1h before to 30 min after high impact news. "
-                "Backtest (2.6 years, with spreads): about break-even (-1.5R).",
+                "Backtest (3.5 years, spreads, weekend quotes removed): slightly losing (-18R).",
     },
     "high": {
         "label": "High risk", "icon": "🔥", "interval": 4,
@@ -102,7 +102,7 @@ PROFILES = {
         "min_score": 40,
         "news_before": 15, "news_after": 15, "news_medium": False,
         "desc": "4-hour candles. Least picky: more trades, tight stop loss, TP is 2x the SL, confidence 40+. "
-                "Backtest (2.6 years, with spreads): clearly losing (-53R). Recorded here only; "
+                "Backtest (3.5 years, spreads, weekend quotes removed): losing (-22R). Recorded here only; "
                 "Telegram/Gmail alerts are OFF.",
     },
     "focused": {
@@ -118,9 +118,9 @@ PROFILES = {
         "only_pairs": ["GBP/USD", "XAU/USD"],   # ...but only these pairs
         "hours_utc": [0, 12],                    # ...4H candles closing 00/04/08 UTC (8am, 12pm, 4pm Malaysia time)
         "desc": "4-hour candles. Moderate rules, but only GBP/USD and gold, signals at 8am, 12pm or 4pm Malaysia time. "
-                "Best backtest so far: +17.5R over 2.6 years with spreads (48% wins, profit factor 1.37), "
-                "and +10.5R in 2024-2025 data that played no part in choosing it. Gold's strong 2024-2026 trend "
-                "helped a lot. About 3 trades a month with wider stops. Still demo-test it first.",
+                "Best backtest so far: +7.6R over 3.5 years (spreads, weekend quotes removed; 43% wins, "
+                "profit factor 1.15), +6.1R in the latest 16 months. Almost all of it came from gold "
+                "(+8.6R); GBP/USD was about break-even. About 3 trades a month with wider stops. Still demo-test it first.",
     },
 }
 
