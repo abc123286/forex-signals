@@ -24,6 +24,7 @@ from datetime import datetime, timedelta, timezone
 from email.mime.text import MIMEText
 
 import requests
+from zoneinfo import ZoneInfo
 
 # ----------------------------------------------------------------------------
 # Settings (safe to change)
@@ -232,6 +233,32 @@ def adx(highs, lows, closes, n=14):
     return out
 
 
+NY = ZoneInfo("America/New_York")
+
+
+def market_closed(t, pair):
+    """True if a 1-hour candle starting at time t (UTC) falls while the market is shut.
+    Forex: closed from Friday 5pm to Sunday 5pm New York time (moves with US summer time).
+    Gold:  also reopens an hour later on Sunday (6pm NY) and has a daily 5-6pm NY break.
+    The price feed keeps sending leftover quotes in these hours; they are not real prices."""
+    n = t.astimezone(NY)
+    wd, h = n.weekday(), n.hour
+    gold = pair.startswith("XAU")
+    if wd == 5 or (wd == 4 and h >= 17) or (wd == 6 and h < (18 if gold else 17)):
+        return True
+    return gold and wd < 4 and h == 17
+
+
+def clean_candles(pair, candles, hours=1):
+    """Drop candles that lie entirely inside market-closed hours."""
+    out = []
+    for c in candles:
+        if all(market_closed(c["time"] + timedelta(hours=k), pair) for k in range(hours)):
+            continue
+        out.append(c)
+    return out
+
+
 def to_h4(closed, htf_hours=None):
     """Group candles into a bigger chart: 4-hour candles (for the 1H levels) or daily candles (for 4H levels)."""
     htf_hours = htf_hours or HTF_HOURS
@@ -371,7 +398,7 @@ def load_history(pair):
             if len(p) == 5:
                 out.append({"time": from_iso(p[0]), "open": float(p[1]), "high": float(p[2]),
                             "low": float(p[3]), "close": float(p[4])})
-    return out
+    return clean_candles(pair, out)
 
 
 def save_history(pair, candles):
@@ -401,7 +428,7 @@ def fetch_candles(pair, api_key, size=CANDLES):
                 "high": float(v["high"]), "low": float(v["low"]), "close": float(v["close"])}
                for v in js["values"]]
     candles.sort(key=lambda c: c["time"])
-    return candles
+    return clean_candles(pair, candles, INTERVAL_HOURS)
 
 
 # ----------------------------------------------------------------------------
@@ -916,6 +943,32 @@ def accuracy_text(signals):
 # ----------------------------------------------------------------------------
 # Main
 # ----------------------------------------------------------------------------
+def weekend_recheck(data, now):
+    """One-time fix (30 Nov 2026): the price feed sends fake quotes while the market is
+    closed, and the bot used to treat them as real. Signals made from those quotes are
+    voided, and trades 'closed' by them are re-opened so they are re-checked on real prices."""
+    if data.get("weekend_fix_v1"):
+        return False
+    notes = []
+    for s in data["signals"]:
+        last_hour = from_iso(s["created"]) - timedelta(hours=1)
+        if s["status"] != "void" and market_closed(last_hour, s["pair"]):
+            s.update(status_before_void=s["status"], status="void",
+                     void_reason="Made from weekend price data while the market was closed (fake quotes). Not counted.")
+            notes.append(f"{s['id']}: voided (created while market closed)")
+        elif s["status"] in ("win", "loss", "expired") and s.get("closed_at") \
+                and market_closed(from_iso(s["closed_at"]), s["pair"]):
+            notes.append(f"{s['id']}: re-opened to re-check ({s['status']} at {s['closed_at']} was during market close)")
+            s.update(status_before_recheck=s["status"], status="open", closed_at=None, exit_price=None,
+                     quiet_close=True)
+            s.pop("review", None)
+    data["weekend_fix_v1"] = iso(now)
+    data.setdefault("corrections", []).extend({"time": iso(now), "note": n} for n in notes)
+    for n in notes:
+        print("Weekend fix:", n)
+    return True
+
+
 def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     now = now or datetime.now(timezone.utc)
     api_key = os.getenv("TWELVEDATA_API_KEY", "")
@@ -923,6 +976,7 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     info = strategy_info()
     changed = data.get("strategy") != info
     data["strategy"] = info
+    changed = weekend_recheck(data, now) or changed
     signals = data["signals"]
     warned = data.setdefault("news_warned", [])
     skipped = data.setdefault("skipped_setups", {})      # setup id -> why it was cancelled
@@ -962,6 +1016,7 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
         except Exception as e:
             print(f"[{pair}] could not get prices: {e}")
             continue
+        candles = clean_candles(pair, candles)            # no fake weekend quotes
         closed = [c for c in candles if c["time"] + timedelta(hours=INTERVAL_HOURS) <= now]
         ind = indicators(closed) if len(closed) > EMA_SLOW + 15 else None
         closed4 = build_candles(closed, 4, now) if INTERVAL_HOURS == 1 else closed
@@ -976,6 +1031,10 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
             if s["pair"] == pair and s["status"] == "open" and update_open_signal(s, candles, now):
                 s["review"] = review_trade(s, candles, ind4 if s.get("interval", 1) == 4 else ind, log)
                 changed = True
+                if s.pop("quiet_close", False):            # re-check after the weekend fix: no new alert
+                    s["rechecked"] = "weekend price fix (30 Nov 2026)"
+                    print(f"[{pair}] re-checked {s['id']}: {s.get('status_before_recheck')} -> {s['status']}")
+                    continue
                 same = [x for x in signals if x["profile"] == s["profile"]]
                 outbox.append((f"{s['pair']} {s['status'].upper()}",
                                result_message(s, accuracy_text(same)), s["profile"]))

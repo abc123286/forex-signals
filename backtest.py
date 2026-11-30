@@ -200,15 +200,46 @@ def score_buckets(trades):
     return out
 
 
+CHUNKS_1H = 5           # 5 x 5,000 one-hour candles = about 2.8 years (1 credit each)
+
+
+def fetch_history(pair, key):
+    """Candles for this backtest's chart size, with fake weekend quotes removed.
+    4H: download 1-hour candles in chunks and build 4-hour candles from them, exactly like
+    the live bot does (Twelve Data's own 4-hour candles would mix weekend quotes in)."""
+    if S.INTERVAL_HOURS == 1:
+        return S.fetch_candles(pair, key, HISTORY)
+    raw, end = [], None
+    for k in range(CHUNKS_1H):
+        if k:
+            time.sleep(9)       # free plan: max 8 requests per minute
+        params = {"symbol": pair, "interval": "1h", "outputsize": HISTORY, "timezone": "UTC", "apikey": key}
+        if end:
+            params["end_date"] = end.strftime("%Y-%m-%d %H:%M:%S")
+        js = S.requests.get(S.API_URL, params=params, timeout=60).json()
+        if js.get("status") != "ok" or not js.get("values"):
+            print(f"[{pair}] chunk {k + 1}: no more data ({js.get('message', 'empty')})")
+            break
+        part = [{"time": S.parse_time(v["datetime"]), "open": float(v["open"]), "high": float(v["high"]),
+                 "low": float(v["low"]), "close": float(v["close"])} for v in js["values"]]
+        raw += part
+        end = min(c["time"] for c in part) - timedelta(hours=1)
+    h1 = S.clean_candles(pair, S.merge_candles([], raw))
+    now = datetime.now(timezone.utc)
+    out = S.build_candles(h1, S.INTERVAL_HOURS, now)
+    print(f"[{pair}] {len(raw)} hourly quotes -> {len(h1)} real market hours -> {len(out)} {S.INTERVAL_HOURS}H candles")
+    return out
+
+
 def run(fetch=None):
-    fetch = fetch or (lambda pair, key: S.fetch_candles(pair, key, HISTORY))
+    fetch = fetch or fetch_history
     key = os.getenv("TWELVEDATA_API_KEY", "")
     now = datetime.now(timezone.utc)
     per = {p: {"filtered": [], "basic": []} for p in PROFS}
     ranges = {}
     for n, pair in enumerate(S.PAIRS):
         if n:
-            time.sleep(10)   # free plan: max 8 requests per minute
+            time.sleep(60 if S.INTERVAL_HOURS > 1 else 10)   # free plan: max 8 requests per minute
         try:
             candles = fetch(pair, key)
         except Exception as e:

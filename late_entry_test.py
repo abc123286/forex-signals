@@ -124,7 +124,7 @@ def main():
     for n, pair in enumerate(S.PAIRS):
         if n:
             time.sleep(10)
-        h1 = S.fetch_candles(pair, key, B.HISTORY)
+        h1 = B.fetch_history(pair, key)
         data[pair] = [c for c in h1 if c["time"] + timedelta(hours=S.INTERVAL_HOURS) <= now]
         print(f"[{pair}] {len(data[pair])} candles {data[pair][0]['time']} -> {data[pair][-1]['time']}")
     for prof in PROFS:
