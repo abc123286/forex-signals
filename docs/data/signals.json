@@ -2448,14 +2448,6 @@
   ],
   "news": [
     {
-      "time": "2026-11-30T13:30:00Z",
-      "currency": "CAD",
-      "impact": "High",
-      "title": "GDP m/m",
-      "forecast": "-0.1%",
-      "previous": "0.0%"
-    },
-    {
       "time": "2026-11-30T14:30:00Z",
       "currency": "EUR",
       "impact": "Medium",
@@ -2608,58 +2600,58 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-11-30T14:30:40Z",
+  "updated": "2026-11-30T15:30:32Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08859,
+      "price": 1.08896,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 26.6,
-      "adx": 37.1,
+      "rsi": 23.4,
+      "adx": 38.4,
       "atr_pips": 11.0,
-      "high_48h": 1.0989,
-      "low_48h": 1.0889
+      "high_48h": 1.09847,
+      "low_48h": 1.08844
     },
     {
       "pair": "GBP/USD",
-      "price": 1.30233,
+      "price": 1.30304,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 21.4,
-      "adx": 35.2,
-      "atr_pips": 13.7,
+      "rsi": 18.6,
+      "adx": 37.2,
+      "atr_pips": 13.9,
       "high_48h": 1.31365,
-      "low_48h": 1.30361
+      "low_48h": 1.30224
     },
     {
       "pair": "USD/JPY",
-      "price": 159.586,
+      "price": 159.571,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 50.2,
-      "adx": 19.4,
-      "atr_pips": 11.1,
+      "rsi": 54.1,
+      "adx": 18.1,
+      "atr_pips": 11.4,
       "high_48h": 159.772,
       "low_48h": 159.141
     },
     {
       "pair": "XAU/USD",
-      "price": 3614.56,
+      "price": 3638.27,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 40.6,
+      "rsi": 52.2,
       "adx": 23.2,
-      "atr_pips": 179.7,
+      "atr_pips": 200.3,
       "high_48h": 3703.98,
       "low_48h": 3556.04
     }
   ],
-  "snapshot_time": "2026-11-30T14:30:40Z",
+  "snapshot_time": "2026-11-30T15:30:32Z",
   "news_log": [
     {
       "time": "2026-11-10T13:30:00Z",
