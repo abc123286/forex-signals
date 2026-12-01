@@ -2448,14 +2448,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-01T08:15:00Z",
-      "currency": "AUD",
-      "impact": "High",
-      "title": "RBA Gov Bullock Speaks",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-01T10:00:00Z",
       "currency": "EUR",
       "impact": "Medium",
@@ -2584,7 +2576,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-01T09:30:32Z",
+  "updated": "2026-12-01T10:20:22Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
