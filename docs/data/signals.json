@@ -2448,22 +2448,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-01T15:00:00Z",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "ISM Manufacturing PMI",
-      "forecast": "55.0",
-      "previous": "55.5"
-    },
-    {
-      "time": "2026-12-01T15:00:00Z",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "JOLTS Job Openings",
-      "forecast": "7.44M",
-      "previous": "7.52M"
-    },
-    {
       "time": "2026-12-02T00:30:00Z",
       "currency": "AUD",
       "impact": "High",
@@ -2560,7 +2544,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-01T16:30:29Z",
+  "updated": "2026-12-01T17:00:53Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
