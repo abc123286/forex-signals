@@ -2448,22 +2448,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-01T10:00:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "Core CPI Flash Estimate y/y",
-      "forecast": "2.6%",
-      "previous": "2.5%"
-    },
-    {
-      "time": "2026-12-01T10:00:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "CPI Flash Estimate y/y",
-      "forecast": "3.8%",
-      "previous": "4.0%"
-    },
-    {
       "time": "2026-12-01T15:00:00Z",
       "currency": "USD",
       "impact": "Medium",
@@ -2576,7 +2560,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-01T11:30:30Z",
+  "updated": "2026-12-01T12:00:37Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
