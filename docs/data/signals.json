@@ -2516,7 +2516,7 @@
       "currency": "USD",
       "impact": "High",
       "title": "Non-Farm Employment Change",
-      "forecast": "94K",
+      "forecast": "92K",
       "previous": "165K"
     },
     {
@@ -2544,7 +2544,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-01T21:30:31Z",
+  "updated": "2026-12-01T21:50:20Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
