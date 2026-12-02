@@ -6,7 +6,7 @@ on:
       script:
         description: "Test script to run"
         type: choice
-        options: ["late_entry_test.py", "research/momentum_test.py"]
+        options: ["late_entry_test.py", "research/momentum_test.py", "research/carry_trend_test.py"]
         default: "late_entry_test.py"
 
 permissions:
