@@ -2470,14 +2470,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-02T08:40:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "ECB President Lagarde Speaks",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-03T09:00:00Z",
       "currency": "EUR",
       "impact": "Medium",
@@ -2550,7 +2542,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-02T10:30:30Z",
+  "updated": "2026-12-02T10:40:22Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
