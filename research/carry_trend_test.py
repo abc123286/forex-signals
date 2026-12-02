@@ -8,7 +8,8 @@ Data
   Prices : daily closes from Twelve Data for EUR/USD, GBP/USD, AUD/USD, NZD/USD, USD/JPY,
            USD/CAD, USD/CHF (+ XAU/USD for the trend test). Weekly = last weekday close of each week.
   Rates  : 3-month interbank interest rates (OECD, via the US Federal Reserve FRED database),
-           monthly. To avoid using information too early, a week in month M uses the rate for
+           monthly; if FRED cannot be reached, central-bank policy rates from the BIS (same idea:
+           what each currency pays to hold). To avoid using information too early, a week in month M uses the rate for
            month M-1 (or older). If a country's rate series stops early, the carry test ends
            2 months after the earliest series stops.
   Costs  : 0.03% of the amount traded on every change (spread), PLUS 1% a year on the open
@@ -58,31 +59,59 @@ MA_DAYS = 200
 
 
 # ----------------------------------------------------------------------------------- data
+BIS_AREA = {"USD": "US", "EUR": "XM", "GBP": "GB", "JPY": "JP", "AUD": "AU", "NZD": "NZ", "CAD": "CA", "CHF": "CH"}
+UA = {"User-Agent": "Mozilla/5.0 (research test)"}
+
+
+def _monthly(pairs):
+    """[('YYYY-MM[-DD]', value_percent)] -> {date(y,m,1): rate}"""
+    ser = {}
+    for per, v in pairs:
+        try:
+            y, m = int(per[:4]), int(per[5:7])
+            ser[date(y, m, 1)] = float(v) / 100
+        except (ValueError, TypeError):
+            pass
+    return ser
+
+
+def _fred(c):
+    txt = requests.get(FRED.format(RATE_SERIES[c]), timeout=30, headers=UA).text
+    return _monthly([r[:2] for r in csv.reader(io.StringIO(txt)) if len(r) >= 2][1:])
+
+
+def _bis(c):
+    url = f"https://stats.bis.org/api/v1/data/WS_CBPOL/M.{BIS_AREA[c]}?format=csv"
+    rows = list(csv.DictReader(io.StringIO(requests.get(url, timeout=60, headers=UA).text)))
+    return _monthly([(r.get("TIME_PERIOD"), r.get("OBS_VALUE")) for r in rows])
+
+
+def _dbnomics(c):
+    url = f"https://api.db.nomics.world/v22/series/BIS/WS_CBPOL/M.{BIS_AREA[c]}?observations=1&format=json"
+    doc = requests.get(url, timeout=60, headers=UA).json()["series"]["docs"][0]
+    return _monthly(zip(doc["period"], doc["value"]))
+
+
 def fetch_rates():
-    rates, info = {}, {}
-    for c, sid in RATE_SERIES.items():
-        txt = None
-        for attempt in range(4):                       # the FRED site can be slow - retry
-            try:
-                txt = requests.get(FRED.format(sid), timeout=120,
-                                   headers={"User-Agent": "Mozilla/5.0 (research test)"}).text
-                break
-            except Exception as e:
-                print(f"rate {c}: attempt {attempt + 1} failed ({e.__class__.__name__}), retrying")
-                time.sleep(20)
-        if txt is None:
-            raise RuntimeError(f"could not download {sid}")
-        rows = list(csv.reader(io.StringIO(txt)))[1:]
-        ser = {}
-        for r in rows:
-            if len(r) >= 2 and r[1] not in ("", "."):
-                y, m, d = map(int, r[0].split("-"))
-                ser[date(y, m, 1)] = float(r[1]) / 100
-        rates[c] = ser
-        ks = sorted(ser)
-        info[c] = f"{ks[0]} -> {ks[-1]} ({len(ks)} months)" if ks else "NO DATA"
-        print(f"rate {c} {sid}: {info[c]}")
-    return rates, info
+    """Monthly interest rates. Tries 3 public sources in order (FRED blocks some servers):
+    FRED 3-month interbank rates -> BIS central-bank policy rates -> the same BIS data via DBnomics.
+    One source is used for ALL currencies so they are comparable."""
+    for name, fn in (("FRED 3-month interbank", _fred), ("BIS policy rate", _bis), ("BIS via DBnomics", _dbnomics)):
+        rates, info = {}, {}
+        try:
+            for c in CCYS:
+                ser = fn(c)
+                if len(ser) < 60:
+                    raise RuntimeError(f"{c}: only {len(ser)} months")
+                rates[c] = ser
+                ks = sorted(ser)
+                info[c] = f"{ks[0]} -> {ks[-1]} ({len(ks)} months)"
+                print(f"rate {c} [{name}]: {info[c]}")
+            print(f"Using interest rates from: {name}")
+            return rates, dict(info, source=name)
+        except Exception as e:
+            print(f"Rate source {name} failed: {e.__class__.__name__}: {str(e)[:120]}")
+    raise RuntimeError("no interest-rate source worked")
 
 
 def rate_on(ser, d):
@@ -262,7 +291,7 @@ if __name__ == "__main__":
         sys.exit("Missing TWELVEDATA_API_KEY")
     try:
         rates, info = fetch_rates()
-        if any(not s for s in rates.values()):
+        if any(not s for k, s in rates.items()):
             print("Some interest-rate series are missing - carry test skipped, trend runs without interest.")
             rates = None
     except Exception as e:
