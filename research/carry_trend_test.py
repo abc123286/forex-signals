@@ -61,7 +61,17 @@ MA_DAYS = 200
 def fetch_rates():
     rates, info = {}, {}
     for c, sid in RATE_SERIES.items():
-        txt = requests.get(FRED.format(sid), timeout=60, headers={"User-Agent": "research-test"}).text
+        txt = None
+        for attempt in range(4):                       # the FRED site can be slow - retry
+            try:
+                txt = requests.get(FRED.format(sid), timeout=120,
+                                   headers={"User-Agent": "Mozilla/5.0 (research test)"}).text
+                break
+            except Exception as e:
+                print(f"rate {c}: attempt {attempt + 1} failed ({e.__class__.__name__}), retrying")
+                time.sleep(20)
+        if txt is None:
+            raise RuntimeError(f"could not download {sid}")
         rows = list(csv.reader(io.StringIO(txt)))[1:]
         ser = {}
         for r in rows:
