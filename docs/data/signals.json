@@ -2470,14 +2470,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-02T07:30:00Z",
-      "currency": "CHF",
-      "impact": "High",
-      "title": "CPI m/m",
-      "forecast": "-0.2%",
-      "previous": "0.2%"
-    },
-    {
       "time": "2026-12-02T08:40:00Z",
       "currency": "EUR",
       "impact": "Medium",
@@ -2558,58 +2550,58 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-02T08:30:29Z",
+  "updated": "2026-12-02T09:30:29Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08606,
+      "price": 1.08605,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 38.5,
-      "adx": 27.6,
-      "atr_pips": 8.6,
+      "rsi": 37.2,
+      "adx": 26.7,
+      "atr_pips": 9.0,
       "high_48h": 1.09259,
       "low_48h": 1.08509
     },
     {
       "pair": "GBP/USD",
-      "price": 1.30223,
+      "price": 1.30187,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 43.2,
-      "adx": 27.6,
+      "rsi": 42.2,
+      "adx": 26.2,
       "atr_pips": 10.1,
       "high_48h": 1.3094,
       "low_48h": 1.30106
     },
     {
       "pair": "USD/JPY",
-      "price": 160.961,
+      "price": 161.199,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 67.7,
-      "adx": 35.8,
-      "atr_pips": 14.6,
-      "high_48h": 160.916,
+      "rsi": 72.3,
+      "adx": 36.3,
+      "atr_pips": 15.0,
+      "high_48h": 161.048,
       "low_48h": 159.464
     },
     {
       "pair": "XAU/USD",
-      "price": 3621.45,
+      "price": 3623.69,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 49.5,
-      "adx": 23.9,
-      "atr_pips": 179.2,
+      "rsi": 54.3,
+      "adx": 22.6,
+      "atr_pips": 177.1,
       "high_48h": 3677.28,
       "low_48h": 3571.3
     }
   ],
-  "snapshot_time": "2026-12-02T08:30:29Z",
+  "snapshot_time": "2026-12-02T09:30:29Z",
   "news_log": [
     {
       "time": "2026-11-12T07:00:00Z",
