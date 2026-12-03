@@ -2227,12 +2227,33 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 65",
       "created": "2026-11-27T16:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "loss",
+      "closed_at": "2026-12-03T10:00:00Z",
+      "exit_price": 3712.01,
       "price_at_alert": 3628.88,
       "alerted_at": "2026-11-27T16:00:42Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "It was in profit first (+575.8 pips, 0.69R) before reversing. A 'move SL to break-even' or 'take partial profit' rule could have saved some of this.",
+          "Even with confidence 90/100 it lost: a score shows odds, not a guarantee."
+        ],
+        "hours": 139,
+        "mfe_r": 0.69,
+        "mae_r": 1.06,
+        "mfe_pips": 575.8,
+        "mae_pips": 884.9,
+        "spread_only": false,
+        "tags": {
+          "news_during": false,
+          "quick_stop": false,
+          "in_profit_first": true,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "New York",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "moderate-XAUUSD-202611271600",
@@ -2597,7 +2618,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-03T09:30:30Z",
+  "updated": "2026-12-03T10:10:28Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
