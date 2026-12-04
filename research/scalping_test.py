@@ -10,6 +10,9 @@ Entry  : at the OPEN of the candle after the signal (no peeking at the signal ca
 Costs  : the full typical retail spread is paid on every trade (EUR/USD 1.0, GBP/USD 1.5,
          USD/JPY 1.5 pips, gold 3.0 pips = $0.30). A second line shows half spreads
          (a "raw spread" account), for comparison only.
+         UPDATE 4 Dec 2026 (costs only, rules unchanged): main result now uses the user's broker
+         spreads (EUR 0.7, GBP 0.8, JPY 0.8 pips, gold $0.18, no commission); the typical retail
+         spreads are shown as a comparison line.
 Exits  : stop loss / take profit checked on each 1-minute candle; if both are touched in the same
          minute it counts as a LOSS. If time runs out, close at that minute's close.
 One trade at a time per pair and method.
@@ -54,6 +57,9 @@ import signals as S
 PAIRS = ["EUR/USD", "GBP/USD", "USD/JPY", "XAU/USD"]
 TARGET_DAYS = 60
 N_RANDOM = 1000
+# The user's own broker spreads (MT5 screenshot, 4 Dec 2026, no commission). Used for the main
+# result and the four checks; the original "typical retail" spreads are kept as a comparison line.
+BROKER_SPREADS = {"EUR/USD": 0.7, "GBP/USD": 0.8, "USD/JPY": 0.8, "XAU/USD": 1.8}
 
 
 # ---------------------------------------------------------------------------------- data
@@ -267,12 +273,13 @@ def main(data):
         split_time = None
         for pair, c in data.items():
             pip = S.pip_size(pair)
-            spread = S.SPREAD_PIPS.get(pair, 1.0)
+            spread = BROKER_SPREADS.get(pair, 1.0)
+            typical = S.SPREAD_PIPS.get(pair, 1.0)
             ind = indicators(c)
             sigs = fn(c, ind, pip)
             real, both = outcomes(c, sigs, pip, spread)
             tr = sequence(real)
-            th = sequence(outcomes(c, sigs, pip, spread / 2)[0])
+            th = sequence(outcomes(c, sigs, pip, typical)[0])
             per_pair[pair] = summ(tr)
             allt += tr
             allh += th
@@ -287,7 +294,7 @@ def main(data):
         beat = sum(1 for x in rand_tot if x < real) / N_RANDOM
         first, second = summ(allt[:half]), summ(allt[half:])
         res[mname] = {
-            "all_full_spread": summ(allt), "all_half_spread": summ(allh), "per_pair": per_pair,
+            "your_broker_spread": summ(allt), "typical_retail_spread": summ(allh), "per_pair": per_pair,
             "first_half": first, "second_half": second,
             "split_at": str(allt[half]["time"]) if allt else None,
             "random": {"beats_%": round(beat * 100, 1), "random_median_R": round(rand_tot[N_RANDOM // 2], 1),
