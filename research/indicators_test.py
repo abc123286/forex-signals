@@ -44,6 +44,11 @@ The checks (stricter because many ideas have now been tested)
   3. Rules fixed before the test (this header).
   4. Live demo - only later.
 Each method is judged separately on each chart. Output is printed to the log only.
+
+NOTE added after the first run (4 Dec 2026): for Method 4 the random comparison was unfair - on the
+fill candle, the opposite-direction random trade could be "stopped" by prices traded BEFORE it
+entered. The re-run reports both: the original exit handling, and a FAIR version where no exit is
+counted on the fill candle (applied equally to the real method and the random tests).
 """
 import json
 import math
@@ -64,6 +69,7 @@ import scalping_test as T
 PAIRS = ["EUR/USD", "GBP/USD", "USD/JPY", "XAU/USD"]
 SPREADS = T.BROKER_SPREADS
 N_RANDOM = 1000
+FAIR_FILL = False   # see note at the end of the header
 
 
 # ---------------------------------------------------------------------------------- data
@@ -221,6 +227,8 @@ def trade(c, k, d, sl_dist, tp_dist, max_bars, entry_px, pip, spread, limit_entr
         hit_tp = x["high"] >= tp if sgn == 1 else x["low"] <= tp
         if limit_entry and j == k:
             hit_tp = False          # limit fill candle: we can't know if TP came after the fill
+            if FAIR_FILL:
+                hit_sl = False      # nor whether the SL price was traded before or after the fill
         if hit_sl:
             px, res = sl, "loss"
             break
@@ -294,5 +302,10 @@ if __name__ == "__main__":
         print(f"[{p}] daily {len(daily[p])} candles {daily[p][0]['time'].date()} -> {daily[p][-1]['time'].date()}")
         time.sleep(9)
         h4[p] = fetch_4h(p, key)
+    with open("/tmp/indicator_data.json", "w") as f:
+        json.dump({"daily": daily, "h4": h4}, f, default=str)
     out = {"4H": evaluate(h4), "DAILY": evaluate(daily)}
+    FAIR_FILL = True
+    out["4H_fairfill_order_block"] = {k: v for k, v in evaluate(h4).items() if k == "4_order_block"}
+    out["DAILY_fairfill_order_block"] = {k: v for k, v in evaluate(daily).items() if k == "4_order_block"}
     print("RESULTS_JSON " + json.dumps(out, default=str))

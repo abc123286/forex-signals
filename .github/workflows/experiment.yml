@@ -36,6 +36,13 @@ jobs:
           INTERVAL_HOURS: "4"
           TEST_DAYS: ${{ inputs.days }}
         run: python ${{ inputs.script }}
+      - name: Keep downloaded price data (for re-checks without using credits)
+        if: inputs.script == 'research/indicators_test.py'
+        uses: actions/upload-artifact@v4
+        with:
+          name: indicator-data
+          path: /tmp/indicator_data.json
+          retention-days: 7
       - name: Save results
         if: inputs.script == 'late_entry_test.py'
         run: |
