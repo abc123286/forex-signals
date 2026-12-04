@@ -227,7 +227,41 @@ def stats(rec):
             "open": sum(1 for r in rec if r["status"] == "open")}
 
 
-def update(h1_by_pair, now, send=None, data_file=None):
+NEWS_WINDOW = timedelta(minutes=60)
+
+
+def tag_news(rec, news):
+    """Note (only a note - rules unchanged) whether a trade filled or closed within 1 hour of
+    high-impact news for one of its currencies. Used later to see if news trades do worse."""
+    for r in rec:
+        if "filled_at" not in r:
+            continue
+        cur = set(r["pair"].split("/"))
+        hits = []
+        for key in ("filled_at", "closed_at"):
+            if not r.get(key):
+                continue
+            t = S.from_iso(r[key])
+            for e in news:
+                if e["currency"] in cur and abs(S.from_iso(e["time"]) - t) <= NEWS_WINDOW:
+                    hits.append(f"{key.split('_')[0]}: {e['currency']} {e['title']}")
+        r["near_news"] = bool(hits)
+        if hits:
+            r["news_events"] = sorted(set(hits))
+
+
+def news_stats(rec):
+    """Same numbers split into trades near high-impact news vs away from it."""
+    out = {}
+    for name, flag in (("near_news", True), ("away_from_news", False)):
+        sub = [r for r in rec if r["status"] in ("win", "loss", "time") and r.get("near_news") == flag]
+        w = sum(1 for r in sub if r.get("r", 0) > 0)
+        out[name] = {"closed": len(sub), "win_rate": round(100 * w / len(sub), 1) if sub else None,
+                     "total_r": round(sum(r.get("r", 0) for r in sub), 2)}
+    return out
+
+
+def update(h1_by_pair, now, send=None, data_file=None, news_log=None):
     """Rebuild the record, save it, and send messages for new events. Returns list of messages."""
     data_file = data_file or DATA_FILE
     try:
@@ -242,6 +276,13 @@ def update(h1_by_pair, now, send=None, data_file=None):
         else:                                             # prices missing this run: keep last known
             rec += [r for r in old.get("trades", []) if r["pair"] == pair]
     rec.sort(key=lambda r: r["created"])
+    # keep our own history of high-impact news (the main bot only keeps 3 weeks)
+    news = {(e["time"], e["currency"], e["title"]): e for e in old.get("news_history", [])}
+    for e in news_log or []:
+        if e.get("currency") in ("USD", "EUR", "GBP", "JPY") and e.get("time", "") >= S.iso(START - timedelta(days=1)):
+            news[(e["time"], e["currency"], e["title"])] = {k: e[k] for k in ("time", "currency", "title")}
+    news_history = sorted(news.values(), key=lambda e: e["time"])
+    tag_news(rec, news_history)
     msgs = []
     for r in rec:
         prev = old_by_id.get(r["id"])
@@ -270,7 +311,7 @@ def update(h1_by_pair, now, send=None, data_file=None):
                     "valid 20 candles, max 30 candles, one trade per pair. DEMO ONLY.",
            "backtest": {"period": "May 2023 - Dec 2026", "trades": 225, "pairs": "EUR/USD, GBP/USD, USD/JPY",
                         "avg_r": "about +0.1R to +0.2R per trade", "win_rate": "about 38-42%"},
-           "stats": stats(rec), "trades": rec}
+           "stats": stats(rec), "news_check": news_stats(rec), "trades": rec, "news_history": news_history}
     changed = json.dumps({k: v for k, v in out.items() if k != "updated"}, sort_keys=True, default=str) != \
         json.dumps({k: v for k, v in old.items() if k != "updated"}, sort_keys=True, default=str)
     try:

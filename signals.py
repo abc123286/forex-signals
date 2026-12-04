@@ -976,11 +976,11 @@ def send_demo_telegram(text):
         _send_one(token, chat.strip(), text + "\n\nDemo test only - not financial advice.")
 
 
-def run_demo_orderblock(h1_by_pair, now):
+def run_demo_orderblock(h1_by_pair, now, news_log=None):
     """Update the separate demo tracker. It can never stop the main bot."""
     try:
         import orderblock
-        msgs = orderblock.update(h1_by_pair, now, send=send_demo_telegram)
+        msgs = orderblock.update(h1_by_pair, now, send=send_demo_telegram, news_log=news_log)
         for m in msgs:
             print("[demo order block]", m.splitlines()[0], "|", m.splitlines()[1] if len(m.splitlines()) > 1 else "")
     except Exception as e:
@@ -1139,7 +1139,7 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     for subject, text, prof in outbox:
         if prof is None or prof in ALERT_PROFILES:
             notify(subject, text)
-    run_demo_orderblock(h1_for_demo, now)
+    run_demo_orderblock(h1_for_demo, now, data.get("news_log"))
     if TELEGRAM_ISSUES:
         log = data.setdefault("telegram_issues", [])
         log += [{"time": iso(now), "issue": t} for t in TELEGRAM_ISSUES]

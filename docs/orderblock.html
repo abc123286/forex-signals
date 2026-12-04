@@ -53,6 +53,9 @@
   <div class="tbl"><table><thead><tr><th>Setup</th><th>Trade</th><th>Result</th><th>Entry</th><th>SL</th><th>TP</th><th>Closed</th></tr></thead>
     <tbody id="hist"></tbody></table></div>
 
+  <h2>📰 News check</h2>
+  <div class="card muted" id="newscheck"></div>
+
   <h2>📐 Rules</h2>
   <div class="card muted" id="rules"></div>
   <p class="muted"><a href="./">← Main dashboard</a></p>
@@ -97,9 +100,12 @@ function render(d) {
     : t.status === "loss" ? `<span class="loss">❌ SL ${t.r}R</span>`
     : t.status === "time" ? `<span>⏱ ${t.r > 0 ? "+" : ""}${t.r}R</span>`
     : t.status === "expired" ? `<span class="exp">not filled</span>` : `<span class="exp">skipped</span>`;
-  document.getElementById("hist").innerHTML = done.length ? done.map(t => `<tr><td>${myt(t.created)}</td><td>${dir(t)}</td><td>${res(t)}</td>
+  document.getElementById("hist").innerHTML = done.length ? done.map(t => `<tr><td>${myt(t.created)}</td><td>${dir(t)}${t.near_news ? ' <span title="' + esc((t.news_events || []).join("; ")) + '">📰</span>' : ''}</td><td>${res(t)}</td>
       <td>${px(t.pair, t.fill_price ?? t.entry)}</td><td>${px(t.pair, t.sl)}</td><td>${px(t.pair, t.tp)}</td><td>${myt(t.closed_at)}</td></tr>`).join("")
     : `<tr><td colspan="7" class="empty">Nothing finished yet. Expect about 1 setup a week; many never fill.</td></tr>`;
+  const nc = d.news_check || {}, f = x => x && x.closed ? `${x.closed} trades · ${x.win_rate}% wins · ${x.total_r >= 0 ? "+" : ""}${x.total_r}R` : "no trades yet";
+  document.getElementById("newscheck").innerHTML = `Trades that filled or closed within 1 hour of high-impact news (📰) vs the rest. A note only - the rules do not avoid news.<br>
+    <b>Near news:</b> ${f(nc.near_news)}<br><b>Away from news:</b> ${f(nc.away_from_news)}`;
   document.getElementById("rules").innerHTML = esc(d.rules) + `<br>Spreads used: ${esc(Object.entries(d.spreads || {}).map(([k, v]) => k + " " + v + " pips").join(", "))}.`;
 }
 load().then(render);
