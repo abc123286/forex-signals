@@ -169,7 +169,7 @@ def m2_signals(c, ind, pip):
     return out
 
 
-def m3_signals(c, ind, pip):
+def m3_signals(c, ind, pip, min_range_candles=50):
     out, days = [], {}
     for i, x in enumerate(c):
         days.setdefault(x["time"].date(), []).append(i)
@@ -177,7 +177,7 @@ def m3_signals(c, ind, pip):
     for d in sorted(days):
         idx = days[d]
         rng = [i for i in idx if c[i]["time"].hour == 7]
-        if len(rng) < 50:
+        if len(rng) < min_range_candles:
             continue
         hi, lo = max(c[i]["high"] for i in rng), min(c[i]["low"] for i in rng)
         height = hi - lo
