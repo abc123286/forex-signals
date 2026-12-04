@@ -2564,6 +2564,108 @@
       "price_at_alert": 3728.53,
       "alerted_at": "2026-12-04T00:00:35Z",
       "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate"
+    },
+    {
+      "id": "moderate-XAUUSD-202612040400",
+      "profile": "moderate",
+      "pair": "XAU/USD",
+      "direction": "SELL",
+      "entry": 3689.69,
+      "sl": 3752.34,
+      "tp": 3595.73,
+      "sl_pips": 626.4,
+      "tp_pips": 939.7,
+      "rsi": 54.2,
+      "adx": 20.2,
+      "h4_trend": "down",
+      "score": 75,
+      "pros": [
+        "Daily trend agrees",
+        "Moderate trend strength (ADX 20)",
+        "Clear room to TP before the recent low",
+        "Signal candle closed in the trade's direction"
+      ],
+      "cons": [
+        "Quiet market hours (low liquidity)"
+      ],
+      "session": "Asian",
+      "interval": 4,
+      "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
+      "created": "2026-12-04T04:00:00Z",
+      "status": "open",
+      "closed_at": null,
+      "exit_price": null,
+      "price_at_alert": 3689.69,
+      "alerted_at": "2026-12-04T04:00:33Z",
+      "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate"
+    },
+    {
+      "id": "high-XAUUSD-202612040400",
+      "profile": "high",
+      "pair": "XAU/USD",
+      "direction": "SELL",
+      "entry": 3689.69,
+      "sl": 3731.46,
+      "tp": 3606.17,
+      "sl_pips": 417.6,
+      "tp_pips": 835.3,
+      "rsi": 54.2,
+      "adx": 20.2,
+      "h4_trend": "down",
+      "score": 75,
+      "pros": [
+        "Daily trend agrees",
+        "Moderate trend strength (ADX 20)",
+        "Clear room to TP before the recent low",
+        "Signal candle closed in the trade's direction"
+      ],
+      "cons": [
+        "Quiet market hours (low liquidity)"
+      ],
+      "session": "Asian",
+      "interval": 4,
+      "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
+      "created": "2026-12-04T04:00:00Z",
+      "status": "open",
+      "closed_at": null,
+      "exit_price": null,
+      "price_at_alert": 3689.69,
+      "alerted_at": "2026-12-04T04:00:33Z",
+      "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate"
+    },
+    {
+      "id": "focused-XAUUSD-202612040400",
+      "profile": "focused",
+      "pair": "XAU/USD",
+      "direction": "SELL",
+      "entry": 3689.69,
+      "sl": 3752.34,
+      "tp": 3595.73,
+      "sl_pips": 626.4,
+      "tp_pips": 939.7,
+      "rsi": 54.2,
+      "adx": 20.2,
+      "h4_trend": "down",
+      "score": 75,
+      "pros": [
+        "Daily trend agrees",
+        "Moderate trend strength (ADX 20)",
+        "Clear room to TP before the recent low",
+        "Signal candle closed in the trade's direction"
+      ],
+      "cons": [
+        "Quiet market hours (low liquidity)"
+      ],
+      "session": "Asian",
+      "interval": 4,
+      "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
+      "created": "2026-12-04T04:00:00Z",
+      "status": "open",
+      "closed_at": null,
+      "exit_price": null,
+      "price_at_alert": 3689.69,
+      "alerted_at": "2026-12-04T04:00:33Z",
+      "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate"
     }
   ],
   "news_warned": [
@@ -2636,7 +2738,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-04T03:40:20Z",
+  "updated": "2026-12-04T04:00:33Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
