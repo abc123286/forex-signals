@@ -1,0 +1,32 @@
+{
+ "updated": "2026-12-04T08:50:31Z",
+ "started": "2026-12-04T12:00:00Z",
+ "pairs": [
+  "EUR/USD",
+  "GBP/USD",
+  "USD/JPY"
+ ],
+ "spreads": {
+  "EUR/USD": 0.7,
+  "GBP/USD": 0.8,
+  "USD/JPY": 0.8
+ },
+ "rules": "SMC order block, 4H, limit at the order block edge, SL beyond it + 0.25 ATR, TP 2R, valid 20 candles, max 30 candles, one trade per pair. DEMO ONLY.",
+ "backtest": {
+  "period": "May 2023 - Dec 2026",
+  "trades": 225,
+  "pairs": "EUR/USD, GBP/USD, USD/JPY",
+  "avg_r": "about +0.1R to +0.2R per trade",
+  "win_rate": "about 38-42%"
+ },
+ "stats": {
+  "closed": 0,
+  "wins": 0,
+  "win_rate": null,
+  "total_r": 0,
+  "avg_r": null,
+  "pending": 0,
+  "open": 0
+ },
+ "trades": []
+}
