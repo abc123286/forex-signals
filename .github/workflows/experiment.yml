@@ -37,7 +37,7 @@ jobs:
           TEST_DAYS: ${{ inputs.days }}
         run: python ${{ inputs.script }}
       - name: Keep downloaded price data (for re-checks without using credits)
-        if: inputs.script == 'research/indicators_test.py'
+        if: inputs.script == 'research/indicators_test.py' || inputs.script == 'research/order_block_hourly.py'
         uses: actions/upload-artifact@v4
         with:
           name: indicator-data

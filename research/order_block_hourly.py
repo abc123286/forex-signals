@@ -7,7 +7,9 @@ Same rules as indicators_test.py Method 4. Only change: on the 4H candle where t
 fills, we look at the 1-hour candles inside it to see WHEN the entry price was reached, and only
 count stop-loss / take-profit hits AFTER that hour. Inside the fill hour itself: a stop touch counts
 as a LOSS (cautious) and a take-profit touch is not counted. Exactly the same handling is used for
-the random coin-flip comparison. Bar to pass: profit in both halves + beat 99% of random tests.
+the random coin-flip comparison. A second run ("fair fill hour") counts no exit at all inside the
+fill hour, because the price there came from one side and would unfairly stop out the opposite
+direction in the random comparison. Bar to pass: profit in both halves + beat 99% of random tests.
 """
 import json
 import os
@@ -24,6 +26,7 @@ import scalping_test as T
 import indicators_test as I
 
 CHUNKS = 5
+FAIR_HOUR = False   # True: no exit counted inside the fill hour (same for real and random)
 
 
 def fetch_1h(pair, key):
@@ -62,7 +65,7 @@ def trade_hourly(c, hours_of, k, d, sl_dist, tp_dist, max_bars, entry_px, pip, s
     else:
         for n in range(filled, len(hrs)):
             h = hrs[n]
-            hit_sl = h["low"] <= sl if sgn == 1 else h["high"] >= sl
+            hit_sl = (h["low"] <= sl if sgn == 1 else h["high"] >= sl) and (n > filled or not FAIR_HOUR)
             hit_tp = (h["high"] >= tp if sgn == 1 else h["low"] <= tp) and n > filled
             if hit_sl:
                 res, px, j_end = "loss", sl, k
@@ -147,4 +150,10 @@ if __name__ == "__main__":
             time.sleep(60)
         h1s[p] = fetch_1h(p, key)
         print(f"[{p}] {len(h1s[p])} hourly candles {h1s[p][0]['time']} -> {h1s[p][-1]['time']}")
+    with open("/tmp/indicator_data.json", "w") as f:
+        json.dump({"h1": h1s}, f, default=str)
+    print("=== cautious fill hour ===")
+    main(h1s)
+    FAIR_HOUR = True
+    print("=== fair fill hour ===")
     main(h1s)
