@@ -26,6 +26,14 @@ import scalping_test as T
 import indicators_test as I
 
 CHUNKS = 5
+# Out-of-sample check (5 Dec 2026): the SAME rules on pairs never used before.
+# Spreads: AUD/USD 0.6 is from the user's MT5 screenshot; the others are typical estimates for a
+# low-spread account (the user's exact figures for them are unknown).
+NEW_PAIR_SPREADS = {"AUD/USD": 0.6, "NZD/USD": 1.0, "USD/CAD": 1.0, "USD/CHF": 1.0,
+                    "EUR/JPY": 1.2, "GBP/JPY": 1.8, "EUR/GBP": 1.0}
+if os.getenv("TEST_PAIRS"):
+    I.PAIRS = [p.strip() for p in os.getenv("TEST_PAIRS").split(",") if p.strip()]
+    I.SPREADS = dict(I.SPREADS, **NEW_PAIR_SPREADS)
 FAIR_HOUR = False   # True: no exit counted inside the fill hour (same for real and random)
 
 
