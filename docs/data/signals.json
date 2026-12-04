@@ -2530,6 +2530,40 @@
           "score_band": "50-69"
         }
       }
+    },
+    {
+      "id": "low-XAUUSD-202612040000",
+      "profile": "low",
+      "pair": "XAU/USD",
+      "direction": "SELL",
+      "entry": 3728.53,
+      "sl": 3808.6,
+      "tp": 3648.47,
+      "sl_pips": 800.7,
+      "tp_pips": 800.7,
+      "rsi": 61.5,
+      "adx": 20.4,
+      "h4_trend": "down",
+      "score": 75,
+      "pros": [
+        "Daily trend agrees",
+        "Moderate trend strength (ADX 20)",
+        "Clear room to TP before the recent low",
+        "Signal candle closed in the trade's direction"
+      ],
+      "cons": [
+        "Quiet market hours (low liquidity)"
+      ],
+      "session": "Asian",
+      "interval": 4,
+      "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 65",
+      "created": "2026-12-04T00:00:00Z",
+      "status": "open",
+      "closed_at": null,
+      "exit_price": null,
+      "price_at_alert": 3728.53,
+      "alerted_at": "2026-12-04T00:00:35Z",
+      "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate"
     }
   ],
   "news_warned": [
@@ -2602,7 +2636,7 @@
       "previous": "4.3%"
     }
   ],
-  "updated": "2026-12-03T23:30:28Z",
+  "updated": "2026-12-04T00:00:35Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
