@@ -6,7 +6,7 @@ on:
       script:
         description: "Test script to run"
         type: choice
-        options: ["late_entry_test.py", "research/momentum_test.py", "research/carry_trend_test.py", "research/scalping_test.py", "research/london_breakout_test.py"]
+        options: ["late_entry_test.py", "research/momentum_test.py", "research/carry_trend_test.py", "research/scalping_test.py", "research/london_breakout_test.py", "research/api_usage.py"]
         default: "late_entry_test.py"
       days:
         description: "London breakout only: days of history (blank = 730)"
