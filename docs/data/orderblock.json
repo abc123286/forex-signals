@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:00:38Z",
+ "updated": "2026-12-04T14:50:26Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -28,5 +28,34 @@
   "pending": 0,
   "open": 0
  },
- "trades": []
+ "news_check": {
+  "near_news": {
+   "closed": 0,
+   "win_rate": null,
+   "total_r": 0
+  },
+  "away_from_news": {
+   "closed": 0,
+   "win_rate": null,
+   "total_r": 0
+  }
+ },
+ "trades": [],
+ "news_history": [
+  {
+   "time": "2026-12-04T13:30:00Z",
+   "currency": "USD",
+   "title": "Average Hourly Earnings m/m"
+  },
+  {
+   "time": "2026-12-04T13:30:00Z",
+   "currency": "USD",
+   "title": "Non-Farm Employment Change"
+  },
+  {
+   "time": "2026-12-04T13:30:00Z",
+   "currency": "USD",
+   "title": "Unemployment Rate"
+  }
+ ]
 }
