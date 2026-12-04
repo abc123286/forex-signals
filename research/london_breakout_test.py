@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import signals as S
 import scalping_test as T
 
-TARGET_DAYS = 730
+TARGET_DAYS = int(os.getenv("TEST_DAYS") or 730)   # how far back to download (default ~2 years)
 
 
 def fetch_5min(pair, key):
