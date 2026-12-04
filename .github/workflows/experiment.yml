@@ -6,7 +6,7 @@ on:
       script:
         description: "Test script to run"
         type: choice
-        options: ["late_entry_test.py", "research/momentum_test.py", "research/carry_trend_test.py", "research/scalping_test.py", "research/london_breakout_test.py", "research/api_usage.py", "research/value_test.py", "research/indicators_test.py", "research/order_block_hourly.py"]
+        options: ["late_entry_test.py", "research/momentum_test.py", "research/carry_trend_test.py", "research/scalping_test.py", "research/london_breakout_test.py", "research/api_usage.py", "research/value_test.py", "research/indicators_test.py", "research/order_block_hourly.py", "research/save_history.py"]
         default: "late_entry_test.py"
       pairs:
         description: "Order-block re-check only: comma-separated pairs (blank = original 4)"
@@ -48,6 +48,17 @@ jobs:
           name: indicator-data
           path: /tmp/indicator_data.json
           retention-days: 7
+      - name: Save downloaded price history
+        if: inputs.script == 'research/save_history.py'
+        run: |
+          git config user.name "forex-bot"
+          git config user.email "forex-bot@users.noreply.github.com"
+          git add research/data
+          git commit -m "Research: save hourly price history" || exit 0
+          for attempt in 1 2 3 4; do
+            git pull --rebase -X theirs && git push && break
+            sleep $((attempt * 5))
+          done
       - name: Save results
         if: inputs.script == 'late_entry_test.py'
         run: |
