@@ -273,7 +273,11 @@ def update(h1_by_pair, now, send=None, data_file=None):
            "stats": stats(rec), "trades": rec}
     changed = json.dumps({k: v for k, v in out.items() if k != "updated"}, sort_keys=True, default=str) != \
         json.dumps({k: v for k, v in old.items() if k != "updated"}, sort_keys=True, default=str)
-    if changed or not os.path.exists(data_file):
+    try:
+        stale = now - S.from_iso(old["updated"]) > timedelta(minutes=50)   # refresh "updated" about hourly
+    except Exception:
+        stale = True
+    if changed or stale or not os.path.exists(data_file):
         with open(data_file, "w") as f:
             json.dump(out, f, indent=1, default=str)
     if send:
