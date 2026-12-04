@@ -969,6 +969,24 @@ def weekend_recheck(data, now):
     return True
 
 
+def send_demo_telegram(text):
+    """Demo order-block alerts go ONLY to their own Telegram group (TELEGRAM_OB_CHAT_ID)."""
+    token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_OB_CHAT_ID")
+    if token and chat:
+        _send_one(token, chat.strip(), text + "\n\nDemo test only - not financial advice.")
+
+
+def run_demo_orderblock(h1_by_pair, now):
+    """Update the separate demo tracker. It can never stop the main bot."""
+    try:
+        import orderblock
+        msgs = orderblock.update(h1_by_pair, now, send=send_demo_telegram)
+        for m in msgs:
+            print("[demo order block]", m.splitlines()[0], "|", m.splitlines()[1] if len(m.splitlines()) > 1 else "")
+    except Exception as e:
+        print("Demo order-block tracker error (main bot not affected):", e)
+
+
 def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     now = now or datetime.now(timezone.utc)
     api_key = os.getenv("TWELVEDATA_API_KEY", "")
@@ -1008,6 +1026,7 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
             data["news"] = upcoming
             changed = True
 
+    h1_for_demo = {}     # hourly prices shared with the demo order-block tracker (no extra downloads)
     for n, pair in enumerate(PAIRS):
         if n:
             time.sleep(2)   # stay inside the free plan's per-minute limit
@@ -1018,6 +1037,8 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
             continue
         candles = clean_candles(pair, candles)            # no fake weekend quotes
         closed = [c for c in candles if c["time"] + timedelta(hours=INTERVAL_HOURS) <= now]
+        if INTERVAL_HOURS == 1:
+            h1_for_demo[pair] = closed
         ind = indicators(closed) if len(closed) > EMA_SLOW + 15 else None
         closed4 = build_candles(closed, 4, now) if INTERVAL_HOURS == 1 else closed
         ind4 = indicators(closed4, 4) if len(closed4) > EMA_SLOW + 15 else None
@@ -1118,6 +1139,7 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     for subject, text, prof in outbox:
         if prof is None or prof in ALERT_PROFILES:
             notify(subject, text)
+    run_demo_orderblock(h1_for_demo, now)
     if TELEGRAM_ISSUES:
         log = data.setdefault("telegram_issues", [])
         log += [{"time": iso(now), "issue": t} for t in TELEGRAM_ISSUES]
@@ -1148,7 +1170,9 @@ def resend_last_result():
 
 
 if __name__ == "__main__":
-    if "--find-chats" in sys.argv:
+    if "--test-demo" in sys.argv:
+        send_demo_telegram("🧪 <b>[DEMO] Order block tracker</b>\nTest message: this group will receive demo order-block setups, fills and results.")
+    elif "--find-chats" in sys.argv:
         find_telegram_chats()
     elif "--resend-last" in sys.argv:
         resend_last_result()

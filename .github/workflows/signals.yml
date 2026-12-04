@@ -14,6 +14,10 @@ on:
         description: "Only re-send the latest TP/SL result to Telegram"
         type: boolean
         default: false
+      test_demo:
+        description: "Only send a test message to the demo order-block Telegram group"
+        type: boolean
+        default: false
       find_chats:
         description: "Only list Telegram groups the bot was added to (to get the group ID)"
         type: boolean
@@ -44,12 +48,15 @@ jobs:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_OB_CHAT_ID: ${{ secrets.TELEGRAM_OB_CHAT_ID }}
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
         run: |
           export SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
-          if [ "${{ inputs.find_chats }}" = "true" ]; then
+          if [ "${{ inputs.test_demo }}" = "true" ]; then
+            python signals.py --test-demo
+          elif [ "${{ inputs.find_chats }}" = "true" ]; then
             python signals.py --find-chats
           elif [ "${{ inputs.resend_last_result }}" = "true" ]; then
             python signals.py --resend-last
@@ -64,6 +71,7 @@ jobs:
           git config user.name "forex-bot"
           git config user.email "forex-bot@users.noreply.github.com"
           git add docs/data/signals.json
+          if [ -f docs/data/orderblock.json ]; then git add docs/data/orderblock.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update signal history"
             for attempt in 1 2 3 4; do

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Block Demo Tracker</title>
+<style>
+  :root { --bg:#0f1420; --card:#171e2e; --line:#26304a; --text:#e6e9f0; --muted:#8a93a8;
+          --green:#2ecc71; --red:#ff5c5c; --amber:#f5b041; --blue:#5aa9ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .wrap { max-width:980px; margin:0 auto; padding:16px; }
+  h1 { font-size:20px; margin:4px 0 2px; }
+  .sub { color:var(--muted); font-size:13px; }
+  .demo { display:inline-block; background:var(--amber); color:#1b1b1b; font-weight:700; font-size:12px;
+          padding:2px 8px; border-radius:999px; margin-left:6px; vertical-align:middle; }
+  .warn { background:#2a2414; border:1px solid #5a4a1a; color:#f3d79a; border-radius:10px; padding:10px 12px; margin:12px 0; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin:12px 0; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
+  .stat .k { color:var(--muted); font-size:12px; } .stat .v { font-size:20px; font-weight:700; margin-top:2px; }
+  h2 { font-size:16px; margin:20px 0 8px; }
+  .cards { display:grid; gap:10px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .row { display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+  .buy { color:var(--green); font-weight:700; } .sell { color:var(--red); font-weight:700; }
+  .muted { color:var(--muted); font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; }
+  .tbl { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  .pill { font-size:12px; padding:2px 8px; border-radius:999px; background:#22304d; }
+  .win { color:var(--green); } .loss { color:var(--red); } .exp { color:var(--muted); }
+  .empty { color:var(--muted); font-size:13px; padding:10px 2px; }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🧪 Order Block Tracker <span class="demo">DEMO ONLY</span></h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div class="warn">This is a live <b>test</b> of a method that passed past-data checks (4H SMC order block,
+    EUR/USD · GBP/USD · USD/JPY). It is <b>not proven</b>. Use a demo account only. Not financial advice.</div>
+
+  <div class="grid" id="stats"></div>
+
+  <h2>⏳ Pending orders (waiting for price to come back)</h2>
+  <div class="cards" id="pending"></div>
+
+  <h2>🔵 Open trades</h2>
+  <div class="cards" id="open"></div>
+
+  <h2>📜 History</h2>
+  <div class="tbl"><table><thead><tr><th>Setup</th><th>Trade</th><th>Result</th><th>Entry</th><th>SL</th><th>TP</th><th>Closed</th></tr></thead>
+    <tbody id="hist"></tbody></table></div>
+
+  <h2>📐 Rules</h2>
+  <div class="card muted" id="rules"></div>
+  <p class="muted"><a href="./">← Main dashboard</a></p>
+</div>
+<script>
+const RAW = "https://raw.githubusercontent.com/abc123286/forex-signals/main/docs/data/orderblock.json";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const myt = s => s ? new Date(s).toLocaleString("en-GB", {timeZone:"Asia/Kuala_Lumpur", weekday:"short", day:"2-digit", month:"short", hour:"2-digit", minute:"2-digit"}) + " MYT" : "–";
+const px = (pair, x) => x == null ? "–" : Number(x).toFixed(pair.includes("JPY") ? 3 : 5);
+const dir = t => `<span class="${t.dir === "BUY" ? "buy" : "sell"}">${esc(t.dir)}</span> ${esc(t.pair)}`;
+
+async function load() {
+  for (const url of [RAW + "?t=" + Date.now(), "data/orderblock.json?t=" + Date.now()]) {
+    try { const r = await fetch(url, {cache:"no-store"}); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  return null;
+}
+
+function render(d) {
+  if (!d) { document.getElementById("sub").textContent = "No data yet - the tracker starts with the bot's next run."; return; }
+  const tr = d.trades || [], s = d.stats || {};
+  document.getElementById("sub").textContent = `Started ${myt(d.started)} · updated ${myt(d.updated)}`;
+  const st = [
+    ["Closed trades", s.closed ?? 0], ["Win rate", s.win_rate == null ? "–" : s.win_rate + "%"],
+    ["Total", (s.total_r ?? 0) >= 0 ? "+" + (s.total_r ?? 0) + "R" : s.total_r + "R"],
+    ["Avg per trade", s.avg_r == null ? "–" : (s.avg_r >= 0 ? "+" : "") + s.avg_r + "R"],
+    ["Backtest avg", "+0.1 to +0.2R"], ["Pending / open", `${s.pending ?? 0} / ${s.open ?? 0}`]];
+  document.getElementById("stats").innerHTML = st.map(([k, v]) => `<div class="stat"><div class="k">${k}</div><div class="v">${esc(v)}</div></div>`).join("");
+
+  const card = (t, extra) => `<div class="card"><div class="row"><div>${dir(t)} <span class="pill">${t.status === "pending" ? (t.dir === "BUY" ? "BUY LIMIT" : "SELL LIMIT") : "OPEN"}</span></div>
+      <div class="muted">${extra}</div></div>
+      <div class="row" style="margin-top:6px"><div>Entry <b>${px(t.pair, t.fill_price ?? t.entry)}</b></div>
+      <div>SL <b class="loss">${px(t.pair, t.sl)}</b> <span class="muted">(${t.sl_pips} pips)</span></div>
+      <div>TP <b class="win">${px(t.pair, t.tp)}</b> <span class="muted">(${t.tp_pips} pips)</span></div></div></div>`;
+  const pend = tr.filter(t => t.status === "pending");
+  document.getElementById("pending").innerHTML = pend.length ? pend.map(t => card(t, "valid until " + myt(t.valid_until))).join("") : `<div class="empty">No pending orders right now.</div>`;
+  const op = tr.filter(t => t.status === "open");
+  document.getElementById("open").innerHTML = op.length ? op.map(t => card(t, "filled " + myt(t.filled_at))).join("") : `<div class="empty">No open trades.</div>`;
+
+  const done = tr.filter(t => !["pending", "open"].includes(t.status)).reverse();
+  const res = t => t.status === "win" ? `<span class="win">✅ TP ${t.r > 0 ? "+" : ""}${t.r}R</span>`
+    : t.status === "loss" ? `<span class="loss">❌ SL ${t.r}R</span>`
+    : t.status === "time" ? `<span>⏱ ${t.r > 0 ? "+" : ""}${t.r}R</span>`
+    : t.status === "expired" ? `<span class="exp">not filled</span>` : `<span class="exp">skipped</span>`;
+  document.getElementById("hist").innerHTML = done.length ? done.map(t => `<tr><td>${myt(t.created)}</td><td>${dir(t)}</td><td>${res(t)}</td>
+      <td>${px(t.pair, t.fill_price ?? t.entry)}</td><td>${px(t.pair, t.sl)}</td><td>${px(t.pair, t.tp)}</td><td>${myt(t.closed_at)}</td></tr>`).join("")
+    : `<tr><td colspan="7" class="empty">Nothing finished yet. Expect about 1 setup a week; many never fill.</td></tr>`;
+  document.getElementById("rules").innerHTML = esc(d.rules) + `<br>Spreads used: ${esc(Object.entries(d.spreads || {}).map(([k, v]) => k + " " + v + " pips").join(", "))}.`;
+}
+load().then(render);
+setInterval(() => load().then(render), 120000);
+</script>
+</body>
+</html>
