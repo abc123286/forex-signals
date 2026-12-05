@@ -14,6 +14,10 @@ on:
         description: "Only re-send the latest TP/SL result to Telegram"
         type: boolean
         default: false
+      test_fvg:
+        description: "Only send a test message to the fair value gap demo Telegram group"
+        type: boolean
+        default: false
       test_demo:
         description: "Only send a test message to the demo order-block Telegram group"
         type: boolean
@@ -49,12 +53,15 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_OB_CHAT_ID: ${{ secrets.TELEGRAM_OB_CHAT_ID }}
+          TELEGRAM_FVG_CHAT_ID: ${{ secrets.TELEGRAM_FVG_CHAT_ID }}
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
         run: |
           export SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
-          if [ "${{ inputs.test_demo }}" = "true" ]; then
+          if [ "${{ inputs.test_fvg }}" = "true" ]; then
+            python signals.py --test-fvg
+          elif [ "${{ inputs.test_demo }}" = "true" ]; then
             python signals.py --test-demo
           elif [ "${{ inputs.find_chats }}" = "true" ]; then
             python signals.py --find-chats
@@ -72,6 +79,10 @@ jobs:
           git config user.email "forex-bot@users.noreply.github.com"
           git add docs/data/signals.json
           if [ -f docs/data/orderblock.json ]; then git add docs/data/orderblock.json; fi
+          if [ -f docs/data/fvg.json ]; then git add docs/data/fvg.json; fi
+          for f in data/history/USDCAD_1h.csv data/history/NZDUSD_1h.csv data/history/EURGBP_1h.csv; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m "Update signal history"
             for attempt in 1 2 3 4; do

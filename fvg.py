@@ -12,10 +12,14 @@ Rules are exactly those that passed research/smc_batch_test.py (idea 1, pre-regi
     demo tracker). Pairs: EUR/USD, GBP/USD, USD/JPY.
 """
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import signals as S
 import orderblock as OB
+
+PAIRS = ["GBP/USD", "USD/CAD", "NZD/USD", "EUR/GBP"]
+EXTRA_PAIRS = ["USD/CAD", "NZD/USD", "EUR/GBP"]          # not downloaded by the main bot
+SPREADS = {"GBP/USD": 0.8, "USD/CAD": 1.0, "NZD/USD": 1.0, "EUR/GBP": 1.0}
 
 START = datetime(2026, 12, 5, 4, 0, tzinfo=timezone.utc)      # demo record starts 5 Dec 2026, 12pm MYT
 DATA_FILE = os.path.join(S.ROOT, "docs", "data", "fvg.json")
@@ -23,8 +27,11 @@ HEAD = "🧪 <b>[DEMO] Fair value gap</b>"
 RULES = ("Fair value gap, 4H: candle 2 body > 1 ATR and a gap of at least 0.3 ATR between candle 1 and 3. "
          "Limit at the gap edge, SL beyond the gap + 0.25 ATR, TP 2R, valid 20 candles, max 30 candles, "
          "one trade per pair. DEMO ONLY.")
-BACKTEST = {"period": "Apr 2023 - Jun 2026 (+ hidden Jun-Dec 2026)", "trades": "627 on these 3 pairs (2,012 on 10 pairs)",
-            "pairs": "EUR/USD, GBP/USD, USD/JPY", "avg_r": "about +0.07 to +0.08R per trade", "win_rate": "about 38-39%"}
+BACKTEST = {"period": "Apr 2023 - Jun 2026, then hidden Jun-Dec 2026",
+            "trades": "about 814 before June + 136 in the hidden months (these 4 pairs)",
+            "pairs": "GBP/USD, USD/CAD, NZD/USD, EUR/GBP",
+            "avg_r": "before June about +0.1R, hidden months about +0.27R per trade (pairs chosen after seeing results)",
+            "win_rate": "about 38-40%"}
 
 
 def find_setups(c, atr):
@@ -48,6 +55,25 @@ def find_setups(c, atr):
     return out
 
 
+def extra_prices(now, api_key, fetch=None):
+    """Hourly candles for the 3 extra pairs. Downloads at most once an hour (first run of the hour, or if
+    the saved prices are more than 2 hours old); otherwise uses the saved history."""
+    fetch = fetch or S.fetch_candles
+    out = {}
+    for pair in EXTRA_PAIRS:
+        hist = S.load_history(pair)
+        stale = not hist or now - hist[-1]["time"] > timedelta(hours=2)
+        if now.minute < 10 or stale:
+            try:
+                hist = S.merge_candles(hist, fetch(pair, api_key, 300))
+                S.save_history(pair, hist[-6000:])
+            except Exception as e:
+                print(f"[fvg] {pair}: price download failed ({e}); using saved prices")
+        out[pair] = [c for c in S.clean_candles(pair, hist) if c["time"] + timedelta(hours=1) <= now]
+    return out
+
+
 def update(h1_by_pair, now, send=None, data_file=None, news_log=None):
     return OB.update(h1_by_pair, now, send=send, data_file=data_file or DATA_FILE, news_log=news_log,
-                     finder=find_setups, start=START, head=HEAD, rules=RULES, backtest=BACKTEST)
+                     finder=find_setups, start=START, head=HEAD, rules=RULES, backtest=BACKTEST,
+                     pairs=PAIRS, spreads=SPREADS)

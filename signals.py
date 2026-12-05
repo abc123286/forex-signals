@@ -987,6 +987,26 @@ def run_demo_orderblock(h1_by_pair, now, news_log=None):
         print("Demo order-block tracker error (main bot not affected):", e)
 
 
+def send_fvg_telegram(text):
+    """Fair value gap demo alerts go ONLY to their own Telegram group (TELEGRAM_FVG_CHAT_ID)."""
+    token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_FVG_CHAT_ID")
+    if token and chat:
+        _send_one(token, chat.strip(), text + "\n\nDemo test only - not financial advice.")
+
+
+def run_demo_fvg(h1_for_demo, now, news_log=None, fetch=None):
+    """Update the separate fair value gap demo tracker. It can never stop the main bot."""
+    try:
+        import fvg
+        h1 = {"GBP/USD": h1_for_demo["GBP/USD"]} if "GBP/USD" in h1_for_demo else {}
+        h1.update(fvg.extra_prices(now, os.getenv("TWELVEDATA_API_KEY", ""), fetch=fetch))
+        msgs = fvg.update(h1, now, send=send_fvg_telegram, news_log=news_log)
+        for m in msgs:
+            print("[demo fvg]", m.splitlines()[0], "|", m.splitlines()[1] if len(m.splitlines()) > 1 else "")
+    except Exception as e:
+        print("Demo fair value gap tracker error (main bot not affected):", e)
+
+
 def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     now = now or datetime.now(timezone.utc)
     api_key = os.getenv("TWELVEDATA_API_KEY", "")
@@ -1140,6 +1160,7 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
         if prof is None or prof in ALERT_PROFILES:
             notify(subject, text)
     run_demo_orderblock(h1_for_demo, now, data.get("news_log"))
+    run_demo_fvg(h1_for_demo, now, data.get("news_log"), fetch=None if fetch is fetch_candles else fetch)
     if TELEGRAM_ISSUES:
         log = data.setdefault("telegram_issues", [])
         log += [{"time": iso(now), "issue": t} for t in TELEGRAM_ISSUES]
@@ -1170,7 +1191,9 @@ def resend_last_result():
 
 
 if __name__ == "__main__":
-    if "--test-demo" in sys.argv:
+    if "--test-fvg" in sys.argv:
+        send_fvg_telegram("🧪 <b>[DEMO] Fair value gap tracker</b>\nTest message: this group will receive demo fair value gap setups (GBP/USD, USD/CAD, NZD/USD, EUR/GBP), fills and results.")
+    elif "--test-demo" in sys.argv:
         send_demo_telegram("🧪 <b>[DEMO] Order block tracker</b>\nTest message: this group will receive demo order-block setups, fills and results.")
     elif "--find-chats" in sys.argv:
         find_telegram_chats()

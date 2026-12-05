@@ -101,13 +101,13 @@ def find_setups(c, atr):
     return out
 
 
-def build_record(pair, h1, now, finder=None, start=None):
+def build_record(pair, h1, now, finder=None, start=None, spreads=None):
     """Rebuild every setup and trade for one pair from hourly candles (closed candles only)."""
     c = S.build_candles(h1, 4, now)
     if len(c) < 30:
         return []
     atr = _atr(c)
-    pip, spread = S.pip_size(pair), SPREADS[pair]
+    pip, spread = S.pip_size(pair), (spreads or SPREADS)[pair]
     hours = {}
     for h in h1:
         b = h["time"].replace(hour=h["time"].hour - h["time"].hour % 4, minute=0, second=0, microsecond=0)
@@ -265,7 +265,7 @@ def news_stats(rec):
 
 
 def update(h1_by_pair, now, send=None, data_file=None, news_log=None, finder=None, start=None,
-           head=None, rules=None, backtest=None):
+           head=None, rules=None, backtest=None, pairs=None, spreads=None):
     """Rebuild the record, save it, and send messages for new events. Returns list of messages."""
     data_file = data_file or DATA_FILE
     try:
@@ -274,16 +274,16 @@ def update(h1_by_pair, now, send=None, data_file=None, news_log=None, finder=Non
         old = {}
     old_by_id = {r["id"]: r for r in old.get("trades", [])}
     rec = []
-    for pair in PAIRS:
+    for pair in (pairs or PAIRS):
         if pair in h1_by_pair:
-            rec += build_record(pair, h1_by_pair[pair], now, finder=finder, start=start)
+            rec += build_record(pair, h1_by_pair[pair], now, finder=finder, start=start, spreads=spreads)
         else:                                             # prices missing this run: keep last known
             rec += [r for r in old.get("trades", []) if r["pair"] == pair]
     rec.sort(key=lambda r: r["created"])
     # keep our own history of high-impact news (the main bot only keeps 3 weeks)
     news = {(e["time"], e["currency"], e["title"]): e for e in old.get("news_history", [])}
     for e in news_log or []:
-        if e.get("currency") in ("USD", "EUR", "GBP", "JPY") and e.get("time", "") >= S.iso((start or START) - timedelta(days=1)):
+        if e.get("currency") in {x for p in (pairs or PAIRS) for x in p.split("/")} and e.get("time", "") >= S.iso((start or START) - timedelta(days=1)):
             news[(e["time"], e["currency"], e["title"])] = {k: e[k] for k in ("time", "currency", "title")}
     news_history = sorted(news.values(), key=lambda e: e["time"])
     tag_news(rec, news_history)
@@ -310,7 +310,7 @@ def update(h1_by_pair, now, send=None, data_file=None, news_log=None, finder=Non
             msgs.append(message_for(r, st, head))
         elif st in ("expired", "skipped"):
             msgs.append(message_for(r, st, head))
-    out = {"updated": S.iso(now), "started": S.iso(start or START), "pairs": PAIRS, "spreads": SPREADS,
+    out = {"updated": S.iso(now), "started": S.iso(start or START), "pairs": pairs or PAIRS, "spreads": spreads or SPREADS,
            "rules": rules or "SMC order block, 4H, limit at the order block edge, SL beyond it + 0.25 ATR, TP 2R, "
                     "valid 20 candles, max 30 candles, one trade per pair. DEMO ONLY.",
            "backtest": backtest or {"period": "May 2023 - Dec 2026", "trades": 225, "pairs": "EUR/USD, GBP/USD, USD/JPY",
