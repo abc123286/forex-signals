@@ -1,0 +1,196 @@
+{
+ "generated": "2026-12-05T04:06:28Z",
+ "calendar": {
+  "events": 16253,
+  "time_filled_from_table": 4667,
+  "dropped_no_time": 783,
+  "table_checked_rows": 816,
+  "table_agrees_pct": 98.0
+ },
+ "window": [
+  "2023-06-01",
+  "2025-03-25"
+ ],
+ "systems": {
+  "Forex signals 2 (order block)": {
+   "cautious": {
+    "none": {
+     "trades": 120,
+     "win_%": 40.8,
+     "total_R": 22.2,
+     "other_pairs_R": -41.8
+    },
+    "A": {
+     "trades": 72,
+     "win_%": 44.4,
+     "total_R": 21.5,
+     "change_R": -0.7,
+     "other_pairs_change_R": 19.6,
+     "orders_cancelled": 52,
+     "beats_random_%": 88.3
+    },
+    "B": {
+     "trades": 123,
+     "win_%": 52.0,
+     "total_R": 18.0,
+     "change_R": -4.2,
+     "other_pairs_change_R": 16.3,
+     "trades_closed_early": 70,
+     "beats_random_close_%": 60.5
+    },
+    "C": {
+     "trades": 72,
+     "win_%": 51.4,
+     "total_R": 11.5,
+     "change_R": -10.7,
+     "other_pairs_change_R": 31.0,
+     "trades_closed_early": 44,
+     "beats_random_close_%": 8.0
+    },
+    "D": {
+     "trades": 46,
+     "win_%": 47.8,
+     "total_R": 18.9,
+     "change_R": -3.3,
+     "other_pairs_change_R": 32.7,
+     "orders_cancelled": 79,
+     "beats_random_%": 92.9
+    }
+   },
+   "fair": {
+    "none": {
+     "trades": 120,
+     "win_%": 43.3,
+     "total_R": 31.2,
+     "other_pairs_R": -29.8
+    },
+    "A": {
+     "trades": 72,
+     "win_%": 45.8,
+     "total_R": 24.5,
+     "change_R": -6.7,
+     "other_pairs_change_R": 13.6,
+     "orders_cancelled": 52,
+     "beats_random_%": 81.3
+    },
+    "B": {
+     "trades": 123,
+     "win_%": 54.5,
+     "total_R": 24.3,
+     "change_R": -6.9,
+     "other_pairs_change_R": 14.6,
+     "trades_closed_early": 74,
+     "beats_random_close_%": 36.0
+    },
+    "C": {
+     "trades": 72,
+     "win_%": 52.8,
+     "total_R": 12.2,
+     "change_R": -19.0,
+     "other_pairs_change_R": 24.6,
+     "trades_closed_early": 47,
+     "beats_random_close_%": 1.0
+    },
+    "D": {
+     "trades": 46,
+     "win_%": 50.0,
+     "total_R": 21.9,
+     "change_R": -9.3,
+     "other_pairs_change_R": 26.7,
+     "orders_cancelled": 79,
+     "beats_random_%": 91.8
+    }
+   }
+  },
+  "Forex signals 3 (fair value gap)": {
+   "cautious": {
+    "none": {
+     "trades": 449,
+     "win_%": 40.3,
+     "total_R": 40.7,
+     "other_pairs_R": -2.4
+    },
+    "A": {
+     "trades": 383,
+     "win_%": 41.8,
+     "total_R": 50.0,
+     "change_R": 9.3,
+     "other_pairs_change_R": 5.5,
+     "orders_cancelled": 91,
+     "beats_random_%": 92.0
+    },
+    "B": {
+     "trades": 503,
+     "win_%": 48.9,
+     "total_R": 22.6,
+     "change_R": -18.1,
+     "other_pairs_change_R": -10.8,
+     "trades_closed_early": 288,
+     "beats_random_close_%": 77.0
+    },
+    "C": {
+     "trades": 422,
+     "win_%": 50.9,
+     "total_R": 33.0,
+     "change_R": -7.7,
+     "other_pairs_change_R": -3.2,
+     "trades_closed_early": 248,
+     "beats_random_close_%": 52.5
+    },
+    "D": {
+     "trades": 371,
+     "win_%": 41.5,
+     "total_R": 48.1,
+     "change_R": 7.4,
+     "other_pairs_change_R": 5.2,
+     "orders_cancelled": 116,
+     "beats_random_%": 89.9
+    }
+   },
+   "fair": {
+    "none": {
+     "trades": 449,
+     "win_%": 40.3,
+     "total_R": 40.7,
+     "other_pairs_R": 15.6
+    },
+    "A": {
+     "trades": 383,
+     "win_%": 41.8,
+     "total_R": 50.0,
+     "change_R": 9.3,
+     "other_pairs_change_R": -3.5,
+     "orders_cancelled": 91,
+     "beats_random_%": 92.0
+    },
+    "B": {
+     "trades": 503,
+     "win_%": 48.9,
+     "total_R": 19.8,
+     "change_R": -20.9,
+     "other_pairs_change_R": -13.8,
+     "trades_closed_early": 291,
+     "beats_random_close_%": 66.0
+    },
+    "C": {
+     "trades": 422,
+     "win_%": 50.9,
+     "total_R": 33.0,
+     "change_R": -7.7,
+     "other_pairs_change_R": -11.0,
+     "trades_closed_early": 248,
+     "beats_random_close_%": 52.5
+    },
+    "D": {
+     "trades": 371,
+     "win_%": 41.5,
+     "total_R": 48.1,
+     "change_R": 7.4,
+     "other_pairs_change_R": 2.2,
+     "orders_cancelled": 116,
+     "beats_random_%": 89.9
+    }
+   }
+  }
+ }
+}
