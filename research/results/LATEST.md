@@ -18,14 +18,14 @@ Same rules as the live bots, re-tested on the research library with the newest w
 
 ## Forex signals (main bot) - its own weekly backtest
 
-Period 2023-06-07 -> 2026-11-30
+Period 2023-06-14 -> 2026-12-04
 
 | Level | Trades | Win % | Total |
 |---|---|---|---|
-| low | 156 | 49.4 | -2.0R |
-| moderate | 372 | 38.0 | -17.89R |
-| high | 760 | 32.4 | -22.0R |
-| focused | 89 | 43.2 | +7.61R |
+| low | 156 | 50.0 | +0.0R |
+| moderate | 373 | 37.9 | -18.89R |
+| high | 760 | 32.5 | -19.0R |
+| focused | 91 | 42.2 | +5.61R |
 
 ## Forex signals 2 - order block
 

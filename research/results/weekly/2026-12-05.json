@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T03:43:24Z",
+ "generated": "2026-12-05T13:40:01Z",
  "library": {
   "EUR/USD": "22703 candles 2023-04-03 -> 2026-12-04 21:00:00+00:00 (+0 new)",
   "GBP/USD": "22698 candles 2023-04-04 -> 2026-12-04 21:00:00+00:00 (+0 new)",
@@ -15,28 +15,28 @@
   "EUR/GBP": "22735 candles 2023-03-31 -> 2026-12-04 21:00:00+00:00 (+0 new)"
  },
  "forex_signals_main": {
-  "generated": "2026-11-30T05:40:53Z",
-  "period": "2023-06-07 -> 2026-11-30",
+  "generated": "2026-12-05T10:53:21Z",
+  "period": "2023-06-14 -> 2026-12-04",
   "levels": {
    "low": {
     "trades": 156,
-    "win_%": 49.4,
-    "total_R": -2.0
+    "win_%": 50.0,
+    "total_R": 0.0
    },
    "moderate": {
-    "trades": 372,
-    "win_%": 38.0,
-    "total_R": -17.89
+    "trades": 373,
+    "win_%": 37.9,
+    "total_R": -18.89
    },
    "high": {
     "trades": 760,
-    "win_%": 32.4,
-    "total_R": -22.0
+    "win_%": 32.5,
+    "total_R": -19.0
    },
    "focused": {
-    "trades": 89,
-    "win_%": 43.2,
-    "total_R": 7.61
+    "trades": 91,
+    "win_%": 42.2,
+    "total_R": 5.61
    }
   }
  },
