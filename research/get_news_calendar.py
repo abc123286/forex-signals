@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Download a public archive of the Forex Factory calendar (Hugging Face dataset, 2007 -> Apr 2025)
 and keep only HIGH-impact events for the 8 currencies we trade. Saves research/data/ff_calendar_high.csv.gz
-(time in UTC). Used by research/news_filter_test.py. Costs no Twelve Data credits."""
+(raw Forex Factory wall-clock time as shown in Tehran time, UTC+3:30; the archive mislabels
+summer rows as +04:30 and gives "no time" events 00:00 - research/news_calendar.py fixes both). Used by research/news_filter_test.py. Costs no Twelve Data credits."""
 import csv
 import gzip
 import io
 import os
-from datetime import datetime, timezone
+from datetime import datetime
 
 import requests
 
@@ -16,13 +17,11 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "ff_calen
 
 
 def parse(s):
+    """Keep the wall-clock part and the offset text exactly as stored."""
     s = s.strip()
-    if len(s) >= 5 and s[-5] in "+-" and s[-3] != ":":
-        s = s[:-2] + ":" + s[-2:]                     # +0330 -> +03:30
-    t = datetime.fromisoformat(s)
-    if t.tzinfo is None:
-        return None
-    return t.astimezone(timezone.utc)
+    wall, off = s[:19], s[19:].strip()
+    datetime.fromisoformat(wall)
+    return wall, off
 
 
 def main():
@@ -54,11 +53,11 @@ def main():
         if t is None:
             bad += 1
             continue
-        rows.append((t.strftime("%Y-%m-%dT%H:%M:%SZ"), row["Currency"].strip(), (row.get("Event") or "").strip()))
+        rows.append((t[0], t[1], row["Currency"].strip(), (row.get("Event") or "").strip()))
     rows.sort()
     with gzip.open(OUT, "wt", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["time_utc", "currency", "event"])
+        w.writerow(["wall_tehran", "offset", "currency", "event"])
         w.writerows(rows)
     print(f"saved {len(rows)} high-impact events {rows[0][0]} -> {rows[-1][0]} (skipped {bad} without a time)")
 
