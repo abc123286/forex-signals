@@ -34,3 +34,10 @@ Then the final exam: still profitable on the hidden last 6 months.
 - Spreads 1.5x and 2x.
 - Worst losing streak and worst drop in a 1,000-run reshuffle of its trades.
 A real edge should stay positive in most of these variations.
+
+## Changes (written 5 Dec 2026, after building the test, before final reporting)
+- Random comparison changed to the standard "same trades, coin-flip direction" version. The first
+  version let random traders take a different number of trades (more spreads), which flattered
+  ideas with many back-to-back setups. Applied to all ideas equally.
+- Fake-data check found that idea 3 (break-of-structure retest) also "beats random" on pure random
+  prices, every time. Its results are therefore NOT trusted and it is excluded from the verdict.
