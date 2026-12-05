@@ -1,0 +1,41 @@
+name: Weekly research (update price library + re-test all signals)
+
+# Every Saturday: add the newest week's prices for 11 markets to research/data (~11 requests),
+# re-test Forex signals 1/2/3 with the same rules as the live bots, save research/results/LATEST.md.
+# Never changes any signal. Can also be started by hand.
+on:
+  schedule:
+    - cron: "37 4 * * 6"     # Saturday 12:37pm MYT (GitHub may start it later)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: forex-signals
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Update price library and re-test
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+        run: python research/weekly.py
+      - name: Save
+        run: |
+          git config user.name "forex-bot"
+          git config user.email "forex-bot@users.noreply.github.com"
+          git add research/data research/results
+          git commit -m "Weekly research update" || exit 0
+          for attempt in 1 2 3 4; do
+            git pull --rebase -X theirs && git push && break
+            sleep $((attempt * 5))
+          done
