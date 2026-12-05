@@ -2772,7 +2772,7 @@
     "XAU/USD|2026-12-04T13:30:00Z|Unemployment Rate"
   ],
   "news": [],
-  "updated": "2026-12-05T07:00:33Z",
+  "updated": "2026-12-05T08:00:35Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -2823,7 +2823,7 @@
       "low_48h": 3631.08
     }
   ],
-  "snapshot_time": "2026-12-05T07:00:33Z",
+  "snapshot_time": "2026-12-05T08:00:35Z",
   "news_log": [
     {
       "time": "2026-11-16T13:30:00Z",
