@@ -2614,12 +2614,34 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-04T04:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "loss",
+      "closed_at": "2026-12-04T16:00:00Z",
+      "exit_price": 3752.34,
       "price_at_alert": 3689.69,
       "alerted_at": "2026-12-04T04:00:33Z",
-      "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate"
+      "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate",
+      "review": {
+        "reasons": [
+          "High-impact news during the trade: USD Average Hourly Earnings m/m (Fri 04 Dec, 09:30 PM (MYT)). News often causes sudden moves that hit stops.",
+          "It was in profit first (+586.1 pips, 0.94R) before reversing. A 'move SL to break-even' or 'take partial profit' rule could have saved some of this.",
+          "Warning signs at entry: Quiet market hours (low liquidity)."
+        ],
+        "hours": 13,
+        "mfe_r": 0.94,
+        "mae_r": 1.27,
+        "mfe_pips": 586.1,
+        "mae_pips": 795.1,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": true,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "high-XAUUSD-202612040400",
@@ -2704,12 +2726,34 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-04T04:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "loss",
+      "closed_at": "2026-12-04T16:00:00Z",
+      "exit_price": 3752.34,
       "price_at_alert": 3689.69,
       "alerted_at": "2026-12-04T04:00:33Z",
-      "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate"
+      "news_note": "USD Average Hourly Earnings m/m; USD Non-Farm Employment Change; USD Unemployment Rate",
+      "review": {
+        "reasons": [
+          "High-impact news during the trade: USD Average Hourly Earnings m/m (Fri 04 Dec, 09:30 PM (MYT)). News often causes sudden moves that hit stops.",
+          "It was in profit first (+586.1 pips, 0.94R) before reversing. A 'move SL to break-even' or 'take partial profit' rule could have saved some of this.",
+          "Warning signs at entry: Quiet market hours (low liquidity)."
+        ],
+        "hours": 13,
+        "mfe_r": 0.94,
+        "mae_r": 1.27,
+        "mfe_pips": 586.1,
+        "mae_pips": 795.1,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": true,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "70+"
+        }
+      }
     }
   ],
   "news_warned": [
@@ -2728,58 +2772,58 @@
     "XAU/USD|2026-12-04T13:30:00Z|Unemployment Rate"
   ],
   "news": [],
-  "updated": "2026-12-04T17:00:37Z",
+  "updated": "2026-12-05T00:00:35Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08296,
+      "price": 1.08275,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 60.4,
-      "adx": 26.4,
-      "atr_pips": 14.2,
-      "high_48h": 1.08617,
+      "rsi": 53.4,
+      "adx": 29.3,
+      "atr_pips": 11.9,
+      "high_48h": 1.08568,
       "low_48h": 1.07904
     },
     {
       "pair": "GBP/USD",
-      "price": 1.29921,
+      "price": 1.29886,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 61.6,
-      "adx": 35.4,
-      "atr_pips": 17.6,
-      "high_48h": 1.30314,
+      "rsi": 56.9,
+      "adx": 33.6,
+      "atr_pips": 14.5,
+      "high_48h": 1.30186,
       "low_48h": 1.2919
     },
     {
       "pair": "USD/JPY",
-      "price": 160.558,
+      "price": 160.717,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 41.3,
-      "adx": 12.7,
-      "atr_pips": 19.3,
-      "high_48h": 161.278,
+      "rsi": 47.8,
+      "adx": 18.9,
+      "atr_pips": 16.9,
+      "high_48h": 161.172,
       "low_48h": 160.192
     },
     {
       "pair": "XAU/USD",
-      "price": 3724.73,
+      "price": 3792.39,
       "trend_1h": "up",
-      "trend_4h": "flat",
+      "trend_4h": "up",
       "trend_daily": "down",
-      "rsi": 56.9,
-      "adx": 27.1,
-      "atr_pips": 233.1,
-      "high_48h": 3776.15,
-      "low_48h": 3629.45
+      "rsi": 71.6,
+      "adx": 34.0,
+      "atr_pips": 216.5,
+      "high_48h": 3793.19,
+      "low_48h": 3631.08
     }
   ],
-  "snapshot_time": "2026-12-04T14:50:26Z",
+  "snapshot_time": "2026-12-05T00:00:35Z",
   "news_log": [
     {
       "time": "2026-11-16T13:30:00Z",
