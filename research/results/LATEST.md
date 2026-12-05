@@ -5,7 +5,7 @@ Same rules as the live bots, re-tested on the research library with the newest w
 ## Price library
 
 - EUR/USD: 22703 candles 2023-04-03 -> 2026-12-04 21:00:00+00:00 (+0 new)
-- GBP/USD: download failed: You have run out of API credits for the current minute. 9 API credits were used, with the current limit being 8. Wait for the next minute or consider switching to a higher tier plan at https://twelvedata.com/pricing
+- GBP/USD: 22698 candles 2023-04-04 -> 2026-12-04 21:00:00+00:00 (+0 new)
 - USD/JPY: 22738 candles 2023-03-31 -> 2026-12-04 21:00:00+00:00 (+0 new)
 - XAU/USD: 21584 candles 2023-04-14 -> 2026-12-04 21:00:00+00:00 (+0 new)
 - AUD/USD: 22687 candles 2023-04-04 -> 2026-12-04 21:00:00+00:00 (+0 new)
@@ -36,7 +36,7 @@ Period 2023-06-07 -> 2026-11-30
 
 Per pair (whole period, fair): EUR/USD +3.9R, GBP/USD +30.8R, USD/JPY +34.5R
 
-Live demo so far: {'closed': 0, 'wins': 0, 'win_rate': None, 'total_r': 0, 'avg_r': None, 'pending': 0, 'open': 0}
+Live demo so far: no finished trades yet (pending 0, open 0)
 
 ## Forex signals 3 - fair value gap
 
@@ -47,4 +47,4 @@ Live demo so far: {'closed': 0, 'wins': 0, 'win_rate': None, 'total_r': 0, 'avg_
 
 Per pair (whole period, fair): GBP/USD +27.1R, USD/CAD +40.5R, NZD/USD +29.5R, EUR/GBP +24.8R
 
-Live demo so far: {'closed': 0, 'wins': 0, 'win_rate': None, 'total_r': 0, 'avg_r': None, 'pending': 0, 'open': 0}
+Live demo so far: no finished trades yet (pending 0, open 0)
