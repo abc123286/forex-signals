@@ -1,9 +1,9 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T12:00:00Z",
+ "generated": "2026-12-05T03:40:44Z",
  "library": {
   "EUR/USD": "22703 candles 2023-04-03 -> 2026-12-04 21:00:00+00:00 (+0 new)",
-  "GBP/USD": "22698 candles 2023-04-04 -> 2026-12-04 21:00:00+00:00 (+0 new)",
+  "GBP/USD": "download failed: You have run out of API credits for the current minute. 9 API credits were used, with the current limit being 8. Wait for the next minute or consider switching to a higher tier plan at https://twelvedata.com/pricing",
   "USD/JPY": "22738 candles 2023-03-31 -> 2026-12-04 21:00:00+00:00 (+0 new)",
   "XAU/USD": "21584 candles 2023-04-14 -> 2026-12-04 21:00:00+00:00 (+0 new)",
   "AUD/USD": "22687 candles 2023-04-04 -> 2026-12-04 21:00:00+00:00 (+0 new)",
