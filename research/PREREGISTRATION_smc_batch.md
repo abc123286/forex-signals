@@ -41,3 +41,8 @@ A real edge should stay positive in most of these variations.
   ideas with many back-to-back setups. Applied to all ideas equally.
 - Fake-data check found that idea 3 (break-of-structure retest) also "beats random" on pure random
   prices, every time. Its results are therefore NOT trusted and it is excluded from the verdict.
+- (5 Dec 2026, later) Overlapping pending orders on the same pair are now handled in the order they
+  FILL (whichever order fills first is the trade), not the order the setups appeared. The first
+  version could count a trade that, in a real account, would have been blocked by an earlier fill.
+  With this realistic rule the fair value gap NO LONGER PASSES (fair +48R over 2,128 trades, beats
+  random 86%, 5/10 pairs). The same fix is used in the live demo tracker.

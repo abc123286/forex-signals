@@ -231,8 +231,9 @@ def one(c, hours, s, d, pip, spread, tp_r, wait, fair):
 
 
 def sequence(ts):
+    """One trade at a time, taken in the order trades FILL (realistic: whichever pending order fills first)."""
     out, busy = [], -1
-    for t in ts:
+    for t in sorted([t for t in ts if t is not None], key=lambda t: (t["k"], t["fill_h"], t["time"])):
         if t is None or t["k"] <= busy:
             continue
         out.append(t)

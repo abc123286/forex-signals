@@ -101,7 +101,7 @@ def find_setups(c, atr):
     return out
 
 
-def build_record(pair, h1, now):
+def build_record(pair, h1, now, finder=None, start=None):
     """Rebuild every setup and trade for one pair from hourly candles (closed candles only)."""
     c = S.build_candles(h1, 4, now)
     if len(c) < 30:
@@ -113,11 +113,11 @@ def build_record(pair, h1, now):
         b = h["time"].replace(hour=h["time"].hour - h["time"].hour % 4, minute=0, second=0, microsecond=0)
         hours.setdefault(b, []).append(h)
     idx_of = {x["time"]: n for n, x in enumerate(c)}
-    rec, busy_until = [], None              # busy_until = 4H index where the current trade ended
-    for s in find_setups(c, atr):
+    rec, filled = [], []
+    for s in (finder or find_setups)(c, atr):
         i = s["i"]
-        made = c[i]["time"] + timedelta(hours=4)          # displacement candle has closed
-        if made < START:
+        made = c[i]["time"] + timedelta(hours=4)          # setup candle has closed
+        if made < (start or START):
             continue
         sgn = 1 if s["dir"] == "BUY" else -1
         entry, sl = s["entry"], s["sl"]
@@ -128,11 +128,11 @@ def build_record(pair, h1, now):
              "valid_until": S.iso(c[i + WAIT_CANDLES]["time"] + timedelta(hours=4) if i + WAIT_CANDLES < len(c)
                                   else candles_ahead(pair, c[-1]["time"] + timedelta(hours=4), i + WAIT_CANDLES - (len(c) - 1))),
              "status": "pending"}
+        rec.append(r)
         # --- wait for the fill (next 20 four-hour candles)
         fill_k = fill_h = None
         for k in range(i + 1, min(i + 1 + WAIT_CANDLES, len(c))):
-            hrs = hours.get(c[k]["time"], [])
-            for n, h in enumerate(hrs):
+            for n, h in enumerate(hours.get(c[k]["time"], [])):
                 if (sgn == 1 and h["low"] <= entry) or (sgn == -1 and h["high"] >= entry):
                     fill_k, fill_h = k, n
                     if (sgn == 1 and h["open"] < entry) or (sgn == -1 and h["open"] > entry):
@@ -141,14 +141,18 @@ def build_record(pair, h1, now):
             if fill_k is not None:
                 break
         if fill_k is None:
-            last_k = min(i + WAIT_CANDLES, len(c) - 1)
             if i + WAIT_CANDLES <= len(c) - 1:
-                r.update(status="expired", closed_at=S.iso(c[last_k]["time"] + timedelta(hours=4)))
-            rec.append(r)
+                r.update(status="expired", closed_at=S.iso(c[i + WAIT_CANDLES]["time"] + timedelta(hours=4)))
             continue
+        if sgn * (entry - sl) <= 0:                       # price jumped past the stop before the fill
+            r.update(status="skipped", note="price jumped past the stop loss before the order could fill")
+            continue
+        filled.append((fill_k, fill_h, i, r, sgn, entry, sl))
+    # --- trades are taken in the order they FILL; one trade at a time per pair
+    busy_until = None
+    for fill_k, fill_h, i, r, sgn, entry, sl in sorted(filled, key=lambda x: (x[0], x[1], x[2])):
         if busy_until is not None and fill_k <= busy_until:
-            r.update(status="skipped", note="another trade on this pair was still open")
-            rec.append(r)
+            r.update(status="skipped", note="another trade on this pair was still open (rule: one trade per pair)")
             continue
         hrs = hours[c[fill_k]["time"]]
         r.update(status="open", filled_at=S.iso(hrs[fill_h]["time"]), fill_price=round(entry, 6))
@@ -179,14 +183,12 @@ def build_record(pair, h1, now):
                 k = fill_k + MAX_HOLD
                 res, px, end_t, end_k = "time", c[k]["close"], c[k]["time"] + timedelta(hours=4), k
         if res is None:
-            busy_until = len(c) + 10 ** 6                 # still open: block later setups
-            rec.append(r)
+            busy_until = len(c) + 10 ** 6                 # still open: block later fills
             continue
         net = sgn * (px - entry) / pip - spread
         r.update(status=res, closed_at=S.iso(end_t), exit_price=round(px, 6),
                  net_pips=round(net, 1), r=round(net / (sl_d / pip), 2))
         busy_until = end_k
-        rec.append(r)
     return rec
 
 
@@ -198,9 +200,9 @@ def _lines(r, pair):
             f"Take Profit: {f(r['tp'])} (+{r['tp_pips']} pips)")
 
 
-def message_for(r, event):
+def message_for(r, event, head=None):
     p = r["pair"]
-    head = "🧪 <b>[DEMO] Order block</b>"
+    head = head or "🧪 <b>[DEMO] Order block</b>"
     if event == "new":
         kind = "BUY LIMIT" if r["dir"] == "BUY" else "SELL LIMIT"
         return (f"{head} - new setup\n<b>{kind} {p}</b>\n{_lines(r, p)}\n"
@@ -211,7 +213,8 @@ def message_for(r, event):
     if event == "expired":
         return f"{head} - order EXPIRED (never filled)\n{r['dir']} {p} limit {_fmt(p, r['entry'])}: please cancel it."
     if event == "skipped":
-        return f"{head} - setup skipped\n{r['dir']} {p}: another {p} trade was still open (rule: one trade per pair)."
+        why = r.get("note") or f"another {p} trade was still open (rule: one trade per pair)"
+        return f"{head} - setup skipped\n{r['dir']} {p}: {why}. Please cancel this pending order."
     icon = {"win": "✅ TP hit", "loss": "❌ SL hit", "time": "⏱ closed after 30 candles"}[r["status"]]
     return (f"{head} - {icon}\n<b>{r['dir']} {p}</b> {_fmt(p, r['fill_price'])} -> {_fmt(p, r['exit_price'])}\n"
             f"Result: {r['net_pips']:+} pips ({r['r']:+}R) - {_myt(S.from_iso(r['closed_at']))}")
@@ -261,7 +264,8 @@ def news_stats(rec):
     return out
 
 
-def update(h1_by_pair, now, send=None, data_file=None, news_log=None):
+def update(h1_by_pair, now, send=None, data_file=None, news_log=None, finder=None, start=None,
+           head=None, rules=None, backtest=None):
     """Rebuild the record, save it, and send messages for new events. Returns list of messages."""
     data_file = data_file or DATA_FILE
     try:
@@ -272,14 +276,14 @@ def update(h1_by_pair, now, send=None, data_file=None, news_log=None):
     rec = []
     for pair in PAIRS:
         if pair in h1_by_pair:
-            rec += build_record(pair, h1_by_pair[pair], now)
+            rec += build_record(pair, h1_by_pair[pair], now, finder=finder, start=start)
         else:                                             # prices missing this run: keep last known
             rec += [r for r in old.get("trades", []) if r["pair"] == pair]
     rec.sort(key=lambda r: r["created"])
     # keep our own history of high-impact news (the main bot only keeps 3 weeks)
     news = {(e["time"], e["currency"], e["title"]): e for e in old.get("news_history", [])}
     for e in news_log or []:
-        if e.get("currency") in ("USD", "EUR", "GBP", "JPY") and e.get("time", "") >= S.iso(START - timedelta(days=1)):
+        if e.get("currency") in ("USD", "EUR", "GBP", "JPY") and e.get("time", "") >= S.iso((start or START) - timedelta(days=1)):
             news[(e["time"], e["currency"], e["title"])] = {k: e[k] for k in ("time", "currency", "title")}
     news_history = sorted(news.values(), key=lambda e: e["time"])
     tag_news(rec, news_history)
@@ -289,27 +293,27 @@ def update(h1_by_pair, now, send=None, data_file=None, news_log=None):
         st = r["status"]
         if prev is None:
             if st == "pending":
-                msgs.append(message_for(r, "new"))
+                msgs.append(message_for(r, "new", head))
             elif st in ("open", "win", "loss", "time"):  # found late (bot was paused): say so once
-                msgs.append(message_for(r, "new") + "\n(found late - the order has already filled)")
-                msgs.append(message_for(r, "filled"))
+                msgs.append(message_for(r, "new", head) + "\n(found late - the order has already filled)")
+                msgs.append(message_for(r, "filled", head))
                 if st != "open":
-                    msgs.append(message_for(r, st))
+                    msgs.append(message_for(r, st, head))
             elif st == "expired":
                 pass
             continue
         if prev["status"] == st:
             continue
         if prev["status"] == "pending" and st in ("open", "win", "loss", "time"):
-            msgs.append(message_for(r, "filled"))
+            msgs.append(message_for(r, "filled", head))
         if st in ("win", "loss", "time"):
-            msgs.append(message_for(r, st))
+            msgs.append(message_for(r, st, head))
         elif st in ("expired", "skipped"):
-            msgs.append(message_for(r, st))
-    out = {"updated": S.iso(now), "started": S.iso(START), "pairs": PAIRS, "spreads": SPREADS,
-           "rules": "SMC order block, 4H, limit at the order block edge, SL beyond it + 0.25 ATR, TP 2R, "
+            msgs.append(message_for(r, st, head))
+    out = {"updated": S.iso(now), "started": S.iso(start or START), "pairs": PAIRS, "spreads": SPREADS,
+           "rules": rules or "SMC order block, 4H, limit at the order block edge, SL beyond it + 0.25 ATR, TP 2R, "
                     "valid 20 candles, max 30 candles, one trade per pair. DEMO ONLY.",
-           "backtest": {"period": "May 2023 - Dec 2026", "trades": 225, "pairs": "EUR/USD, GBP/USD, USD/JPY",
+           "backtest": backtest or {"period": "May 2023 - Dec 2026", "trades": 225, "pairs": "EUR/USD, GBP/USD, USD/JPY",
                         "avg_r": "about +0.1R to +0.2R per trade", "win_rate": "about 38-42%"},
            "stats": stats(rec), "news_check": news_stats(rec), "trades": rec, "news_history": news_history}
     changed = json.dumps({k: v for k, v in out.items() if k != "updated"}, sort_keys=True, default=str) != \
