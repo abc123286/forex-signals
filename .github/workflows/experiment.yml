@@ -6,7 +6,7 @@ on:
       script:
         description: "Test script to run"
         type: choice
-        options: ["late_entry_test.py", "research/momentum_test.py", "research/carry_trend_test.py", "research/scalping_test.py", "research/london_breakout_test.py", "research/api_usage.py", "research/value_test.py", "research/indicators_test.py", "research/order_block_hourly.py", "research/save_history.py"]
+        options: ["late_entry_test.py", "research/momentum_test.py", "research/carry_trend_test.py", "research/scalping_test.py", "research/london_breakout_test.py", "research/api_usage.py", "research/value_test.py", "research/indicators_test.py", "research/order_block_hourly.py", "research/save_history.py", "research/get_news_calendar.py"]
         default: "late_entry_test.py"
       pairs:
         description: "Order-block re-check only: comma-separated pairs (blank = original 4)"
@@ -49,7 +49,7 @@ jobs:
           path: /tmp/indicator_data.json
           retention-days: 7
       - name: Save downloaded price history
-        if: inputs.script == 'research/save_history.py'
+        if: inputs.script == 'research/save_history.py' || inputs.script == 'research/get_news_calendar.py'
         run: |
           git config user.name "forex-bot"
           git config user.email "forex-bot@users.noreply.github.com"
