@@ -47,10 +47,20 @@ def update_library(key, fetch=None):
             old = SH.load(p)
         except FileNotFoundError:
             old = []
-        try:
-            new = fetch(p)
-        except Exception as e:
-            info[p] = f"download failed: {e}"
+        new, err = None, None
+        for attempt in range(3):                       # another bot may share the same minute: wait and retry
+            try:
+                new = fetch(p)
+                break
+            except Exception as e:
+                err = e
+                if key and "credits" in str(e).lower() and "minute" in str(e).lower():
+                    time.sleep(65)
+                else:
+                    break
+        if new is None:
+            info[p] = f"download failed: {err}"
+            print(f"[{p}] {info[p]}")
             continue
         merged = S.clean_candles(p, S.merge_candles(old, new))
         path = os.path.join(SH.OUT, p.replace("/", "") + "_1h.csv.gz")
@@ -62,6 +72,14 @@ def update_library(key, fetch=None):
         info[p] = f"{len(merged)} candles {merged[0]['time'].date()} -> {merged[-1]['time']} (+{len(merged) - len(old)} new)"
         print(f"[{p}] {info[p]}")
     return info
+
+
+def _demo_line(st):
+    st = st or {}
+    if not st.get("closed"):
+        return f"Live demo so far: no finished trades yet (pending {st.get('pending', 0)}, open {st.get('open', 0)})"
+    return (f"Live demo so far: {st['closed']} finished, {st['wins']} wins ({st['win_rate']}%), "
+            f"total {st['total_r']:+}R, pending {st.get('pending', 0)}, open {st.get('open', 0)}")
 
 
 def _fetch_1h(pair, key):
@@ -168,7 +186,7 @@ def markdown(r):
               "|---|---|---|---|---|---|", _line("Its own pairs", x["its_pairs"]["fair"]),
               _line("Other pairs (check)", x["other_pairs_check"]["fair"]), "",
               "Per pair (whole period, fair): " + ", ".join(f"{p} {v:+.1f}R" for p, v in x["its_pairs"]["fair"]["per_pair"].items()),
-              "", f"Live demo so far: {x['live_demo'].get('stats')}"]
+              "", _demo_line(x['live_demo'].get('stats'))]
     return "\n".join(L) + "\n"
 
 
