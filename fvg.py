@@ -56,14 +56,17 @@ def find_setups(c, atr):
 
 
 def extra_prices(now, api_key, fetch=None):
-    """Hourly candles for the 3 extra pairs. Downloads at most once an hour (first run of the hour, or if
-    the saved prices are more than 2 hours old); otherwise uses the saved history."""
+    """Hourly candles for the 3 extra pairs. Downloads once an hour (first run of the hour, plus one
+    catch-up at :30 if the saved prices are more than 2 hours old), never while the market is closed;
+    otherwise uses the saved history."""
     fetch = fetch or S.fetch_candles
     out = {}
     for pair in EXTRA_PAIRS:
         hist = S.load_history(pair)
         stale = not hist or now - hist[-1]["time"] > timedelta(hours=2)
-        if now.minute < 10 or stale:
+        if S.nothing_new(pair, now):
+            pass                                          # market closed: nothing new to download
+        elif now.minute < 10 or (stale and 30 <= now.minute < 40):
             try:
                 hist = S.merge_candles(hist, fetch(pair, api_key, 300))
                 S.save_history(pair, hist[-6000:])

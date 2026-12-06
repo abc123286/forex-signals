@@ -249,6 +249,12 @@ def market_closed(t, pair):
     return gold and wd < 4 and h == 17
 
 
+def nothing_new(pair, now):
+    """True while the market is shut and no real candle has closed in the last 2 hours: downloading
+    would only use up the daily request limit (800) for leftover weekend quotes."""
+    return market_closed(now - timedelta(hours=1), pair) and market_closed(now - timedelta(hours=2), pair)
+
+
 def clean_candles(pair, candles, hours=1):
     """Drop candles that lie entirely inside market-closed hours."""
     out = []
@@ -1048,6 +1054,9 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
 
     h1_for_demo = {}     # hourly prices shared with the demo order-block tracker (no extra downloads)
     for n, pair in enumerate(PAIRS):
+        if nothing_new(pair, now):
+            print(f"[{pair}] market closed: no download (saves requests)")
+            continue
         if n:
             time.sleep(2)   # stay inside the free plan's per-minute limit
         try:
