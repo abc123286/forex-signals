@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:00:31Z",
+ "updated": "2026-12-06T05:50:24Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -56,6 +56,56 @@
    "time": "2026-12-04T13:30:00Z",
    "currency": "USD",
    "title": "Unemployment Rate"
+  },
+  {
+   "time": "2026-12-07T13:30:00Z",
+   "currency": "EUR",
+   "title": "ECB President-Designate Hernandez de Cos Speaks"
+  },
+  {
+   "time": "2026-12-09T19:00:00Z",
+   "currency": "USD",
+   "title": "Federal Funds Rate"
+  },
+  {
+   "time": "2026-12-09T19:00:00Z",
+   "currency": "USD",
+   "title": "FOMC Economic Projections"
+  },
+  {
+   "time": "2026-12-09T19:00:00Z",
+   "currency": "USD",
+   "title": "FOMC Statement"
+  },
+  {
+   "time": "2026-12-09T19:30:00Z",
+   "currency": "USD",
+   "title": "FOMC Press Conference"
+  },
+  {
+   "time": "2026-12-10T13:30:00Z",
+   "currency": "USD",
+   "title": "Core CPI m/m"
+  },
+  {
+   "time": "2026-12-10T13:30:00Z",
+   "currency": "USD",
+   "title": "Core CPI y/y"
+  },
+  {
+   "time": "2026-12-10T13:30:00Z",
+   "currency": "USD",
+   "title": "CPI m/m"
+  },
+  {
+   "time": "2026-12-10T13:30:00Z",
+   "currency": "USD",
+   "title": "CPI y/y"
+  },
+  {
+   "time": "2026-12-11T07:00:00Z",
+   "currency": "GBP",
+   "title": "GDP m/m"
   }
  ]
 }
