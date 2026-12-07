@@ -21,6 +21,11 @@ import news_calendar as NC
 
 H = timedelta(hours=1)
 START = datetime(2023, 6, 1, tzinfo=timezone.utc)
+if "--long" in sys.argv:                      # 7-year library: whole calendar archive from Feb 2020
+    START = datetime(2020, 2, 1, tzinfo=timezone.utc)
+# realistic news costs (added 2026-12-07, see PREREGISTRATION_news_filter.md "Second run"):
+# a fill, or a stop-loss exit, within 1 hour of red news pays NEWS_X extra spreads (wider spread / slippage)
+NEWS_X = 3.0 if "--news-cost" in sys.argv else 0.0
 RUNS = 1000
 
 
@@ -59,19 +64,20 @@ def sim(c, hours, s, pip, spread, fair, news, mode, rng=None):
     if mode == "Brand" and rng is not None:
         rand_cut = rng.randrange(1, max(2, len(path)))
     res = px = end = None
+    exit_t = None
     for j, (kk, n, h) in enumerate(path):
         first = kk == k and n == fh
         if j > 0 and ((mode in ("B", "C") and _any(news, h["time"], h["time"] + 2 * H - timedelta(seconds=1)))
                       or (rand_cut is not None and j == rand_cut)):
-            res, px, end = "closed", h["open"], kk
+            res, px, end, exit_t = "closed", h["open"], kk, h["time"]
             break
         if first and fair:
             continue
         if (sgn == 1 and h["low"] <= sl) or (sgn == -1 and h["high"] >= sl):
-            res, px, end = "loss", sl, kk
+            res, px, end, exit_t = "loss", sl, kk, h["time"]
             break
         if not first and ((sgn == 1 and h["high"] >= tp) or (sgn == -1 and h["low"] <= tp)):
-            res, px, end = "win", tp, kk
+            res, px, end, exit_t = "win", tp, kk, h["time"]
             break
     if res is None:
         if k + B.MAX_HOLD > len(c) - 1:
@@ -79,6 +85,12 @@ def sim(c, hours, s, pip, spread, fair, news, mode, rng=None):
         end = k + B.MAX_HOLD
         res, px = "time", c[end]["close"]
     net = sgn * (px - entry) / pip - spread
+    nl = NEWS_BY_C.get(id(c))
+    if NEWS_X and nl:
+        if _any(nl, fill_t - H, fill_t + H):
+            net -= NEWS_X * spread
+        if res == "loss" and exit_t is not None and _any(nl, exit_t - H, exit_t + H):
+            net -= NEWS_X * spread
     return {"k": k, "end": end, "fill_h": fh, "time": c[i]["time"], "res": res, "r": net / (risk / pip),
             "win": net > 0, "fill_t": fill_t}
 
@@ -97,6 +109,9 @@ def _any(news, a, b):
     """Is there a news time in [a, b]?"""
     j = bisect_left(news, a)
     return j < len(news) and news[j] <= b
+
+
+NEWS_BY_C = {}                       # id(candle list) -> that pair's red-news times (for NEWS_X costs)
 
 
 def run_method(ctx, finder, pairs, spreads, news_by_ccy, end_t, fair, mode, rng=None):
@@ -153,14 +168,22 @@ def main(now=None):
     if check["table_agrees_pct"] < 90:
         raise SystemExit("news time table failed its self-check")
     h1s = {p: SH.load(p) for p in B.PAIRS}
+    if "--fake" in sys.argv:
+        import improvement_test as I
+        h1s = {p: I.fake_h1(h, 900 + n) for n, (p, h) in enumerate(h1s.items())}
     ctx = B.prepare(h1s, now)
-    # self-check: with no filter, sim() must reproduce the research engine exactly
+    for p in B.PAIRS:
+        NEWS_BY_C[id(ctx[p]["c"])] = sorted(set(news_by_ccy.get(p[:3], []) + news_by_ccy.get(p[4:], [])))
+    # self-check: with no filter (and no news costs), sim() must reproduce the research engine exactly
+    global NEWS_X
+    keep_x, NEWS_X = NEWS_X, 0.0
     X, p = ctx["GBP/USD"], "GBP/USD"
     for s in B.ideas_fvg(X["c"], X["atr"], X)[:400]:
         a = sim(X["c"], X["hours"], s, S.pip_size(p), 0.8, False, [], None)
         b = B.one(X["c"], X["hours"], s, s["dir"], S.pip_size(p), 0.8, 2.0, B.WAIT, False)
         if isinstance(a, dict) != isinstance(b, dict) or (b and abs(a["r"] - b["r"]) > 1e-9):
             raise SystemExit(f"self-check failed at setup {s['i']}")
+    NEWS_X = keep_x
     print("self-check ok: no-filter results identical to the research engine")
     ob = lambda c, a, x: B.ideas_order_block(c, a, x)
     systems = {"Forex signals 2 (order block)": (ob, OB.PAIRS, OB.SPREADS),
@@ -201,7 +224,7 @@ def main(now=None):
                     rng, better = random.Random(11), 0
                     keep = {(t["pair"], t["k"], t["fill_h"]) for t in closed}
                     if keep:
-                        for _ in range(200):
+                        for _ in range(1000):
                             tot = 0.0
                             for q in pairs:
                                 Y = ctx[q]
@@ -213,13 +236,15 @@ def main(now=None):
                                     else:
                                         tot += t["r"]
                             better += r["total_R"] > tot
-                        r["beats_random_close_%"] = round(100 * better / 200, 1)
+                        r["beats_random_close_%"] = round(100 * better / 1000, 1)
                 row[mode] = r
             res[count] = row
             print(name, count, json.dumps(row))
         out["systems"][name] = res
     os.makedirs(os.path.join(ROOT, "research", "results"), exist_ok=True)
-    path = os.path.join(ROOT, "research", "results", f"news_filter_{now.strftime('%Y-%m-%d')}.json")
+    tag = ("_long" if "--long" in sys.argv else "") + ("_newscost" if NEWS_X else "") + ("_FAKE" if "--fake" in sys.argv else "")
+    out["news_cost_extra_spreads"] = NEWS_X
+    path = os.path.join(ROOT, "research", "results", f"news_filter_{now.strftime('%Y-%m-%d')}{tag}.json")
     json.dump(out, open(path, "w"), indent=1, default=str)
     print("saved", path)
     return out

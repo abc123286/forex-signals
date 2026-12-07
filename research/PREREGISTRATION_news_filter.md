@@ -39,3 +39,9 @@ Results shown with cautious counting (as the live tracker) and fair counting.
 3. It must not make the other-pairs check clearly worse (shown for information).
 If no filter passes, the live trackers stay as they are (news trades keep the 📰 mark only).
 Only one window of ~22 months is available, so even a pass is weaker evidence than the 3.5-year strategy test.
+
+## Second run (2026-12-07 evening, user asked again) — fixed before running
+- Window: the whole calendar archive on the 7-year library (Feb 2020 → Mar 2025, `--long`).
+- Also with realistic news costs (`--news-cost`): an order that fills within 1 hour of red news for its pair,
+  or a stop-loss hit within 1 hour of red news, pays 3 extra spreads (wider spreads / slippage). Take-profit
+  exits are limit orders and pay nothing extra. The same filters A–D and the same pass rules apply.
