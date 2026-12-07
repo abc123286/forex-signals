@@ -1,0 +1,1006 @@
+{
+ "generated": "2026-12-07T03:31:19Z",
+ "fake_prices": false,
+ "filters": {
+  "1a FVG inside an order block": {
+   "cautious": {
+    "without": {
+     "trades": 951,
+     "win_%": 40.5,
+     "total_R": 117.8,
+     "avg_R": 0.124
+    },
+    "with": {
+     "trades": 11,
+     "win_%": 27.3,
+     "total_R": -2.5,
+     "avg_R": -0.223
+    },
+    "setups_removed": "1335/1346",
+    "random_removal_median_R": 0.6,
+    "beats_random_removal_%": 23.2,
+    "halves_R": [
+     -4.1,
+     1.7
+    ],
+    "random_halves_median_R": [
+     -0.2,
+     0.7
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 950,
+     "win_%": 40.6,
+     "total_R": 121.9,
+     "avg_R": 0.128
+    },
+    "with": {
+     "trades": 11,
+     "win_%": 27.3,
+     "total_R": -2.5,
+     "avg_R": -0.223
+    },
+    "setups_removed": "1335/1346",
+    "random_removal_median_R": 0.6,
+    "beats_random_removal_%": 23.1,
+    "halves_R": [
+     -4.1,
+     1.7
+    ],
+    "random_halves_median_R": [
+     -0.2,
+     0.7
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "1b order block with a gap": {
+   "cautious": {
+    "without": {
+     "trades": 247,
+     "win_%": 41.3,
+     "total_R": 48.2,
+     "avg_R": 0.195
+    },
+    "with": {
+     "trades": 205,
+     "win_%": 41.0,
+     "total_R": 37.3,
+     "avg_R": 0.182
+    },
+    "setups_removed": "53/496",
+    "random_removal_median_R": 42.5,
+    "beats_random_removal_%": 24.2,
+    "halves_R": [
+     15.5,
+     21.9
+    ],
+    "random_halves_median_R": [
+     24.0,
+     18.6
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 247,
+     "win_%": 44.1,
+     "total_R": 69.2,
+     "avg_R": 0.28
+    },
+    "with": {
+     "trades": 205,
+     "win_%": 43.9,
+     "total_R": 55.3,
+     "avg_R": 0.27
+    },
+    "setups_removed": "53/496",
+    "random_removal_median_R": 60.9,
+    "beats_random_removal_%": 20.7,
+    "halves_R": [
+     21.5,
+     33.9
+    ],
+    "random_halves_median_R": [
+     31.4,
+     29.6
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "3 volatility (ATR 0.7-1.5x normal) - OB": {
+   "cautious": {
+    "without": {
+     "trades": 247,
+     "win_%": 41.3,
+     "total_R": 48.2,
+     "avg_R": 0.195
+    },
+    "with": {
+     "trades": 221,
+     "win_%": 43.0,
+     "total_R": 56.0,
+     "avg_R": 0.253
+    },
+    "setups_removed": "55/496",
+    "random_removal_median_R": 42.0,
+    "beats_random_removal_%": 97.9,
+    "halves_R": [
+     30.4,
+     25.5
+    ],
+    "random_halves_median_R": [
+     24.1,
+     18.6
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 247,
+     "win_%": 44.1,
+     "total_R": 69.2,
+     "avg_R": 0.28
+    },
+    "with": {
+     "trades": 221,
+     "win_%": 46.2,
+     "total_R": 77.0,
+     "avg_R": 0.348
+    },
+    "setups_removed": "55/496",
+    "random_removal_median_R": 60.8,
+    "beats_random_removal_%": 99.1,
+    "halves_R": [
+     39.4,
+     37.5
+    ],
+    "random_halves_median_R": [
+     32.0,
+     29.5
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "3 volatility (ATR 0.7-1.5x normal) - FVG": {
+   "cautious": {
+    "without": {
+     "trades": 951,
+     "win_%": 40.5,
+     "total_R": 117.8,
+     "avg_R": 0.124
+    },
+    "with": {
+     "trades": 915,
+     "win_%": 40.3,
+     "total_R": 111.3,
+     "avg_R": 0.122
+    },
+    "setups_removed": "64/1346",
+    "random_removal_median_R": 111.6,
+    "beats_random_removal_%": 48.5,
+    "halves_R": [
+     37.8,
+     73.5
+    ],
+    "random_halves_median_R": [
+     38.5,
+     72.9
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 950,
+     "win_%": 40.6,
+     "total_R": 121.9,
+     "avg_R": 0.128
+    },
+    "with": {
+     "trades": 914,
+     "win_%": 40.5,
+     "total_R": 115.3,
+     "avg_R": 0.126
+    },
+    "setups_removed": "64/1346",
+    "random_removal_median_R": 115.6,
+    "beats_random_removal_%": 48.8,
+    "halves_R": [
+     37.8,
+     77.5
+    ],
+    "random_halves_median_R": [
+     38.5,
+     77.0
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "4 session 8am/12pm/4pm MYT - OB": {
+   "cautious": {
+    "without": {
+     "trades": 247,
+     "win_%": 41.3,
+     "total_R": 48.2,
+     "avg_R": 0.195
+    },
+    "with": {
+     "trades": 62,
+     "win_%": 45.2,
+     "total_R": 19.2,
+     "avg_R": 0.31
+    },
+    "setups_removed": "375/496",
+    "random_removal_median_R": 11.2,
+    "beats_random_removal_%": 79.0,
+    "halves_R": [
+     14.3,
+     4.9
+    ],
+    "random_halves_median_R": [
+     6.1,
+     4.5
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 247,
+     "win_%": 44.1,
+     "total_R": 69.2,
+     "avg_R": 0.28
+    },
+    "with": {
+     "trades": 62,
+     "win_%": 50.0,
+     "total_R": 28.2,
+     "avg_R": 0.455
+    },
+    "setups_removed": "375/496",
+    "random_removal_median_R": 15.7,
+    "beats_random_removal_%": 87.1,
+    "halves_R": [
+     17.3,
+     10.9
+    ],
+    "random_halves_median_R": [
+     8.2,
+     7.5
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "4 session 8am/12pm/4pm MYT - FVG": {
+   "cautious": {
+    "without": {
+     "trades": 951,
+     "win_%": 40.5,
+     "total_R": 117.8,
+     "avg_R": 0.124
+    },
+    "with": {
+     "trades": 262,
+     "win_%": 35.5,
+     "total_R": -2.1,
+     "avg_R": -0.008
+    },
+    "setups_removed": "1017/1346",
+    "random_removal_median_R": 25.2,
+    "beats_random_removal_%": 9.4,
+    "halves_R": [
+     -15.5,
+     13.3
+    ],
+    "random_halves_median_R": [
+     7.9,
+     18.0
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 950,
+     "win_%": 40.6,
+     "total_R": 121.9,
+     "avg_R": 0.128
+    },
+    "with": {
+     "trades": 262,
+     "win_%": 35.9,
+     "total_R": 0.9,
+     "avg_R": 0.003
+    },
+    "setups_removed": "1017/1346",
+    "random_removal_median_R": 27.5,
+    "beats_random_removal_%": 9.7,
+    "halves_R": [
+     -15.5,
+     16.3
+    ],
+    "random_halves_median_R": [
+     7.9,
+     19.6
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "5 daily trend - FVG": {
+   "cautious": {
+    "without": {
+     "trades": 951,
+     "win_%": 40.5,
+     "total_R": 117.8,
+     "avg_R": 0.124
+    },
+    "with": {
+     "trades": 486,
+     "win_%": 38.3,
+     "total_R": 34.5,
+     "avg_R": 0.071
+    },
+    "setups_removed": "694/1346",
+    "random_removal_median_R": 53.7,
+    "beats_random_removal_%": 22.9,
+    "halves_R": [
+     0.4,
+     34.1
+    ],
+    "random_halves_median_R": [
+     16.4,
+     36.9
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 950,
+     "win_%": 40.6,
+     "total_R": 121.9,
+     "avg_R": 0.128
+    },
+    "with": {
+     "trades": 485,
+     "win_%": 38.4,
+     "total_R": 35.5,
+     "avg_R": 0.073
+    },
+    "setups_removed": "694/1346",
+    "random_removal_median_R": 56.3,
+    "beats_random_removal_%": 20.0,
+    "halves_R": [
+     0.4,
+     35.1
+    ],
+    "random_halves_median_R": [
+     16.4,
+     40.1
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "5 daily trend - OB (reference)": {
+   "cautious": {
+    "without": {
+     "trades": 247,
+     "win_%": 41.3,
+     "total_R": 48.2,
+     "avg_R": 0.195
+    },
+    "with": {
+     "trades": 119,
+     "win_%": 40.3,
+     "total_R": 19.1,
+     "avg_R": 0.16
+    },
+    "setups_removed": "247/496",
+    "random_removal_median_R": 22.9,
+    "beats_random_removal_%": 37.7,
+    "halves_R": [
+     14.7,
+     4.4
+    ],
+    "random_halves_median_R": [
+     12.6,
+     10.2
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 247,
+     "win_%": 44.1,
+     "total_R": 69.2,
+     "avg_R": 0.28
+    },
+    "with": {
+     "trades": 119,
+     "win_%": 45.4,
+     "total_R": 37.1,
+     "avg_R": 0.312
+    },
+    "setups_removed": "247/496",
+    "random_removal_median_R": 33.2,
+    "beats_random_removal_%": 63.0,
+    "halves_R": [
+     23.7,
+     13.4
+    ],
+    "random_halves_median_R": [
+     17.5,
+     16.5
+    ]
+   },
+   "pass_on_this_data": false
+  }
+ },
+ "management": {
+  "2a breakeven at +1R - OB": {
+   "cautious": {
+    "without": {
+     "trades": 247,
+     "win_%": 41.3,
+     "total_R": 48.2,
+     "avg_R": 0.195
+    },
+    "with": {
+     "trades": 247,
+     "win_%": 34.0,
+     "total_R": 50.8,
+     "avg_R": 0.206
+    },
+    "bootstrap_improvement_positive_%": 60.7,
+    "halves_R_without": [
+     26.9,
+     21.4
+    ],
+    "halves_R_with": [
+     22.6,
+     28.2
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 247,
+     "win_%": 44.1,
+     "total_R": 69.2,
+     "avg_R": 0.28
+    },
+    "with": {
+     "trades": 247,
+     "win_%": 36.4,
+     "total_R": 69.8,
+     "avg_R": 0.283
+    },
+    "bootstrap_improvement_positive_%": 52.7,
+    "halves_R_without": [
+     35.9,
+     33.4
+    ],
+    "halves_R_with": [
+     31.6,
+     38.2
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "2b half profit at +1R - OB": {
+   "cautious": {
+    "without": {
+     "trades": 247,
+     "win_%": 41.3,
+     "total_R": 48.2,
+     "avg_R": 0.195
+    },
+    "with": {
+     "trades": 247,
+     "win_%": 55.9,
+     "total_R": 41.9,
+     "avg_R": 0.169
+    },
+    "bootstrap_improvement_positive_%": 29.1,
+    "halves_R_without": [
+     26.9,
+     21.4
+    ],
+    "halves_R_with": [
+     16.2,
+     25.7
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 247,
+     "win_%": 44.1,
+     "total_R": 69.2,
+     "avg_R": 0.28
+    },
+    "with": {
+     "trades": 247,
+     "win_%": 58.7,
+     "total_R": 59.9,
+     "avg_R": 0.242
+    },
+    "bootstrap_improvement_positive_%": 20.9,
+    "halves_R_without": [
+     35.9,
+     33.4
+    ],
+    "halves_R_with": [
+     24.2,
+     35.7
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "2a breakeven at +1R - FVG": {
+   "cautious": {
+    "without": {
+     "trades": 951,
+     "win_%": 40.5,
+     "total_R": 117.8,
+     "avg_R": 0.124
+    },
+    "with": {
+     "trades": 985,
+     "win_%": 29.2,
+     "total_R": 49.4,
+     "avg_R": 0.05
+    },
+    "bootstrap_improvement_positive_%": 0.0,
+    "halves_R_without": [
+     40.8,
+     77.0
+    ],
+    "halves_R_with": [
+     26.0,
+     23.5
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 950,
+     "win_%": 40.6,
+     "total_R": 121.9,
+     "avg_R": 0.128
+    },
+    "with": {
+     "trades": 984,
+     "win_%": 29.4,
+     "total_R": 54.4,
+     "avg_R": 0.055
+    },
+    "bootstrap_improvement_positive_%": 0.2,
+    "halves_R_without": [
+     40.8,
+     81.0
+    ],
+    "halves_R_with": [
+     27.0,
+     27.5
+    ]
+   },
+   "pass_on_this_data": false
+  },
+  "2b half profit at +1R - FVG": {
+   "cautious": {
+    "without": {
+     "trades": 951,
+     "win_%": 40.5,
+     "total_R": 117.8,
+     "avg_R": 0.124
+    },
+    "with": {
+     "trades": 985,
+     "win_%": 53.7,
+     "total_R": 49.7,
+     "avg_R": 0.051
+    },
+    "bootstrap_improvement_positive_%": 0.1,
+    "halves_R_without": [
+     40.8,
+     77.0
+    ],
+    "halves_R_with": [
+     27.4,
+     22.3
+    ]
+   },
+   "fair": {
+    "without": {
+     "trades": 950,
+     "win_%": 40.6,
+     "total_R": 121.9,
+     "avg_R": 0.128
+    },
+    "with": {
+     "trades": 984,
+     "win_%": 54.0,
+     "total_R": 55.3,
+     "avg_R": 0.056
+    },
+    "bootstrap_improvement_positive_%": 0.1,
+    "halves_R_without": [
+     40.8,
+     81.0
+    ],
+    "halves_R_with": [
+     28.9,
+     26.4
+    ]
+   },
+   "pass_on_this_data": false
+  }
+ },
+ "new_indicators": {
+  "6a RSI divergence": {
+   "fair": {
+    "dev": {
+     "trades": 525,
+     "win_%": 36.2,
+     "total_R": -32.3,
+     "avg_R": -0.061
+    },
+    "first_half": {
+     "trades": 262,
+     "win_%": 35.5,
+     "total_R": -12.6,
+     "avg_R": -0.048
+    },
+    "second_half": {
+     "trades": 263,
+     "win_%": 36.9,
+     "total_R": -19.6,
+     "avg_R": -0.075
+    },
+    "dev_period": "2023-04-11 -> 2026-06-02",
+    "beats_random_%": 24.6,
+    "random_median_R": -13.4,
+    "pairs_positive": "5/10",
+    "per_pair": {
+     "EUR/USD": {
+      "trades": 56,
+      "win_%": 35.7,
+      "total_R": 2.7,
+      "avg_R": 0.048
+     },
+     "GBP/USD": {
+      "trades": 57,
+      "win_%": 24.6,
+      "total_R": -22.2,
+      "avg_R": -0.389
+     },
+     "USD/JPY": {
+      "trades": 47,
+      "win_%": 38.3,
+      "total_R": 2.3,
+      "avg_R": 0.05
+     },
+     "AUD/USD": {
+      "trades": 44,
+      "win_%": 38.6,
+      "total_R": -0.9,
+      "avg_R": -0.02
+     },
+     "NZD/USD": {
+      "trades": 63,
+      "win_%": 41.3,
+      "total_R": 2.6,
+      "avg_R": 0.041
+     },
+     "USD/CAD": {
+      "trades": 55,
+      "win_%": 30.9,
+      "total_R": -16.3,
+      "avg_R": -0.296
+     },
+     "USD/CHF": {
+      "trades": 57,
+      "win_%": 35.1,
+      "total_R": -0.5,
+      "avg_R": -0.008
+     },
+     "EUR/JPY": {
+      "trades": 47,
+      "win_%": 38.3,
+      "total_R": -0.7,
+      "avg_R": -0.015
+     },
+     "GBP/JPY": {
+      "trades": 41,
+      "win_%": 39.0,
+      "total_R": 0.2,
+      "avg_R": 0.004
+     },
+     "EUR/GBP": {
+      "trades": 58,
+      "win_%": 41.4,
+      "total_R": 0.5,
+      "avg_R": 0.008
+     }
+    },
+    "holdout": {
+     "trades": 105,
+     "win_%": 26.7,
+     "total_R": -34.3,
+     "avg_R": -0.327
+    },
+    "pass": false
+   },
+   "cautious": {
+    "dev": {
+     "trades": 525,
+     "win_%": 36.2,
+     "total_R": -32.3,
+     "avg_R": -0.061
+    },
+    "first_half": {
+     "trades": 262,
+     "win_%": 35.5,
+     "total_R": -12.6,
+     "avg_R": -0.048
+    },
+    "second_half": {
+     "trades": 263,
+     "win_%": 36.9,
+     "total_R": -19.6,
+     "avg_R": -0.075
+    },
+    "dev_period": "2023-04-11 -> 2026-06-02",
+    "beats_random_%": 24.6,
+    "random_median_R": -13.4,
+    "pairs_positive": "5/10",
+    "per_pair": {
+     "EUR/USD": {
+      "trades": 56,
+      "win_%": 35.7,
+      "total_R": 2.7,
+      "avg_R": 0.048
+     },
+     "GBP/USD": {
+      "trades": 57,
+      "win_%": 24.6,
+      "total_R": -22.2,
+      "avg_R": -0.389
+     },
+     "USD/JPY": {
+      "trades": 47,
+      "win_%": 38.3,
+      "total_R": 2.3,
+      "avg_R": 0.05
+     },
+     "AUD/USD": {
+      "trades": 44,
+      "win_%": 38.6,
+      "total_R": -0.9,
+      "avg_R": -0.02
+     },
+     "NZD/USD": {
+      "trades": 63,
+      "win_%": 41.3,
+      "total_R": 2.6,
+      "avg_R": 0.041
+     },
+     "USD/CAD": {
+      "trades": 55,
+      "win_%": 30.9,
+      "total_R": -16.3,
+      "avg_R": -0.296
+     },
+     "USD/CHF": {
+      "trades": 57,
+      "win_%": 35.1,
+      "total_R": -0.5,
+      "avg_R": -0.008
+     },
+     "EUR/JPY": {
+      "trades": 47,
+      "win_%": 38.3,
+      "total_R": -0.7,
+      "avg_R": -0.015
+     },
+     "GBP/JPY": {
+      "trades": 41,
+      "win_%": 39.0,
+      "total_R": 0.2,
+      "avg_R": 0.004
+     },
+     "EUR/GBP": {
+      "trades": 58,
+      "win_%": 41.4,
+      "total_R": 0.5,
+      "avg_R": 0.008
+     }
+    },
+    "holdout": {
+     "trades": 105,
+     "win_%": 26.7,
+     "total_R": -34.3,
+     "avg_R": -0.327
+    },
+    "pass": false
+   }
+  },
+  "6b Bollinger bounce": {
+   "fair": {
+    "dev": {
+     "trades": 747,
+     "win_%": 35.3,
+     "total_R": -9.8,
+     "avg_R": -0.013
+    },
+    "first_half": {
+     "trades": 373,
+     "win_%": 33.5,
+     "total_R": -20.5,
+     "avg_R": -0.055
+    },
+    "second_half": {
+     "trades": 374,
+     "win_%": 37.2,
+     "total_R": 10.7,
+     "avg_R": 0.029
+    },
+    "dev_period": "2023-04-10 -> 2026-06-03",
+    "beats_random_%": 83.8,
+    "random_median_R": -40.7,
+    "pairs_positive": "3/10",
+    "per_pair": {
+     "EUR/USD": {
+      "trades": 62,
+      "win_%": 37.1,
+      "total_R": 5.8,
+      "avg_R": 0.094
+     },
+     "GBP/USD": {
+      "trades": 74,
+      "win_%": 32.4,
+      "total_R": -6.2,
+      "avg_R": -0.083
+     },
+     "USD/JPY": {
+      "trades": 62,
+      "win_%": 32.3,
+      "total_R": -3.3,
+      "avg_R": -0.053
+     },
+     "AUD/USD": {
+      "trades": 80,
+      "win_%": 32.5,
+      "total_R": -3.2,
+      "avg_R": -0.04
+     },
+     "NZD/USD": {
+      "trades": 71,
+      "win_%": 29.6,
+      "total_R": -12.6,
+      "avg_R": -0.178
+     },
+     "USD/CAD": {
+      "trades": 64,
+      "win_%": 37.5,
+      "total_R": -1.5,
+      "avg_R": -0.024
+     },
+     "USD/CHF": {
+      "trades": 69,
+      "win_%": 44.9,
+      "total_R": 16.1,
+      "avg_R": 0.233
+     },
+     "EUR/JPY": {
+      "trades": 83,
+      "win_%": 31.3,
+      "total_R": -7.8,
+      "avg_R": -0.094
+     },
+     "GBP/JPY": {
+      "trades": 94,
+      "win_%": 34.0,
+      "total_R": -7.4,
+      "avg_R": -0.079
+     },
+     "EUR/GBP": {
+      "trades": 88,
+      "win_%": 42.0,
+      "total_R": 10.3,
+      "avg_R": 0.117
+     }
+    },
+    "holdout": {
+     "trades": 108,
+     "win_%": 39.8,
+     "total_R": 13.6,
+     "avg_R": 0.126
+    },
+    "pass": false
+   },
+   "cautious": {
+    "dev": {
+     "trades": 747,
+     "win_%": 35.1,
+     "total_R": -15.8,
+     "avg_R": -0.021
+    },
+    "first_half": {
+     "trades": 373,
+     "win_%": 33.5,
+     "total_R": -20.5,
+     "avg_R": -0.055
+    },
+    "second_half": {
+     "trades": 374,
+     "win_%": 36.6,
+     "total_R": 4.7,
+     "avg_R": 0.013
+    },
+    "dev_period": "2023-04-10 -> 2026-06-03",
+    "beats_random_%": 85.0,
+    "random_median_R": -48.5,
+    "pairs_positive": "3/10",
+    "per_pair": {
+     "EUR/USD": {
+      "trades": 62,
+      "win_%": 37.1,
+      "total_R": 5.8,
+      "avg_R": 0.094
+     },
+     "GBP/USD": {
+      "trades": 74,
+      "win_%": 32.4,
+      "total_R": -6.2,
+      "avg_R": -0.083
+     },
+     "USD/JPY": {
+      "trades": 62,
+      "win_%": 32.3,
+      "total_R": -3.3,
+      "avg_R": -0.053
+     },
+     "AUD/USD": {
+      "trades": 80,
+      "win_%": 32.5,
+      "total_R": -3.2,
+      "avg_R": -0.04
+     },
+     "NZD/USD": {
+      "trades": 71,
+      "win_%": 29.6,
+      "total_R": -12.6,
+      "avg_R": -0.178
+     },
+     "USD/CAD": {
+      "trades": 64,
+      "win_%": 37.5,
+      "total_R": -1.5,
+      "avg_R": -0.024
+     },
+     "USD/CHF": {
+      "trades": 69,
+      "win_%": 44.9,
+      "total_R": 16.1,
+      "avg_R": 0.233
+     },
+     "EUR/JPY": {
+      "trades": 83,
+      "win_%": 30.1,
+      "total_R": -10.8,
+      "avg_R": -0.13
+     },
+     "GBP/JPY": {
+      "trades": 94,
+      "win_%": 34.0,
+      "total_R": -7.4,
+      "avg_R": -0.079
+     },
+     "EUR/GBP": {
+      "trades": 88,
+      "win_%": 40.9,
+      "total_R": 7.3,
+      "avg_R": 0.083
+     }
+    },
+    "holdout": {
+     "trades": 108,
+     "win_%": 38.9,
+     "total_R": 10.6,
+     "avg_R": 0.098
+    },
+    "pass": false
+   }
+  }
+ }
+}
