@@ -215,9 +215,12 @@ def message_for(r, event, head=None):
     if event == "skipped":
         why = r.get("note") or f"another {p} trade was still open (rule: one trade per pair)"
         return f"{head} - setup skipped\n{r['dir']} {p}: {why}. Please cancel this pending order."
-    icon = {"win": "✅ TP hit", "loss": "❌ SL hit", "time": "⏱ closed after 30 candles"}[r["status"]]
-    return (f"{head} - {icon}\n<b>{r['dir']} {p}</b> {_fmt(p, r['fill_price'])} -> {_fmt(p, r['exit_price'])}\n"
-            f"Result: {r['net_pips']:+} pips ({r['r']:+}R) - {_myt(S.from_iso(r['closed_at']))}")
+    icon = {"win": "✅ TP hit", "loss": "❌ SL hit", "time": "⏱ time limit reached (30 candles)"}[r["status"]]
+    msg = (f"{head} - {icon}\n<b>{r['dir']} {p}</b> {_fmt(p, r['fill_price'])} -> {_fmt(p, r['exit_price'])}\n"
+           f"Result: {r['net_pips']:+} pips ({r['r']:+}R) - {_myt(S.from_iso(r['closed_at']))}")
+    if r["status"] == "time":
+        msg += "\n👉 If you are following this trade, please CLOSE it now (TP/SL were not reached)."
+    return msg
 
 
 def stats(rec):
