@@ -2875,14 +2875,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-07T13:30:00Z",
-      "currency": "EUR",
-      "impact": "High",
-      "title": "ECB President-Designate Hernandez de Cos Speaks",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-08T03:30:00Z",
       "currency": "AUD",
       "impact": "High",
@@ -3075,7 +3067,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-07T15:00:40Z",
+  "updated": "2026-12-07T15:30:33Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
