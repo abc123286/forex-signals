@@ -1,0 +1,112 @@
+{
+ "generated": "2026-12-07T06:23:03Z",
+ "fake_prices": true,
+ "learning": "2020-02-01 -> 2023-04-01",
+ "exam": "2023-04-01 -> 2026-12-04",
+ "models": {
+  "main: gradient-boosted trees": {
+   "confidence_level": 0.56,
+   "level_check": {
+    "trades": 117,
+    "R": -18.1
+   },
+   "learning_period_cautious": {
+    "trades": 660,
+    "total_R": 921.2
+   },
+   "exam_cautious": {
+    "trades": 611,
+    "win_%": 35.5,
+    "total_R": -4.2,
+    "first_half_R": -2.2,
+    "second_half_R": -2.0,
+    "beats_coin_flip_%": 61.1,
+    "per_market_R": {
+     "EUR/USD": -0.0,
+     "GBP/USD": 14.9,
+     "USD/JPY": -8.7,
+     "XAU/USD": 14.5,
+     "AUD/USD": -4.7,
+     "NZD/USD": -11.3,
+     "USD/CAD": -9.1,
+     "USD/CHF": 7.7,
+     "EUR/GBP": 1.7
+    },
+    "markets_positive": "4/9"
+   },
+   "exam_fair": {
+    "trades": 610,
+    "win_%": 35.6,
+    "total_R": -3.1,
+    "first_half_R": -1.2,
+    "second_half_R": -2.0,
+    "beats_coin_flip_%": 60.7,
+    "per_market_R": {
+     "EUR/USD": 1.0,
+     "GBP/USD": 14.9,
+     "USD/JPY": -8.7,
+     "XAU/USD": 14.5,
+     "AUD/USD": -4.7,
+     "NZD/USD": -11.3,
+     "USD/CAD": -9.1,
+     "USD/CHF": 7.7,
+     "EUR/GBP": 1.7
+    },
+    "markets_positive": "5/9"
+   },
+   "PASS": false
+  },
+  "info: logistic regression": {
+   "confidence_level": 0.38,
+   "level_check": {
+    "trades": 575,
+    "R": 39.5
+   },
+   "learning_period_cautious": {
+    "trades": 2385,
+    "total_R": 172.0
+   },
+   "exam_cautious": {
+    "trades": 3053,
+    "win_%": 33.5,
+    "total_R": -183.3,
+    "first_half_R": -78.5,
+    "second_half_R": -104.8,
+    "beats_coin_flip_%": 20.3,
+    "per_market_R": {
+     "EUR/USD": -0.9,
+     "GBP/USD": -28.5,
+     "USD/JPY": -26.6,
+     "XAU/USD": -26.4,
+     "AUD/USD": 20.6,
+     "NZD/USD": -2.8,
+     "USD/CAD": -19.2,
+     "USD/CHF": -9.3,
+     "EUR/GBP": -42.6
+    },
+    "markets_positive": "1/9"
+   },
+   "exam_fair": {
+    "trades": 3046,
+    "win_%": 33.6,
+    "total_R": -179.2,
+    "first_half_R": -74.4,
+    "second_half_R": -104.8,
+    "beats_coin_flip_%": 18.7,
+    "per_market_R": {
+     "EUR/USD": 1.1,
+     "GBP/USD": -27.5,
+     "USD/JPY": -24.6,
+     "XAU/USD": -26.4,
+     "AUD/USD": 20.6,
+     "NZD/USD": -2.8,
+     "USD/CAD": -18.2,
+     "USD/CHF": -9.3,
+     "EUR/GBP": -44.6
+    },
+    "markets_positive": "2/9"
+   },
+   "PASS": false
+  }
+ }
+}
