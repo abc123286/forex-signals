@@ -26,7 +26,7 @@ BAR = 0.99
 
 
 # ------------------------------------------------------------------ trade simulation with exit management
-def sim(c, hours, s, pip, spread, fair, mgmt=None):
+def sim(c, hours, s, pip, spread, fair, mgmt=None, tp_r=2.0, wait=None, hold=None):
     """Same as smc_batch_test.one() (real direction, TP 2R) plus optional management: None | "be" | "half"."""
     i, sgn = s["i"], (1 if s["dir"] == "BUY" else -1)
     if s["kind"] == "market":
@@ -35,7 +35,7 @@ def sim(c, hours, s, pip, spread, fair, mgmt=None):
         k, fh, entry = i + 1, 0, hours[c[i + 1]["time"]][0]["open"]
     else:
         entry, k, fh = s["entry"], None, None
-        for kk in range(i + 1, min(i + 1 + B.WAIT, len(c))):
+        for kk in range(i + 1, min(i + 1 + (wait or B.WAIT), len(c))):
             for n, h in enumerate(hours.get(c[kk]["time"], [])):
                 if (sgn == 1 and h["low"] <= entry) or (sgn == -1 and h["high"] >= entry):
                     if (sgn == 1 and h["open"] < entry) or (sgn == -1 and h["open"] > entry):
@@ -51,9 +51,10 @@ def sim(c, hours, s, pip, spread, fair, mgmt=None):
     if risk <= 0:
         return None
     rp = risk / pip
-    tp, one_r = entry + sgn * 2 * risk, entry + sgn * risk
+    tp, one_r = entry + sgn * tp_r * risk, entry + sgn * risk
+    hold = hold or B.MAX_HOLD
     path = [(k, n, h) for n, h in enumerate(hours.get(c[k]["time"], [])) if n >= fh]
-    for kk in range(k + 1, min(k + 1 + B.MAX_HOLD, len(c))):
+    for kk in range(k + 1, min(k + 1 + hold, len(c))):
         path += [(kk, n, h) for n, h in enumerate(hours.get(c[kk]["time"], []))]
     sl, banked, managed, res = sl0, None, False, None         # banked = pips locked by the half close
     for kk, n, h in path:
@@ -61,7 +62,10 @@ def sim(c, hours, s, pip, spread, fair, mgmt=None):
         if first and fair:
             continue
         if (sgn == 1 and h["low"] <= sl) or (sgn == -1 and h["high"] >= sl):
-            res, px, end = ("loss" if not managed else "be"), sl, kk
+            px = sl
+            if managed and ((sgn == 1 and h["open"] < sl) or (sgn == -1 and h["open"] > sl)):
+                px = h["open"]                      # moved stop is already behind price at this hour's open
+            res, end = ("loss" if not managed else "be"), kk
             break
         if not first and ((sgn == 1 and h["high"] >= tp) or (sgn == -1 and h["low"] <= tp)):
             res, px, end = "win", tp, kk
@@ -71,9 +75,9 @@ def sim(c, hours, s, pip, spread, fair, mgmt=None):
             if mgmt == "half":
                 banked = rp - spread
     if res is None:
-        if k + B.MAX_HOLD > len(c) - 1:
+        if k + hold > len(c) - 1:
             return None
-        end = k + B.MAX_HOLD
+        end = k + hold
         res, px = "time", c[end]["close"]
     rest = sgn * (px - entry) / pip - spread
     net = rest if banked is None else 0.5 * banked + 0.5 * rest
@@ -316,16 +320,17 @@ def ideas_bollinger(c, atr, X):
 
 
 # ------------------------------------------------------------------ fake prices
-def fake_h1(h1, seed):
-    """Same timestamps and hour-by-hour volatility as the real data, random direction (12 sub-steps per hour)."""
+def fake_h1(h1, seed, steps=240):
+    """Same timestamps and hour-by-hour volatility as the real data, random direction (240 sub-steps per hour;
+    12 was too coarse: price 'jumped' over levels, which flatters stop-entry breakouts)."""
     rng = random.Random(seed)
     px = h1[0]["open"]
     out = []
     for h in h1:
         rng_h = max(h["high"] - h["low"], 1e-9)
-        step = rng_h / (2.2 * math.sqrt(12))              # typical range of a 12-step walk ~ 2.2*sqrt(12)*step
+        step = rng_h / (2.2 * math.sqrt(steps))           # typical range of an n-step walk ~ 2.2*sqrt(n)*step
         o, hi, lo, x = px, px, px, px
-        for _ in range(12):
+        for _ in range(steps):
             x += rng.gauss(0, step)
             hi, lo = max(hi, x), min(lo, x)
         out.append({"time": h["time"], "open": o, "high": hi, "low": lo, "close": x})
