@@ -3075,74 +3075,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-07T13:00:39Z",
+  "updated": "2026-12-07T14:00:38Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.0864,
+      "price": 1.08692,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 69.1,
-      "adx": 37.3,
-      "atr_pips": 12.3,
+      "rsi": 71.1,
+      "adx": 38.9,
+      "atr_pips": 12.5,
       "high_48h": 1.08769,
       "low_48h": 1.07904
     },
     {
       "pair": "GBP/USD",
-      "price": 1.29833,
+      "price": 1.29913,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 48.4,
-      "adx": 33.6,
-      "atr_pips": 13.4,
+      "rsi": 52.6,
+      "adx": 32.8,
+      "atr_pips": 14.0,
       "high_48h": 1.30202,
       "low_48h": 1.2919
     },
     {
       "pair": "USD/JPY",
-      "price": 160.453,
+      "price": 160.428,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 39.6,
-      "adx": 22.6,
-      "atr_pips": 15.2,
+      "rsi": 38.7,
+      "adx": 23.6,
+      "atr_pips": 15.0,
       "high_48h": 161.172,
-      "low_48h": 160.251
+      "low_48h": 160.281
     },
     {
       "pair": "XAU/USD",
-      "price": 3756.91,
+      "price": 3758.82,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "down",
-      "rsi": 51.3,
-      "adx": 30.7,
-      "atr_pips": 207.5,
+      "rsi": 51.9,
+      "adx": 30.1,
+      "atr_pips": 208.9,
       "high_48h": 3823.65,
       "low_48h": 3631.08
     }
   ],
-  "snapshot_time": "2026-12-07T13:00:39Z",
+  "snapshot_time": "2026-12-07T14:00:38Z",
   "news_log": [
-    {
-      "time": "2026-11-16T13:30:00Z",
-      "currency": "CAD",
-      "title": "CPI m/m"
-    },
-    {
-      "time": "2026-11-16T13:30:00Z",
-      "currency": "CAD",
-      "title": "Median CPI y/y"
-    },
-    {
-      "time": "2026-11-16T13:30:00Z",
-      "currency": "CAD",
-      "title": "Trimmed CPI y/y"
-    },
     {
       "time": "2026-11-16T17:00:00Z",
       "currency": "USD",
