@@ -100,7 +100,8 @@ function render(d) {
   const res = t => t.status === "win" ? `<span class="win">✅ TP ${t.r > 0 ? "+" : ""}${t.r}R</span>`
     : t.status === "loss" ? `<span class="loss">❌ SL ${t.r}R</span>`
     : t.status === "time" ? `<span>⏱ ${t.r > 0 ? "+" : ""}${t.r}R</span>`
-    : t.status === "expired" ? `<span class="exp">not filled</span>` : `<span class="exp">skipped</span>`;
+    : t.status === "news" ? `<span>🛑 closed before news ${t.r > 0 ? "+" : ""}${t.r}R</span>`
+    : t.status === "expired" ? `<span class="exp">not filled</span>` : `<span class="exp">${t.news_skip ? "skipped (news)" : "skipped"}</span>`;
   document.getElementById("hist").innerHTML = done.length ? done.map(t => `<tr><td>${myt(t.created)}</td><td>${dir(t)}${t.near_news ? ' <span title="' + esc((t.news_events || []).join("; ")) + '">📰</span>' : ''}</td><td>${res(t)}</td>
       <td>${px(t.pair, t.fill_price ?? t.entry)}</td><td>${px(t.pair, t.sl)}</td><td>${px(t.pair, t.tp)}</td><td>${myt(t.closed_at)}</td></tr>`).join("")
     : `<tr><td colspan="7" class="empty">Nothing finished yet. Expect about 7 setups a week across the 4 pairs; about 5 fill.</td></tr>`;

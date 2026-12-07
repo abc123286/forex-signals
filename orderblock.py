@@ -101,7 +101,61 @@ def find_setups(c, atr):
     return out
 
 
-def build_record(pair, h1, now, finder=None, start=None, spreads=None):
+# ------------------------------------------------------------------------------ news safety rules
+# Tested on 5 years (Feb 2020 - Mar 2025, research/news_filter_test.py --long):
+#   "skip": an order that would FILL in an hour starting from 1h before to 2h after red news for its pair is cancelled.
+#   "close": an open trade is closed at the start of the first hour that begins within 2h before red news.
+H1 = timedelta(hours=1)
+
+
+def red_news(pair, news_history):
+    """Sorted (time, title) of high-impact news for either currency of the pair."""
+    cur = set(pair.split("/"))
+    out = []
+    for e in news_history or []:
+        if e.get("currency") in cur:
+            try:
+                out.append((S.from_iso(e["time"]), f"{e['currency']} {e['title']}"))
+            except Exception:
+                pass
+    return sorted(set(out))
+
+
+def _news_near(news, a, b):
+    """First (time, title) with a <= time <= b, else None."""
+    for t, title in news:
+        if a <= t <= b:
+            return t, title
+        if t > b:
+            break
+    return None
+
+
+def _ceil_hour(t):
+    f = t.replace(minute=0, second=0, microsecond=0)
+    return f if f == t else f + H1
+
+
+def news_windows(news, kind):
+    """Merged windows around red news (bar start times, UTC), used for the alerts:
+    kind "pause": pending orders must not fill - bars starting from 1h before to 2h after the news;
+    kind "close": open trades are closed at the start of the first hour beginning within 2h before the news.
+    Returns [(start, end, [titles], first_news_time)]."""
+    out = []
+    for t, title in news:
+        if kind == "pause":
+            a, b = _ceil_hour(t - H1), (t + 2 * H1).replace(minute=0, second=0, microsecond=0) + H1
+        else:
+            a, b = _ceil_hour(t - 2 * H1), _ceil_hour(t - 2 * H1) + H1
+        if out and a <= out[-1][1]:
+            out[-1] = (out[-1][0], max(out[-1][1], b), out[-1][2] + [title], out[-1][3])
+        else:
+            out.append((a, b, [title], t))
+    return out
+
+
+def build_record(pair, h1, now, finder=None, start=None, spreads=None, news=None, skip_near_news=False,
+                 close_before_news=False):
     """Rebuild every setup and trade for one pair from hourly candles (closed candles only)."""
     c = S.build_candles(h1, 4, now)
     if len(c) < 30:
@@ -147,6 +201,14 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None):
         if sgn * (entry - sl) <= 0:                       # price jumped past the stop before the fill
             r.update(status="skipped", note="price jumped past the stop loss before the order could fill")
             continue
+        if skip_near_news and news:
+            ft = hours[c[fill_k]["time"]][fill_h]["time"]
+            hit = _news_near(news, ft - 2 * H1, ft + H1)      # as tested: fill hour from 1h before to 2h after news
+            if hit:
+                r.update(status="skipped", news_skip=True,
+                         note=f"it would have filled close to red news ({hit[1]}, {_myt(hit[0])}), "
+                              "so it is cancelled for safety (news rule)")
+                continue
         filled.append((fill_k, fill_h, i, r, sgn, entry, sl))
     # --- trades are taken in the order they FILL; one trade at a time per pair
     busy_until = None
@@ -160,8 +222,18 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None):
         tp = entry + sgn * 2 * sl_d                       # TP = 2 x the actual risk (as tested)
         r.update(tp=round(tp, 6), sl_pips=round(sl_d / pip, 1), tp_pips=round(2 * sl_d / pip, 1))
         res = px = end_k = None
+        note = None
+
+        def news_close(h):
+            if not (close_before_news and news):
+                return None
+            return _news_near(news, h["time"], h["time"] + 2 * H1 - timedelta(seconds=1))
         for n in range(fill_h, len(hrs)):                 # rest of the fill candle, hour by hour
             h = hrs[n]
+            hit = news_close(h) if n > fill_h else None
+            if hit:
+                res, px, end_t, end_k, note = "news", h["open"], h["time"], fill_k, hit
+                break
             if (sgn == 1 and h["low"] <= sl) or (sgn == -1 and h["high"] >= sl):
                 res, px, end_t, end_k = "loss", sl, h["time"], fill_k
                 break
@@ -171,6 +243,10 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None):
         if res is None:
             for k in range(fill_k + 1, min(fill_k + 1 + MAX_HOLD, len(c))):
                 for h in hours.get(c[k]["time"], []):
+                    hit = news_close(h)
+                    if hit:
+                        res, px, end_t, end_k, note = "news", h["open"], h["time"], k, hit
+                        break
                     if (sgn == 1 and h["low"] <= sl) or (sgn == -1 and h["high"] >= sl):
                         res, px, end_t, end_k = "loss", sl, h["time"], k
                         break
@@ -188,6 +264,8 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None):
         net = sgn * (px - entry) / pip - spread
         r.update(status=res, closed_at=S.iso(end_t), exit_price=round(px, 6),
                  net_pips=round(net, 1), r=round(net / (sl_d / pip), 2))
+        if note:
+            r["note"] = f"closed before red news ({note[1]}, {_myt(note[0])}) - news rule"
         busy_until = end_k
     return rec
 
@@ -215,16 +293,19 @@ def message_for(r, event, head=None):
     if event == "skipped":
         why = r.get("note") or f"another {p} trade was still open (rule: one trade per pair)"
         return f"{head} - setup skipped\n{r['dir']} {p}: {why}. Please cancel this pending order."
-    icon = {"win": "✅ TP hit", "loss": "❌ SL hit", "time": "⏱ time limit reached (30 candles)"}[r["status"]]
+    icon = {"win": "✅ TP hit", "loss": "❌ SL hit", "time": "⏱ time limit reached (30 candles)",
+            "news": "🛑 closed before red news"}[r["status"]]
     msg = (f"{head} - {icon}\n<b>{r['dir']} {p}</b> {_fmt(p, r['fill_price'])} -> {_fmt(p, r['exit_price'])}\n"
            f"Result: {r['net_pips']:+} pips ({r['r']:+}R) - {_myt(S.from_iso(r['closed_at']))}")
     if r["status"] == "time":
         msg += "\n👉 If you are following this trade, please CLOSE it now (TP/SL were not reached)."
+    if r["status"] == "news":
+        msg += f"\n{r.get('note', '')}"
     return msg
 
 
 def stats(rec):
-    done = [r for r in rec if r["status"] in ("win", "loss", "time")]
+    done = [r for r in rec if r["status"] in ("win", "loss", "time", "news")]
     w = sum(1 for r in done if r.get("r", 0) > 0)
     tot = sum(r.get("r", 0) for r in done)
     return {"closed": len(done), "wins": w, "win_rate": round(100 * w / len(done), 1) if done else None,
@@ -260,35 +341,79 @@ def news_stats(rec):
     """Same numbers split into trades near high-impact news vs away from it."""
     out = {}
     for name, flag in (("near_news", True), ("away_from_news", False)):
-        sub = [r for r in rec if r["status"] in ("win", "loss", "time") and r.get("near_news") == flag]
+        sub = [r for r in rec if r["status"] in ("win", "loss", "time", "news") and r.get("near_news") == flag]
         w = sum(1 for r in sub if r.get("r", 0) > 0)
         out[name] = {"closed": len(sub), "win_rate": round(100 * w / len(sub), 1) if sub else None,
                      "total_r": round(sum(r.get("r", 0) for r in sub), 2)}
     return out
 
 
+NEWS_RULES = {"skip": True}          # since 7 Dec 2026 (user's choice: safer); FVG also uses "close"
+LEAD = timedelta(minutes=45)       # warn this long before a window starts (the bot runs every 10 minutes)
+
+
+def news_heads_up(rec, news_history, now, sent, head, news_rules):
+    """Telegram reminders so the user can follow the news rules in MT5:
+    pending orders - delete before red news, put back afterwards; open trades (close rule) - close before red news."""
+    head = head or "🧪 <b>[DEMO] Order block</b>"
+    msgs = []
+    for r in rec:
+        news = red_news(r["pair"], news_history)
+        if r["status"] == "pending" and news_rules.get("skip"):
+            vu = S.from_iso(r["valid_until"])
+            for a, b, titles, t0 in news_windows(news, "pause"):
+                if b <= S.from_iso(r["created"]) or a >= vu:
+                    continue
+                kp, kr = f"{r['id']}|{S.iso(a)}|pause", f"{r['id']}|{S.iso(a)}|resume"
+                if a - LEAD <= now < b and kp not in sent:
+                    when = "now" if now >= a else f"before {_myt(a)}"
+                    msgs.append(f"{head} - ⏸ red news coming\n<b>{r['dir']} LIMIT {r['pair']}</b> at {_fmt(r['pair'], r['entry'])}\n"
+                                f"Red news: {', '.join(sorted(set(titles)))} ({_myt(t0)}).\n"
+                                f"👉 Please DELETE this pending order {when}. It must not fill until {_myt(b)}.\n"
+                                f"I will tell you when you can put it back (it stays valid until {_myt(vu)}).")
+                    sent.append(kp)
+                elif now >= b and kp in sent and kr not in sent and now < vu:
+                    msgs.append(f"{head} - ▶️ red news has passed\nYou can put back the <b>{r['dir']} LIMIT {r['pair']}</b>:\n"
+                                f"{_lines(r, r['pair'])}\nStill valid until {_myt(vu)}.")
+                    sent.append(kr)
+        if r["status"] == "open" and news_rules.get("close"):
+            for a, b, titles, t0 in news_windows(news, "close"):
+                kc = f"{r['id']}|{S.iso(a)}|close"
+                if a - LEAD <= now < a + timedelta(minutes=50) and a > S.from_iso(r["filled_at"]) and kc not in sent:
+                    when = "now" if now >= a else f"at about {_myt(a)}"
+                    msgs.append(f"{head} - 🛑 red news coming\n<b>{r['dir']} {r['pair']}</b> (open, entry {_fmt(r['pair'], r['fill_price'])})\n"
+                                f"Red news: {', '.join(sorted(set(titles)))} ({_myt(t0)}).\n"
+                                f"👉 Please CLOSE this trade {when} (news rule: no open trades into red news).")
+                    sent.append(kc)
+    return msgs
+
+
 def update(h1_by_pair, now, send=None, data_file=None, news_log=None, finder=None, start=None,
-           head=None, rules=None, backtest=None, pairs=None, spreads=None):
-    """Rebuild the record, save it, and send messages for new events. Returns list of messages."""
+           head=None, rules=None, backtest=None, pairs=None, spreads=None, news_rules=None):
+    """Rebuild the record, save it, and send messages for new events. Returns list of messages.
+    news_rules: {"skip": bool, "close": bool} - the news safety rules (see red_news / news_windows)."""
     data_file = data_file or DATA_FILE
+    news_rules = news_rules or {}
     try:
         old = json.load(open(data_file))
     except Exception:
         old = {}
     old_by_id = {r["id"]: r for r in old.get("trades", [])}
-    rec = []
-    for pair in (pairs or PAIRS):
-        if pair in h1_by_pair:
-            rec += build_record(pair, h1_by_pair[pair], now, finder=finder, start=start, spreads=spreads)
-        else:                                             # prices missing this run: keep last known
-            rec += [r for r in old.get("trades", []) if r["pair"] == pair]
-    rec.sort(key=lambda r: r["created"])
-    # keep our own history of high-impact news (the main bot only keeps 3 weeks)
+    # keep our own history of high-impact news (the main bot only keeps 3 weeks; it also lists this week's coming ones)
     news = {(e["time"], e["currency"], e["title"]): e for e in old.get("news_history", [])}
     for e in news_log or []:
         if e.get("currency") in {x for p in (pairs or PAIRS) for x in p.split("/")} and e.get("time", "") >= S.iso((start or START) - timedelta(days=1)):
             news[(e["time"], e["currency"], e["title"])] = {k: e[k] for k in ("time", "currency", "title")}
     news_history = sorted(news.values(), key=lambda e: e["time"])
+    rec = []
+    for pair in (pairs or PAIRS):
+        if pair in h1_by_pair:
+            rec += build_record(pair, h1_by_pair[pair], now, finder=finder, start=start, spreads=spreads,
+                                news=red_news(pair, news_history), skip_near_news=news_rules.get("skip", False),
+                                close_before_news=news_rules.get("close", False))
+        else:                                             # prices missing this run: keep last known
+            rec += [r for r in old.get("trades", []) if r["pair"] == pair]
+    rec.sort(key=lambda r: r["created"])
     tag_news(rec, news_history)
     msgs = []
     for r in rec:
@@ -297,7 +422,7 @@ def update(h1_by_pair, now, send=None, data_file=None, news_log=None, finder=Non
         if prev is None:
             if st == "pending":
                 msgs.append(message_for(r, "new", head))
-            elif st in ("open", "win", "loss", "time"):  # found late (bot was paused): say so once
+            elif st in ("open", "win", "loss", "time", "news"):  # found late (bot was paused): say so once
                 msgs.append(message_for(r, "new", head) + "\n(found late - the order has already filled)")
                 msgs.append(message_for(r, "filled", head))
                 if st != "open":
@@ -307,15 +432,20 @@ def update(h1_by_pair, now, send=None, data_file=None, news_log=None, finder=Non
             continue
         if prev["status"] == st:
             continue
-        if prev["status"] == "pending" and st in ("open", "win", "loss", "time"):
+        if prev["status"] == "pending" and st in ("open", "win", "loss", "time", "news"):
             msgs.append(message_for(r, "filled", head))
-        if st in ("win", "loss", "time"):
+        if st in ("win", "loss", "time", "news"):
             msgs.append(message_for(r, st, head))
         elif st in ("expired", "skipped"):
             msgs.append(message_for(r, st, head))
+    sent = list(old.get("news_alerts_sent", []))
+    if news_rules:
+        msgs += news_heads_up(rec, news_history, now, sent, head, news_rules)
     out = {"updated": S.iso(now), "started": S.iso(start or START), "pairs": pairs or PAIRS, "spreads": spreads or SPREADS,
+           "news_rules": news_rules or None, "news_alerts_sent": sent[-400:],
            "rules": rules or "SMC order block, 4H, limit at the order block edge, SL beyond it + 0.25 ATR, TP 2R, "
-                    "valid 20 candles, max 30 candles, one trade per pair. DEMO ONLY.",
+                    "valid 20 candles, max 30 candles, one trade per pair. News rule (since 7 Dec 2026): no fills from "
+                    "1h before to 2h after red news for the pair. DEMO ONLY.",
            "backtest": backtest or {"period": "May 2023 - Dec 2026", "trades": 225, "pairs": "EUR/USD, GBP/USD, USD/JPY",
                         "avg_r": "about +0.1R to +0.2R per trade", "win_rate": "about 38-42%"},
            "stats": stats(rec), "news_check": news_stats(rec), "trades": rec, "news_history": news_history}

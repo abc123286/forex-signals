@@ -26,7 +26,8 @@ DATA_FILE = os.path.join(S.ROOT, "docs", "data", "fvg.json")
 HEAD = "🧪 <b>[DEMO] Fair value gap</b>"
 RULES = ("Fair value gap, 4H: candle 2 body > 1 ATR and a gap of at least 0.3 ATR between candle 1 and 3. "
          "Limit at the gap edge, SL beyond the gap + 0.25 ATR, TP 2R, valid 20 candles, max 30 candles, "
-         "one trade per pair. DEMO ONLY.")
+         "one trade per pair. News rules (since 7 Dec 2026): no fills from 1h before to 2h after red news for the "
+         "pair, and open trades are closed 1-2h before red news. DEMO ONLY.")
 BACKTEST = {"period": "Apr 2023 - Jun 2026, then hidden Jun-Dec 2026",
             "trades": "about 814 before June + 136 in the hidden months (these 4 pairs)",
             "pairs": "GBP/USD, USD/CAD, NZD/USD, EUR/GBP",
@@ -76,7 +77,10 @@ def extra_prices(now, api_key, fetch=None):
     return out
 
 
+NEWS_RULES = {"skip": True, "close": True}   # since 7 Dec 2026 (user's choice: safer; passed the 5-year test)
+
+
 def update(h1_by_pair, now, send=None, data_file=None, news_log=None):
     return OB.update(h1_by_pair, now, send=send, data_file=data_file or DATA_FILE, news_log=news_log,
                      finder=find_setups, start=START, head=HEAD, rules=RULES, backtest=BACKTEST,
-                     pairs=PAIRS, spreads=SPREADS)
+                     pairs=PAIRS, spreads=SPREADS, news_rules=NEWS_RULES)

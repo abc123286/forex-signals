@@ -986,7 +986,8 @@ def run_demo_orderblock(h1_by_pair, now, news_log=None):
     """Update the separate demo tracker. It can never stop the main bot."""
     try:
         import orderblock
-        msgs = orderblock.update(h1_by_pair, now, send=send_demo_telegram, news_log=news_log)
+        msgs = orderblock.update(h1_by_pair, now, send=send_demo_telegram, news_log=news_log,
+                                 news_rules=orderblock.NEWS_RULES)
         for m in msgs:
             print("[demo order block]", m.splitlines()[0], "|", m.splitlines()[1] if len(m.splitlines()) > 1 else "")
     except Exception as e:
