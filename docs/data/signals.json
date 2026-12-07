@@ -3067,64 +3067,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-07T16:00:40Z",
+  "updated": "2026-12-07T17:00:39Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08639,
+      "price": 1.08669,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 65.9,
-      "adx": 41.2,
-      "atr_pips": 12.9,
+      "rsi": 67.2,
+      "adx": 41.9,
+      "atr_pips": 12.7,
       "high_48h": 1.08769,
       "low_48h": 1.07904
     },
     {
       "pair": "GBP/USD",
-      "price": 1.29932,
+      "price": 1.29988,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 53.6,
+      "rsi": 56.6,
       "adx": 32.0,
-      "atr_pips": 14.5,
+      "atr_pips": 14.2,
       "high_48h": 1.30202,
       "low_48h": 1.2919
     },
     {
       "pair": "USD/JPY",
-      "price": 160.382,
+      "price": 160.364,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 38.7,
-      "adx": 26.3,
-      "atr_pips": 15.6,
+      "rsi": 38.0,
+      "adx": 27.6,
+      "atr_pips": 15.4,
       "high_48h": 161.172,
       "low_48h": 160.232
     },
     {
       "pair": "XAU/USD",
-      "price": 3759.01,
+      "price": 3757.69,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "down",
-      "rsi": 50.9,
-      "adx": 30.1,
-      "atr_pips": 222.8,
+      "rsi": 50.5,
+      "adx": 29.9,
+      "atr_pips": 213.6,
       "high_48h": 3823.65,
       "low_48h": 3631.08
     }
   ],
-  "snapshot_time": "2026-12-07T16:00:40Z",
+  "snapshot_time": "2026-12-07T17:00:39Z",
   "news_log": [
-    {
-      "time": "2026-11-16T17:00:00Z",
-      "currency": "USD",
-      "title": "Fed Chairman Warsh Speaks"
-    },
     {
       "time": "2026-11-16T22:50:00Z",
       "currency": "AUD",
