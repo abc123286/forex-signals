@@ -2875,14 +2875,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-07T09:15:00Z",
-      "currency": "GBP",
-      "impact": "Medium",
-      "title": "BOE Gov Bailey Speaks",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-07T13:30:00Z",
       "currency": "EUR",
       "impact": "High",
@@ -3083,7 +3075,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-07T11:00:45Z",
+  "updated": "2026-12-07T11:20:21Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
