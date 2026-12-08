@@ -156,22 +156,26 @@ def news_windows(news, kind):
 
 def build_record(pair, h1, now, finder=None, start=None, spreads=None, news=None, skip_near_news=False,
                  close_before_news=False):
-    """Rebuild every setup and trade for one pair from hourly candles (closed candles only)."""
+    """Rebuild every setup and trade for one pair from hourly candles. Setups use closed candles only;
+    an hour still forming (marked "forming") is only used to spot fills / TP / SL / news closes early."""
+    forming = [h for h in h1 if h.get("forming")]
+    h1 = [h for h in h1 if not h.get("forming")]
     c = S.build_candles(h1, 4, now)
     if len(c) < 30:
         return []
     atr = _atr(c)
     pip, spread = S.pip_size(pair), (spreads or SPREADS)[pair]
     hours = {}
-    for h in h1:
+    for h in h1 + forming[-1:]:
         b = h["time"].replace(hour=h["time"].hour - h["time"].hour % 4, minute=0, second=0, microsecond=0)
         hours.setdefault(b, []).append(h)
     idx_of = {x["time"]: n for n, x in enumerate(c)}
     # the 4H candle that is still forming: its finished hours are checked for fills / TP / SL / news closes
     # straight away (setups, expiry and the 30-candle limit still use closed 4H candles only)
     cs = list(c)
-    if h1:
-        last_b = h1[-1]["time"].replace(hour=h1[-1]["time"].hour - h1[-1]["time"].hour % 4, minute=0, second=0, microsecond=0)
+    lh = (h1 + forming[-1:])[-1] if h1 else None
+    if lh:
+        last_b = lh["time"].replace(hour=lh["time"].hour - lh["time"].hour % 4, minute=0, second=0, microsecond=0)
         if last_b > c[-1]["time"] and hours.get(last_b):
             cs.append({"time": last_b, "close": hours[last_b][-1]["close"], "partial": True})
     rec, filled = [], []

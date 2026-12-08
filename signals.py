@@ -1068,7 +1068,10 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
         candles = clean_candles(pair, candles)            # no fake weekend quotes
         closed = [c for c in candles if c["time"] + timedelta(hours=INTERVAL_HOURS) <= now]
         if INTERVAL_HOURS == 1:
-            h1_for_demo[pair] = closed
+            # closed hours, plus the hour still forming (marked) so the demo trackers can spot
+            # fills / TP / SL every 10 minutes like the main bot (setups still use closed candles only)
+            forming = [dict(c, forming=True) for c in candles if c["time"] <= now < c["time"] + timedelta(hours=1)]
+            h1_for_demo[pair] = closed + forming[-1:]
         ind = indicators(closed) if len(closed) > EMA_SLOW + 15 else None
         closed4 = build_candles(closed, 4, now) if INTERVAL_HOURS == 1 else closed
         ind4 = indicators(closed4, 4) if len(closed4) > EMA_SLOW + 15 else None
