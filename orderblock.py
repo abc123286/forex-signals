@@ -167,6 +167,13 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None, news=None
         b = h["time"].replace(hour=h["time"].hour - h["time"].hour % 4, minute=0, second=0, microsecond=0)
         hours.setdefault(b, []).append(h)
     idx_of = {x["time"]: n for n, x in enumerate(c)}
+    # the 4H candle that is still forming: its finished hours are checked for fills / TP / SL / news closes
+    # straight away (setups, expiry and the 30-candle limit still use closed 4H candles only)
+    cs = list(c)
+    if h1:
+        last_b = h1[-1]["time"].replace(hour=h1[-1]["time"].hour - h1[-1]["time"].hour % 4, minute=0, second=0, microsecond=0)
+        if last_b > c[-1]["time"] and hours.get(last_b):
+            cs.append({"time": last_b, "close": hours[last_b][-1]["close"], "partial": True})
     rec, filled = [], []
     for s in (finder or find_setups)(c, atr):
         i = s["i"]
@@ -185,8 +192,8 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None, news=None
         rec.append(r)
         # --- wait for the fill (next 20 four-hour candles)
         fill_k = fill_h = None
-        for k in range(i + 1, min(i + 1 + WAIT_CANDLES, len(c))):
-            for n, h in enumerate(hours.get(c[k]["time"], [])):
+        for k in range(i + 1, min(i + 1 + WAIT_CANDLES, len(cs))):
+            for n, h in enumerate(hours.get(cs[k]["time"], [])):
                 if (sgn == 1 and h["low"] <= entry) or (sgn == -1 and h["high"] >= entry):
                     fill_k, fill_h = k, n
                     if (sgn == 1 and h["open"] < entry) or (sgn == -1 and h["open"] > entry):
@@ -202,7 +209,7 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None, news=None
             r.update(status="skipped", note="price jumped past the stop loss before the order could fill")
             continue
         if skip_near_news and news:
-            ft = hours[c[fill_k]["time"]][fill_h]["time"]
+            ft = hours[cs[fill_k]["time"]][fill_h]["time"]
             hit = _news_near(news, ft - 2 * H1, ft + H1)      # as tested: fill hour from 1h before to 2h after news
             if hit:
                 r.update(status="skipped", news_skip=True,
@@ -216,7 +223,7 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None, news=None
         if busy_until is not None and fill_k <= busy_until:
             r.update(status="skipped", note="another trade on this pair was still open (rule: one trade per pair)")
             continue
-        hrs = hours[c[fill_k]["time"]]
+        hrs = hours[cs[fill_k]["time"]]
         r.update(status="open", filled_at=S.iso(hrs[fill_h]["time"]), fill_price=round(entry, 6))
         sl_d = abs(entry - sl)
         tp = entry + sgn * 2 * sl_d                       # TP = 2 x the actual risk (as tested)
@@ -241,8 +248,8 @@ def build_record(pair, h1, now, finder=None, start=None, spreads=None, news=None
                 res, px, end_t, end_k = "win", tp, h["time"], fill_k
                 break
         if res is None:
-            for k in range(fill_k + 1, min(fill_k + 1 + MAX_HOLD, len(c))):
-                for h in hours.get(c[k]["time"], []):
+            for k in range(fill_k + 1, min(fill_k + 1 + MAX_HOLD, len(cs))):
+                for h in hours.get(cs[k]["time"], []):
                     hit = news_close(h)
                     if hit:
                         res, px, end_t, end_k, note = "news", h["open"], h["time"], k, hit
