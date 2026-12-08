@@ -2908,6 +2908,14 @@
   ],
   "news": [
     {
+      "time": "2026-12-08T14:30:00Z",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Treasury Sec Bessent Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
       "time": "2026-12-09T01:00:00Z",
       "currency": "NZD",
       "impact": "High",
@@ -3076,7 +3084,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-08T14:00:38Z",
+  "updated": "2026-12-08T14:50:25Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
