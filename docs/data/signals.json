@@ -2875,14 +2875,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-08T04:30:00Z",
-      "currency": "AUD",
-      "impact": "High",
-      "title": "RBA Press Conference",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-09T01:00:00Z",
       "currency": "NZD",
       "impact": "High",
@@ -3051,7 +3043,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-08T06:00:35Z",
+  "updated": "2026-12-08T06:30:27Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
