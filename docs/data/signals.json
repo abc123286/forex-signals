@@ -2875,22 +2875,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-08T03:30:00Z",
-      "currency": "AUD",
-      "impact": "High",
-      "title": "Cash Rate",
-      "forecast": "4.85%",
-      "previous": "4.85%"
-    },
-    {
-      "time": "2026-12-08T03:30:00Z",
-      "currency": "AUD",
-      "impact": "High",
-      "title": "RBA Rate Statement",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-08T04:30:00Z",
       "currency": "AUD",
       "impact": "High",
@@ -3067,7 +3051,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-08T05:00:37Z",
+  "updated": "2026-12-08T05:30:29Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
