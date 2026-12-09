@@ -2942,30 +2942,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-09T01:00:00Z",
-      "currency": "NZD",
-      "impact": "High",
-      "title": "Official Cash Rate",
-      "forecast": "3.00%",
-      "previous": "2.75%"
-    },
-    {
-      "time": "2026-12-09T01:00:00Z",
-      "currency": "NZD",
-      "impact": "High",
-      "title": "RBNZ Monetary Policy Statement",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "time": "2026-12-09T01:00:00Z",
-      "currency": "NZD",
-      "impact": "High",
-      "title": "RBNZ Rate Statement",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-09T02:00:00Z",
       "currency": "NZD",
       "impact": "High",
@@ -3110,58 +3086,58 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T02:00:43Z",
+  "updated": "2026-12-09T03:00:36Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08678,
+      "price": 1.08677,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 55.7,
-      "adx": 26.2,
-      "atr_pips": 9.9,
+      "rsi": 55.6,
+      "adx": 25.2,
+      "atr_pips": 9.6,
       "high_48h": 1.08912,
       "low_48h": 1.08162
     },
     {
       "pair": "GBP/USD",
-      "price": 1.30214,
+      "price": 1.30206,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 64.8,
+      "rsi": 63.9,
       "adx": 23.0,
-      "atr_pips": 10.6,
-      "high_48h": 1.30215,
-      "low_48h": 1.29766
+      "atr_pips": 10.2,
+      "high_48h": 1.30222,
+      "low_48h": 1.29773
     },
     {
       "pair": "USD/JPY",
-      "price": 160.892,
+      "price": 160.839,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 66.8,
-      "adx": 18.1,
-      "atr_pips": 11.0,
+      "rsi": 61.7,
+      "adx": 19.0,
+      "atr_pips": 11.4,
       "high_48h": 160.98,
       "low_48h": 160.143
     },
     {
       "pair": "XAU/USD",
-      "price": 3745.66,
+      "price": 3753.25,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "down",
-      "rsi": 39.5,
-      "adx": 14.1,
-      "atr_pips": 166.2,
-      "high_48h": 3823.65,
-      "low_48h": 3739.3
+      "rsi": 43.7,
+      "adx": 14.2,
+      "atr_pips": 168.5,
+      "high_48h": 3798.95,
+      "low_48h": 3736.98
     }
   ],
-  "snapshot_time": "2026-12-09T02:00:43Z",
+  "snapshot_time": "2026-12-09T03:00:36Z",
   "news_log": [
     {
       "time": "2026-11-18T07:00:00Z",
