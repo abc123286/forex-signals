@@ -2963,14 +2963,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-09T09:10:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "ECB President Lagarde Speaks",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-09T14:45:00Z",
       "currency": "CAD",
       "impact": "High",
@@ -3099,7 +3091,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T11:00:38Z",
+  "updated": "2026-12-09T11:10:32Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
