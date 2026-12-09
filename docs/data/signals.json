@@ -3092,64 +3092,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T18:30:30Z",
+  "updated": "2026-12-09T19:00:43Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08736,
+      "price": 1.0873,
       "trend_1h": "down",
       "trend_4h": "flat",
       "trend_daily": "down",
-      "rsi": 53.8,
-      "adx": 19.4,
-      "atr_pips": 10.2,
+      "rsi": 53.2,
+      "adx": 18.8,
+      "atr_pips": 9.9,
       "high_48h": 1.08925,
       "low_48h": 1.08362
     },
     {
       "pair": "GBP/USD",
-      "price": 1.30442,
+      "price": 1.30413,
       "trend_1h": "down",
       "trend_4h": "flat",
       "trend_daily": "down",
-      "rsi": 63.3,
+      "rsi": 60.7,
       "adx": 31.5,
-      "atr_pips": 11.7,
+      "atr_pips": 11.5,
       "high_48h": 1.30628,
       "low_48h": 1.298
     },
     {
       "pair": "USD/JPY",
-      "price": 161.194,
+      "price": 161.27,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 62.0,
+      "rsi": 65.7,
       "adx": 30.7,
-      "atr_pips": 11.9,
-      "high_48h": 161.329,
+      "atr_pips": 12.2,
+      "high_48h": 161.344,
       "low_48h": 160.143
     },
     {
       "pair": "XAU/USD",
-      "price": 3783.23,
+      "price": 3785.38,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "down",
-      "rsi": 53.7,
-      "adx": 18.5,
-      "atr_pips": 163.3,
+      "rsi": 54.8,
+      "adx": 19.1,
+      "atr_pips": 159.6,
       "high_48h": 3816.79,
       "low_48h": 3736.98
     }
   ],
-  "snapshot_time": "2026-12-09T18:00:40Z",
+  "snapshot_time": "2026-12-09T19:00:43Z",
   "news_log": [
-    {
-      "time": "2026-11-18T19:00:00Z",
-      "currency": "USD",
-      "title": "FOMC Meeting Minutes"
-    },
     {
       "time": "2026-11-19T00:30:00Z",
       "currency": "AUD",
