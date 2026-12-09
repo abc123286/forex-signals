@@ -3112,64 +3112,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T14:00:46Z",
+  "updated": "2026-12-09T15:00:41Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08864,
+      "price": 1.08746,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 68.1,
-      "adx": 18.1,
-      "atr_pips": 9.8,
+      "rsi": 56.2,
+      "adx": 18.3,
+      "atr_pips": 10.0,
       "high_48h": 1.08912,
       "low_48h": 1.08362
     },
     {
       "pair": "GBP/USD",
-      "price": 1.30542,
+      "price": 1.30465,
       "trend_1h": "down",
       "trend_4h": "flat",
       "trend_daily": "down",
-      "rsi": 75.0,
-      "adx": 24.9,
-      "atr_pips": 11.5,
-      "high_48h": 1.30555,
+      "rsi": 67.6,
+      "adx": 26.9,
+      "atr_pips": 11.7,
+      "high_48h": 1.30603,
       "low_48h": 1.298
     },
     {
       "pair": "USD/JPY",
-      "price": 161.254,
+      "price": 161.25,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 69.8,
-      "adx": 33.2,
-      "atr_pips": 12.0,
+      "rsi": 69.5,
+      "adx": 33.6,
+      "atr_pips": 11.7,
       "high_48h": 161.329,
       "low_48h": 160.143
     },
     {
       "pair": "XAU/USD",
-      "price": 3779.88,
+      "price": 3794.9,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "down",
-      "rsi": 54.6,
-      "adx": 12.8,
-      "atr_pips": 155.4,
+      "rsi": 60.8,
+      "adx": 13.8,
+      "atr_pips": 157.1,
       "high_48h": 3798.81,
       "low_48h": 3736.98
     }
   ],
-  "snapshot_time": "2026-12-09T14:00:46Z",
+  "snapshot_time": "2026-12-09T15:00:41Z",
   "news_log": [
-    {
-      "time": "2026-11-18T15:00:00Z",
-      "currency": "GBP",
-      "title": "BOE Gov Bailey Speaks"
-    },
     {
       "time": "2026-11-18T19:00:00Z",
       "currency": "USD",
