@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:00:43Z",
+ "updated": "2026-12-09T19:10:20Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -33,7 +33,7 @@
   "win_rate": null,
   "total_r": 0,
   "avg_r": null,
-  "pending": 1,
+  "pending": 0,
   "open": 0
  },
  "news_check": {
@@ -60,7 +60,9 @@
    "sl_pips": 12.4,
    "tp_pips": 24.9,
    "valid_until": "2026-12-10T20:00:00Z",
-   "status": "pending"
+   "status": "skipped",
+   "news_skip": true,
+   "note": "it would have filled close to red news (USD FOMC Economic Projections, Thu 10 Dec, 03:00 AM MYT), so it is cancelled for safety (news rule)"
   }
  ],
  "news_history": [
