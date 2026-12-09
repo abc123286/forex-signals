@@ -2984,14 +2984,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-09T15:30:00Z",
-      "currency": "CAD",
-      "impact": "High",
-      "title": "BOC Press Conference",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-09T19:00:00Z",
       "currency": "USD",
       "impact": "High",
@@ -3096,7 +3088,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T17:00:43Z",
+  "updated": "2026-12-09T17:30:32Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
