@@ -2983,7 +2983,8 @@
     "XAU/USD|2026-12-04T13:30:00Z|Unemployment Rate",
     "XAU/USD|2026-12-09T19:00:00Z|Federal Funds Rate",
     "XAU/USD|2026-12-09T19:00:00Z|FOMC Economic Projections",
-    "XAU/USD|2026-12-09T19:00:00Z|FOMC Statement"
+    "XAU/USD|2026-12-09T19:00:00Z|FOMC Statement",
+    "XAU/USD|2026-12-09T19:30:00Z|FOMC Press Conference"
   ],
   "news": [
     {
@@ -3091,7 +3092,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T18:00:40Z",
+  "updated": "2026-12-09T18:30:30Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
