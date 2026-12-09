@@ -2917,12 +2917,33 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
       "created": "2026-12-09T00:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "loss",
+      "closed_at": "2026-12-09T10:00:00Z",
+      "exit_price": 3786.29,
       "price_at_alert": 3751.43,
       "alerted_at": "2026-12-09T00:00:37Z",
-      "news_note": "USD Federal Funds Rate; USD FOMC Economic Projections; USD FOMC Statement; USD FOMC Press Conference"
+      "news_note": "USD Federal Funds Rate; USD FOMC Economic Projections; USD FOMC Statement; USD FOMC Press Conference",
+      "review": {
+        "reasons": [
+          "It never really went into profit (best only +144.5 pips): the expected move in the trend direction did not happen.",
+          "Warning signs at entry: Quiet market hours (low liquidity)."
+        ],
+        "hours": 11,
+        "mfe_r": 0.41,
+        "mae_r": 1.07,
+        "mfe_pips": 144.5,
+        "mae_pips": 373.1,
+        "spread_only": false,
+        "tags": {
+          "news_during": false,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "70+"
+        }
+      }
     }
   ],
   "news_warned": [
@@ -3078,7 +3099,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T10:00:37Z",
+  "updated": "2026-12-09T10:10:24Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
