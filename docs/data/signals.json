@@ -2883,12 +2883,33 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
       "created": "2026-12-08T08:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "loss",
+      "closed_at": "2026-12-09T13:00:00Z",
+      "exit_price": 1.08839,
       "price_at_alert": 1.08625,
       "alerted_at": "2026-12-08T08:00:36Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "It was in profit first (+26.3 pips, 1.23R) before reversing. A 'move SL to break-even' or 'take partial profit' rule could have saved some of this.",
+          "Even with confidence 95/100 it lost: a score shows odds, not a guarantee."
+        ],
+        "hours": 30,
+        "mfe_r": 1.23,
+        "mae_r": 1.14,
+        "mfe_pips": 26.3,
+        "mae_pips": 24.5,
+        "spread_only": false,
+        "tags": {
+          "news_during": false,
+          "quick_stop": false,
+          "in_profit_first": true,
+          "h4_agreed": true,
+          "adx_strong": true,
+          "session": "London",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "high-XAUUSD-202612090000",
@@ -3091,7 +3112,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T13:00:42Z",
+  "updated": "2026-12-09T13:20:25Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
