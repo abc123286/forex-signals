@@ -2984,22 +2984,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-09T14:45:00Z",
-      "currency": "CAD",
-      "impact": "High",
-      "title": "BOC Rate Statement",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "time": "2026-12-09T14:45:00Z",
-      "currency": "CAD",
-      "impact": "High",
-      "title": "Overnight Rate",
-      "forecast": "2.75%",
-      "previous": "2.50%"
-    },
-    {
       "time": "2026-12-09T15:30:00Z",
       "currency": "CAD",
       "impact": "High",
@@ -3112,7 +3096,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T16:00:45Z",
+  "updated": "2026-12-09T16:50:27Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
