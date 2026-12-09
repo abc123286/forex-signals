@@ -3032,14 +3032,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-09T19:30:00Z",
-      "currency": "USD",
-      "impact": "High",
-      "title": "FOMC Press Conference",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-10T08:30:00Z",
       "currency": "CHF",
       "impact": "High",
@@ -3112,7 +3104,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T21:00:35Z",
+  "updated": "2026-12-09T21:30:28Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
