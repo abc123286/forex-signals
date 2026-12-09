@@ -2816,12 +2816,34 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-07T04:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "loss",
+      "closed_at": "2026-12-09T20:00:00Z",
+      "exit_price": 3834.7,
       "price_at_alert": 3765.84,
       "alerted_at": "2026-12-07T04:00:34Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "High-impact news during the trade: USD Federal Funds Rate (Thu 10 Dec, 03:00 AM (MYT)). News often causes sudden moves that hit stops.",
+          "It was in profit first (+455.1 pips, 0.66R) before reversing. A 'move SL to break-even' or 'take partial profit' rule could have saved some of this.",
+          "Warning signs at entry: Quiet market hours (low liquidity)."
+        ],
+        "hours": 65,
+        "mfe_r": 0.66,
+        "mae_r": 1.04,
+        "mfe_pips": 455.1,
+        "mae_pips": 713.1,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": true,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "focused-XAUUSD-202612070400",
@@ -2850,12 +2872,34 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-07T04:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "loss",
+      "closed_at": "2026-12-09T20:00:00Z",
+      "exit_price": 3834.7,
       "price_at_alert": 3765.84,
       "alerted_at": "2026-12-07T04:00:34Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "High-impact news during the trade: USD Federal Funds Rate (Thu 10 Dec, 03:00 AM (MYT)). News often causes sudden moves that hit stops.",
+          "It was in profit first (+455.1 pips, 0.66R) before reversing. A 'move SL to break-even' or 'take partial profit' rule could have saved some of this.",
+          "Warning signs at entry: Quiet market hours (low liquidity)."
+        ],
+        "hours": 65,
+        "mfe_r": 0.66,
+        "mae_r": 1.04,
+        "mfe_pips": 455.1,
+        "mae_pips": 713.1,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": true,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "high-EURUSD-202612080800",
@@ -3092,7 +3136,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-09T20:00:37Z",
+  "updated": "2026-12-09T20:50:22Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -3347,7 +3391,8 @@
     }
   ],
   "skipped_setups": {
-    "moderate-XAUUSD-202611292000": "too late (210 min after the candle closed)"
+    "moderate-XAUUSD-202611292000": "too late (210 min after the candle closed)",
+    "moderate-XAUUSD-202612092000": "too late (50 min after the candle closed)"
   },
   "weekend_fix_v1": "2026-11-30T05:40:19Z",
   "corrections": [
