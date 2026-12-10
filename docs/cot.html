@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COT Crowded-Fade Demo Tracker</title>
+<style>
+  :root { --bg:#0f1420; --card:#171e2e; --line:#26304a; --text:#e6e9f0; --muted:#8a93a8;
+          --green:#2ecc71; --red:#ff5c5c; --amber:#f5b041; --blue:#5aa9ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .wrap { max-width:980px; margin:0 auto; padding:16px; }
+  h1 { font-size:20px; margin:4px 0 2px; }
+  .sub { color:var(--muted); font-size:13px; }
+  .demo { display:inline-block; background:var(--amber); color:#1b1b1b; font-weight:700; font-size:12px;
+          padding:2px 8px; border-radius:999px; margin-left:6px; vertical-align:middle; }
+  .warn { background:#2a2414; border:1px solid #5a4a1a; color:#f3d79a; border-radius:10px; padding:10px 12px; margin:12px 0; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin:8px 0 12px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
+  .stat .k { color:var(--muted); font-size:12px; } .stat .v { font-size:19px; font-weight:700; margin-top:2px; }
+  h2 { font-size:16px; margin:20px 0 8px; } h3 { font-size:14px; margin:14px 0 4px; color:var(--muted); }
+  .cards { display:grid; gap:10px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .row { display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+  .buy { color:var(--green); font-weight:700; } .sell { color:var(--red); font-weight:700; }
+  .muted { color:var(--muted); font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; }
+  .tbl { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  .pill { font-size:12px; padding:2px 8px; border-radius:999px; background:#22304d; }
+  .win { color:var(--green); } .loss { color:var(--red); }
+  .empty { color:var(--muted); font-size:13px; padding:10px 2px; }
+  .tabs button { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:6px 12px; margin-right:6px; cursor:pointer; }
+  .tabs button.on { background:var(--blue); color:#0b1020; border-color:var(--blue); font-weight:700; }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>📊 COT Crowded-Fade Tracker (signal 4) <span class="demo">DEMO ONLY · NO ALERTS</span></h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div class="warn">Record-only live test. When big speculators' position on a currency is at a 3-year extreme, this bets
+    <b>against</b> them for one week (SL 1.5 × average day's move, TP 2 × SL). It passed the research test but only
+    just, the 2021-23 years were flat, and the edge is small (~+0.09R a trade). <b>Not proven.</b> Gold stops are far too wide
+    for a small account. Updated every Saturday. Not financial advice.</div>
+
+  <div class="tabs" id="tabs"></div>
+  <div class="grid" id="stats"></div>
+  <div class="muted" id="bt"></div>
+
+  <h2>🗓 Next week's signals (enter Monday 8am MYT)</h2>
+  <div class="cards" id="upcoming"></div>
+
+  <h2>🔵 Open trades</h2>
+  <div class="cards" id="open"></div>
+
+  <h2>📜 History</h2>
+  <div class="tbl"><table><thead><tr><th>Week</th><th>Trade</th><th>Result</th><th>Entry</th><th>SL</th><th>TP</th><th>Closed</th></tr></thead>
+    <tbody id="hist"></tbody></table></div>
+
+  <p class="muted"><a href="./">← Main dashboard</a></p>
+</div>
+<script>
+const RAW = "https://raw.githubusercontent.com/abc123286/forex-signals/main/docs/data/cot_demo.json";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const myt = s => s ? new Date(s).toLocaleString("en-GB", {timeZone:"Asia/Kuala_Lumpur", weekday:"short", day:"2-digit", month:"short", hour:"2-digit", minute:"2-digit"}) + " MYT" : "–";
+const px = (pair, x) => x == null ? "–" : Number(x).toFixed(pair.includes("JPY") ? 3 : pair.includes("XAU") ? 2 : 5);
+const dir = t => `<span class="${t.dir === "BUY" ? "buy" : "sell"}">${esc(t.dir)}</span> ${esc(t.pair)}${t.gold_warning ? " ⚠️" : ""}`;
+const sR = r => (r > 0 ? "+" : "") + r + "R";
+const NAMES = {monday: "Close next Monday 8am MYT", friday: "Close Friday 11pm MYT"};
+let DATA = null, VER = "friday";
+
+async function load() {
+  for (const url of [RAW + "?t=" + Date.now(), "data/cot_demo.json?t=" + Date.now()]) {
+    try { const r = await fetch(url, {cache:"no-store"}); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  return null;
+}
+
+function render() {
+  const d = DATA;
+  if (!d) { document.getElementById("sub").textContent = "No data yet - the first update comes on Saturday."; return; }
+  document.getElementById("sub").textContent = `Live since ${myt(d.live_start)} · updated ${myt(d.generated)}` + (d.note ? " · " + d.note : "");
+  document.getElementById("tabs").innerHTML = Object.keys(NAMES).map(k => `<button class="${k === VER ? "on" : ""}" onclick="VER='${k}';render()">${NAMES[k]}</button>`).join("");
+  const v = d.versions[VER] || {trades: [], stats: {}}, s = v.stats || {}, b = (d.backtest || {})[VER] || {};
+  const st = [["Closed trades", s.closed ?? 0], ["Win rate", s.win_pct ?? (s["win_%"] == null ? "–" : s["win_%"] + "%")],
+    ["Total", sR(s.total_R ?? 0)], ["Hit TP / SL / time", `${s.hit_TP ?? 0} / ${s.hit_SL ?? 0} / ${s.time_close ?? 0}`], ["Open", s.open ?? 0]];
+  document.getElementById("stats").innerHTML = st.map(([k, x]) => `<div class="stat"><div class="k">${k}</div><div class="v">${esc(x)}</div></div>`).join("");
+  document.getElementById("bt").textContent = `Research test 2021-2026 for comparison: ${b.trades} trades · ${b["win_%"]}% wins · ${sR(b.total_R)} · TP hit ${b["hit_TP_%"]}% · SL hit ${b["hit_SL_%"]}%.`;
+
+  const up = d.upcoming || [];
+  document.getElementById("upcoming").innerHTML = up.length ? up.map(t => `<div class="card"><div class="row"><div>${dir(t)} <span class="pill">week of ${esc(t.week_of)}</span></div>
+      <div class="muted">big traders ${t["big_traders_net_%"] > 0 ? "net long" : "net short"} ${Math.abs(t["big_traders_net_%"])}% of open interest</div></div>
+      <div class="row" style="margin-top:6px"><div>Entry: Monday open</div><div>SL <b class="loss">${t.sl_pips} pips</b></div><div>TP <b class="win">${t.tp_pips} pips</b></div></div></div>`).join("")
+    : `<div class="empty">No signal for next week (most weeks have 0-3).</div>`;
+
+  const tr = v.trades || [];
+  const op = tr.filter(t => t.status === "open");
+  document.getElementById("open").innerHTML = op.length ? op.map(t => `<div class="card"><div class="row"><div>${dir(t)} <span class="pill">OPEN</span></div>
+      <div class="muted">close by ${esc(t.close_by)} · now ${sR(t.r)}</div></div>
+      <div class="row" style="margin-top:6px"><div>Entry <b>${px(t.pair, t.entry)}</b></div><div>SL <b class="loss">${px(t.pair, t.sl)}</b> <span class="muted">(${t.sl_pips} pips)</span></div>
+      <div>TP <b class="win">${px(t.pair, t.tp)}</b> <span class="muted">(${t.tp_pips} pips)</span></div></div></div>`).join("")
+    : `<div class="empty">No open trades.</div>`;
+
+  const done = tr.filter(t => t.status === "closed");
+  const res = t => t.how === "TP" ? `<span class="win">✅ TP ${sR(t.r)}</span>` : t.how === "SL" ? `<span class="loss">❌ SL ${sR(t.r)}</span>`
+    : `<span class="${t.r > 0 ? "win" : "loss"}">⏱ time ${sR(t.r)}</span>`;
+  document.getElementById("hist").innerHTML = done.length ? done.map(t => `<tr><td>${esc(t.week_of)}</td><td>${dir(t)}</td><td>${res(t)}</td>
+      <td>${px(t.pair, t.entry)}</td><td>${px(t.pair, t.sl)}</td><td>${px(t.pair, t.tp)}</td><td>${esc(t.exit_time)}</td></tr>`).join("")
+    : `<tr><td colspan="7" class="empty">Nothing finished yet. Expect about 2 trades a week.</td></tr>`;
+}
+load().then(x => { DATA = x; render(); });
+</script>
+</body>
+</html>

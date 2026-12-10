@@ -1,0 +1,57 @@
+{
+ "generated": "2026-12-10T08:54:36Z",
+ "note": "",
+ "live_start": "2026-12-14T00:00:00Z",
+ "rules": {
+  "sl_atr": 1.5,
+  "tp_r": 2.0
+ },
+ "backtest": {
+  "monday": {
+   "trades": 636,
+   "win_%": 50.9,
+   "total_R": 59.8,
+   "hit_TP_%": 9.7,
+   "hit_SL_%": 32.7
+  },
+  "friday": {
+   "trades": 631,
+   "win_%": 51.0,
+   "total_R": 55.0,
+   "hit_TP_%": 8.9,
+   "hit_SL_%": 31.4
+  }
+ },
+ "upcoming": [],
+ "versions": {
+  "monday": {
+   "trades": [],
+   "stats": {
+    "closed": 0,
+    "open": 0,
+    "wins": 0,
+    "losses": 0,
+    "win_%": null,
+    "total_R": 0,
+    "hit_TP": 0,
+    "hit_SL": 0,
+    "time_close": 0
+   }
+  },
+  "friday": {
+   "trades": [],
+   "stats": {
+    "closed": 0,
+    "open": 0,
+    "wins": 0,
+    "losses": 0,
+    "win_%": null,
+    "total_R": 0,
+    "hit_TP": 0,
+    "hit_SL": 0,
+    "time_close": 0
+   }
+  }
+ },
+ "first_seen": {}
+}
