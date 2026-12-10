@@ -1,0 +1,164 @@
+{
+ "generated": "2026-12-10T08:20:17Z",
+ "fake_prices": true,
+ "S1 retail contrarian (against small traders' position)": {
+  "trades": 2821,
+  "win_%": 47.9,
+  "total": -337.7,
+  "halves (unseen 2020-23, 2023-26)": [
+   -121.8,
+   -215.8
+  ],
+  "beats_coin_flip_%": 0.9,
+  "per_market": {
+   "EUR/USD": 23.6,
+   "GBP/USD": -65.2,
+   "AUD/USD": -95.4,
+   "NZD/USD": -148.7,
+   "USD/JPY": 2.7,
+   "USD/CAD": -19.5,
+   "USD/CHF": -14.4,
+   "XAU/USD": -20.7
+  },
+  "markets_positive": "2/8",
+  "PASS": false
+ },
+ "S2 retail contrarian (against small traders' 4-week change)": {
+  "trades": 2821,
+  "win_%": 51.1,
+  "total": 102.6,
+  "halves (unseen 2020-23, 2023-26)": [
+   76.8,
+   25.8
+  ],
+  "beats_coin_flip_%": 88.2,
+  "per_market": {
+   "EUR/USD": -7.4,
+   "GBP/USD": 12.0,
+   "AUD/USD": -39.8,
+   "NZD/USD": 114.0,
+   "USD/JPY": 22.8,
+   "USD/CAD": 16.3,
+   "USD/CHF": -12.6,
+   "XAU/USD": -2.6
+  },
+  "markets_positive": "4/8",
+  "PASS": false
+ },
+ "C1 follow big traders' position": {
+  "trades": 2821,
+  "win_%": 49.8,
+  "total": 74.5,
+  "halves (unseen 2020-23, 2023-26)": [
+   66.4,
+   8.0
+  ],
+  "beats_coin_flip_%": 83.6,
+  "per_market": {
+   "EUR/USD": -40.5,
+   "GBP/USD": 39.4,
+   "AUD/USD": 2.2,
+   "NZD/USD": 148.2,
+   "USD/JPY": -52.3,
+   "USD/CAD": 1.1,
+   "USD/CHF": -33.4,
+   "XAU/USD": 9.7
+  },
+  "markets_positive": "5/8",
+  "PASS": false
+ },
+ "C2 follow big traders' 4-week change": {
+  "trades": 2821,
+  "win_%": 47.1,
+  "total": -136.8,
+  "halves (unseen 2020-23, 2023-26)": [
+   -168.2,
+   31.3
+  ],
+  "beats_coin_flip_%": 26.6,
+  "per_market": {
+   "EUR/USD": -18.4,
+   "GBP/USD": -40.4,
+   "AUD/USD": -42.7,
+   "NZD/USD": 41.4,
+   "USD/JPY": -52.3,
+   "USD/CAD": -56.6,
+   "USD/CHF": 27.7,
+   "XAU/USD": 4.5
+  },
+  "markets_positive": "3/8",
+  "PASS": false
+ },
+ "C3 fade crowded big-trader extremes (popular rule)": {
+  "trades": 639,
+  "win_%": 52.4,
+  "total": -52.9,
+  "halves (unseen 2020-23, 2023-26)": [
+   8.6,
+   -61.5
+  ],
+  "beats_coin_flip_%": 39.5,
+  "per_market": {
+   "EUR/USD": 4.0,
+   "GBP/USD": -9.2,
+   "AUD/USD": -10.5,
+   "NZD/USD": -53.8,
+   "USD/JPY": 6.9,
+   "USD/CAD": 1.0,
+   "USD/CHF": -2.3,
+   "XAU/USD": 11.0
+  },
+  "markets_positive": "4/8",
+  "PASS": false
+ },
+ "T1 Turtle 20/10 daily": {
+  "trades": 697,
+  "win_%": 32.3,
+  "total": 2.3,
+  "halves (unseen 2020-23, 2023-26)": [
+   -20.7,
+   23.0
+  ],
+  "beats_coin_flip_%": 58.6,
+  "per_market": {
+   "EUR/USD": -17.4,
+   "GBP/USD": -17.1,
+   "USD/JPY": 4.4,
+   "AUD/USD": -4.4,
+   "NZD/USD": 2.9,
+   "USD/CAD": -8.7,
+   "USD/CHF": -7.8,
+   "EUR/JPY": -11.6,
+   "GBP/JPY": 34.6,
+   "EUR/GBP": 10.8,
+   "XAU/USD": 16.6
+  },
+  "markets_positive": "5/11",
+  "PASS": false
+ },
+ "T2 Turtle 55/20 daily": {
+  "trades": 366,
+  "win_%": 27.6,
+  "total": 12.1,
+  "halves (unseen 2020-23, 2023-26)": [
+   -14.3,
+   26.4
+  ],
+  "beats_coin_flip_%": 64.2,
+  "per_market": {
+   "EUR/USD": -9.3,
+   "GBP/USD": -14.3,
+   "USD/JPY": 28.1,
+   "AUD/USD": -5.8,
+   "NZD/USD": -1.6,
+   "USD/CAD": -5.9,
+   "USD/CHF": 4.6,
+   "EUR/JPY": -14.2,
+   "GBP/JPY": 25.0,
+   "EUR/GBP": 9.9,
+   "XAU/USD": -4.3
+  },
+  "markets_positive": "4/11",
+  "PASS": false
+ }
+}
