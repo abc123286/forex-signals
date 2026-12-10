@@ -28,9 +28,10 @@ LIVE_START = datetime(2026, 12, 14, tzinfo=timezone.utc)     # first Monday afte
 SL_ATR, TP_R = 1.5, 2.0
 EXITS = {"monday": timedelta(days=7), "friday": timedelta(days=4, hours=15)}
 MYT = timezone(timedelta(hours=8))
-BACKTEST = {   # research results 2021 -> Dec 2026 (batch 6b / 6c), shown on the page for comparison
-    "monday": {"trades": 636, "win_%": 50.9, "total_R": 59.8, "hit_TP_%": 9.7, "hit_SL_%": 32.7},
-    "friday": {"trades": 631, "win_%": 51.0, "total_R": 55.0, "hit_TP_%": 8.9, "hit_SL_%": 31.4},
+EXCLUDE = {"XAU/USD"}   # gold dropped 10 Dec 2026 (user decision): lost in the test and its stop is too wide for a small account
+BACKTEST = {   # research results 2021 -> Dec 2026 (batch 6b / 6c), 7 currency pairs (no gold), shown for comparison
+    "monday": {"trades": 558, "win_%": 51.3, "total_R": 63.7, "hit_TP_%": 10.4, "hit_SL_%": 32.3},
+    "friday": {"trades": 551, "win_%": 52.1, "total_R": 61.9, "hit_TP_%": 9.3, "hit_SL_%": 30.7},
 }
 
 
@@ -81,6 +82,8 @@ def build(now=None, download=True):
            "rules": {"sl_atr": SL_ATR, "tp_r": TP_R}, "backtest": BACKTEST,
            "upcoming": [], "versions": {k: {"trades": []} for k in EXITS}, "first_seen": seen}
     for ccy, (p, sgn) in T.COT_PAIRS.items():
+        if p in EXCLUDE:
+            continue
         h1 = SH.load(p)
         hidx = {h["time"]: i for i, h in enumerate(h1)}
         dly = T.daily(h1)
