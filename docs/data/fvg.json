@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:00:39Z",
+ "updated": "2026-12-10T12:20:33Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -19,7 +19,8 @@
  },
  "news_alerts_sent": [
   "USDCAD-2026120916|2026-12-09T14:00:00Z|pause",
-  "USDCAD-2026120916|2026-12-09T14:00:00Z|resume"
+  "USDCAD-2026120916|2026-12-09T14:00:00Z|resume",
+  "USDCAD-2026120916|2026-12-10T13:00:00Z|pause"
  ],
  "rules": "Fair value gap, 4H: candle 2 body > 1 ATR and a gap of at least 0.3 ATR between candle 1 and 3. Limit at the gap edge, SL beyond the gap + 0.25 ATR, TP 2R, valid 20 candles, max 30 candles, one trade per pair. News rules (since 7 Dec 2026): no fills from 1h before to 2h after red news for the pair, and open trades are closed 1-2h before red news. DEMO ONLY.",
  "backtest": {
