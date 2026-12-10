@@ -1,0 +1,144 @@
+{
+ "generated": "2026-12-10T07:57:00Z",
+ "fake_prices": true,
+ "F1 Tokyo pre-fix (buy USD 8-10am Tokyo)": {
+  "trades": 12374,
+  "avg_pips_after_spread": -1.08,
+  "avg_move_bp_before_spread": -0.21,
+  "win_%": 44.7,
+  "total_pips": -13419.0,
+  "halves_pips": [
+   -6824.0,
+   -6595.0
+  ],
+  "beats_other_hours_%": 0.9,
+  "per_market_pips": {
+   "EUR/USD": -1469.0,
+   "GBP/USD": -2040.0,
+   "AUD/USD": -786.0,
+   "NZD/USD": -2176.0,
+   "USD/JPY": -2874.0,
+   "USD/CAD": -2068.0,
+   "USD/CHF": -2006.0
+  },
+  "markets_positive": "0/7",
+  "PASS": false
+ },
+ "F2 Tokyo post-fix (sell USD 10am-1pm Tokyo)": {
+  "trades": 12395,
+  "avg_pips_after_spread": -0.61,
+  "avg_move_bp_before_spread": 0.37,
+  "win_%": 46.8,
+  "total_pips": -7563.0,
+  "halves_pips": [
+   -2477.0,
+   -5086.0
+  ],
+  "beats_other_hours_%": 98.5,
+  "per_market_pips": {
+   "EUR/USD": -845.0,
+   "GBP/USD": -1675.0,
+   "AUD/USD": -1182.0,
+   "NZD/USD": -264.0,
+   "USD/JPY": -937.0,
+   "USD/CAD": -1746.0,
+   "USD/CHF": -913.0
+  },
+  "markets_positive": "0/7",
+  "PASS": false
+ },
+ "F3 London pre-fix (buy USD 1-4pm London)": {
+  "trades": 12327,
+  "avg_pips_after_spread": -0.56,
+  "avg_move_bp_before_spread": 0.25,
+  "win_%": 48.2,
+  "total_pips": -6938.0,
+  "halves_pips": [
+   -3207.0,
+   -3731.0
+  ],
+  "beats_other_hours_%": 85.4,
+  "per_market_pips": {
+   "EUR/USD": -1792.0,
+   "GBP/USD": -1470.0,
+   "AUD/USD": -710.0,
+   "NZD/USD": -1348.0,
+   "USD/JPY": -605.0,
+   "USD/CAD": -94.0,
+   "USD/CHF": -920.0
+  },
+  "markets_positive": "0/7",
+  "PASS": false
+ },
+ "F4 London post-fix (sell USD 4-7pm London)": {
+  "trades": 12322,
+  "avg_pips_after_spread": -1.04,
+  "avg_move_bp_before_spread": -0.23,
+  "win_%": 45.7,
+  "total_pips": -12774.0,
+  "halves_pips": [
+   -5628.0,
+   -7146.0
+  ],
+  "beats_other_hours_%": 13.2,
+  "per_market_pips": {
+   "EUR/USD": -752.0,
+   "GBP/USD": -3052.0,
+   "AUD/USD": -456.0,
+   "NZD/USD": -2272.0,
+   "USD/JPY": -1926.0,
+   "USD/CAD": -2256.0,
+   "USD/CHF": -2059.0
+  },
+  "markets_positive": "0/7",
+  "PASS": false
+ },
+ "RSI(2) 4H": {
+  "trades": 4393,
+  "win_%": 60.8,
+  "total": -329.0,
+  "halves": [
+   -103.4,
+   -225.6
+  ],
+  "beats_coin_flip_%": 12.7,
+  "per_pair": {
+   "EUR/USD": -23.0,
+   "GBP/USD": -32.6,
+   "USD/JPY": -25.6,
+   "AUD/USD": -37.5,
+   "NZD/USD": -34.6,
+   "USD/CAD": -69.5,
+   "USD/CHF": -24.8,
+   "EUR/JPY": -30.6,
+   "GBP/JPY": 2.2,
+   "EUR/GBP": -53.2
+  },
+  "pairs_positive": "1/10",
+  "PASS": false
+ },
+ "NR7 breakout 4H": {
+  "trades": 8447,
+  "win_%": 32.9,
+  "total": -935.1,
+  "halves": [
+   -275.3,
+   -659.9
+  ],
+  "beats_coin_flip_%": 74.3,
+  "per_pair": {
+   "EUR/USD": -98.2,
+   "GBP/USD": -24.1,
+   "USD/JPY": -181.0,
+   "AUD/USD": -73.6,
+   "NZD/USD": -147.6,
+   "USD/CAD": -45.9,
+   "USD/CHF": -168.7,
+   "EUR/JPY": -23.6,
+   "GBP/JPY": -48.5,
+   "EUR/GBP": -124.0
+  },
+  "pairs_positive": "0/10",
+  "PASS": false
+ }
+}
