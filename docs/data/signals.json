@@ -3304,7 +3304,19 @@
     "XAU/USD|2026-12-09T19:00:00Z|Federal Funds Rate",
     "XAU/USD|2026-12-09T19:00:00Z|FOMC Economic Projections",
     "XAU/USD|2026-12-09T19:00:00Z|FOMC Statement",
-    "XAU/USD|2026-12-09T19:30:00Z|FOMC Press Conference"
+    "XAU/USD|2026-12-09T19:30:00Z|FOMC Press Conference",
+    "EUR/USD|2026-12-10T13:30:00Z|Core CPI m/m",
+    "EUR/USD|2026-12-10T13:30:00Z|Core CPI y/y",
+    "EUR/USD|2026-12-10T13:30:00Z|CPI m/m",
+    "EUR/USD|2026-12-10T13:30:00Z|CPI y/y",
+    "GBP/USD|2026-12-10T13:30:00Z|Core CPI m/m",
+    "GBP/USD|2026-12-10T13:30:00Z|Core CPI y/y",
+    "GBP/USD|2026-12-10T13:30:00Z|CPI m/m",
+    "GBP/USD|2026-12-10T13:30:00Z|CPI y/y",
+    "XAU/USD|2026-12-10T13:30:00Z|Core CPI m/m",
+    "XAU/USD|2026-12-10T13:30:00Z|Core CPI y/y",
+    "XAU/USD|2026-12-10T13:30:00Z|CPI m/m",
+    "XAU/USD|2026-12-10T13:30:00Z|CPI y/y"
   ],
   "news": [
     {
@@ -3356,7 +3368,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-10T12:00:39Z",
+  "updated": "2026-12-10T12:30:30Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
