@@ -3104,69 +3104,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-10T00:00:37Z",
+  "updated": "2026-12-10T01:00:36Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08908,
+      "price": 1.08837,
       "trend_1h": "down",
       "trend_4h": "flat",
       "trend_daily": "down",
-      "rsi": 62.2,
-      "adx": 26.0,
-      "atr_pips": 14.4,
+      "rsi": 55.8,
+      "adx": 27.4,
+      "atr_pips": 14.5,
       "high_48h": 1.08977,
       "low_48h": 1.08147
     },
     {
       "pair": "GBP/USD",
-      "price": 1.30501,
+      "price": 1.30433,
       "trend_1h": "down",
       "trend_4h": "flat",
       "trend_daily": "down",
-      "rsi": 61.6,
-      "adx": 34.6,
-      "atr_pips": 17.2,
+      "rsi": 55.9,
+      "adx": 35.7,
+      "atr_pips": 17.1,
       "high_48h": 1.30628,
       "low_48h": 1.29723
     },
     {
       "pair": "USD/JPY",
-      "price": 161.108,
+      "price": 161.014,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 53.7,
-      "adx": 33.1,
-      "atr_pips": 15.6,
+      "rsi": 47.7,
+      "adx": 33.6,
+      "atr_pips": 15.7,
       "high_48h": 161.692,
-      "low_48h": 160.143
+      "low_48h": 160.241
     },
     {
       "pair": "XAU/USD",
-      "price": 3824.86,
+      "price": 3816.29,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "down",
-      "rsi": 62.8,
-      "adx": 17.8,
-      "atr_pips": 270.3,
+      "rsi": 59.2,
+      "adx": 17.1,
+      "atr_pips": 263.6,
       "high_48h": 3852.46,
       "low_48h": 3720.33
     }
   ],
-  "snapshot_time": "2026-12-10T00:00:37Z",
+  "snapshot_time": "2026-12-10T01:00:36Z",
   "news_log": [
-    {
-      "time": "2026-11-19T00:30:00Z",
-      "currency": "AUD",
-      "title": "Employment Change"
-    },
-    {
-      "time": "2026-11-19T00:30:00Z",
-      "currency": "AUD",
-      "title": "Unemployment Rate"
-    },
     {
       "time": "2026-11-25T00:30:00Z",
       "currency": "AUD",
