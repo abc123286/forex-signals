@@ -1,0 +1,84 @@
+{
+ "fake_prices": true,
+ "Close next Monday 8am MYT (K1 original)": {
+  "trades": 636,
+  "win_%": 44.3,
+  "total_R": -17.0,
+  "avg_R": -0.027,
+  "worst_trade_R": -1.03,
+  "halves (2021-Apr23, Apr23-26)": [
+   1.5,
+   -18.5
+  ],
+  "beats_coin_flip_%": 21.7,
+  "beats_time_shift_%": 28.2,
+  "per_market": {
+   "EUR/USD": -1.7,
+   "GBP/USD": 6.2,
+   "AUD/USD": -9.4,
+   "NZD/USD": -7.6,
+   "USD/JPY": 7.7,
+   "USD/CAD": -8.1,
+   "USD/CHF": -6.7,
+   "XAU/USD": 2.5
+  },
+  "markets_positive": "3/8",
+  "PASS": false,
+  "hit_TP_%": 9.0,
+  "hit_SL_%": 38.7
+ },
+ "Close Friday 11pm MYT": {
+  "trades": 631,
+  "win_%": 45.3,
+  "total_R": -17.0,
+  "avg_R": -0.027,
+  "worst_trade_R": -1.03,
+  "halves (2021-Apr23, Apr23-26)": [
+   -1.2,
+   -15.8
+  ],
+  "beats_coin_flip_%": 22.0,
+  "beats_time_shift_%": 27.7,
+  "per_market": {
+   "EUR/USD": 2.7,
+   "GBP/USD": 7.4,
+   "AUD/USD": -10.1,
+   "NZD/USD": -8.8,
+   "USD/JPY": 4.8,
+   "USD/CAD": -8.9,
+   "USD/CHF": -6.7,
+   "XAU/USD": 2.6
+  },
+  "markets_positive": "4/8",
+  "PASS": false,
+  "hit_TP_%": 7.6,
+  "hit_SL_%": 36.9
+ },
+ "Close Saturday 4am MYT (just before market close)": {
+  "trades": 573,
+  "win_%": 44.0,
+  "total_R": -19.7,
+  "avg_R": -0.034,
+  "worst_trade_R": -1.03,
+  "halves (2021-Apr23, Apr23-26)": [
+   -8.0,
+   -11.7
+  ],
+  "beats_coin_flip_%": 15.2,
+  "beats_time_shift_%": 19.4,
+  "per_market": {
+   "EUR/USD": 0.9,
+   "GBP/USD": 4.8,
+   "AUD/USD": -10.0,
+   "NZD/USD": -8.8,
+   "USD/JPY": 6.5,
+   "USD/CAD": -11.6,
+   "USD/CHF": -2.6,
+   "XAU/USD": 1.1
+  },
+  "markets_positive": "4/8",
+  "PASS": false,
+  "hit_TP_%": 8.4,
+  "hit_SL_%": 38.2
+ }
+}
