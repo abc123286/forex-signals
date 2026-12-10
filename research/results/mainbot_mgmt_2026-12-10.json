@@ -1,0 +1,213 @@
+{
+ "generated": "2026-12-10T07:42:21Z",
+ "fake_prices": false,
+ "levels": {
+  "low": {
+   "N": {
+    "without": {
+     "trades": 175,
+     "win_%": 49.7,
+     "total_R": -1.0
+    },
+    "with": {
+     "trades": 186,
+     "win_%": 53.8,
+     "total_R": -3.6
+    },
+    "halves_without": [
+     -3.0,
+     2.0
+    ],
+    "halves_with": [
+     4.1,
+     -7.8
+    ],
+    "trades_closed_before_news": 123,
+    "beats_random_close_%": 21.5,
+    "PASS": false
+   },
+   "BE": {
+    "without": {
+     "trades": 244,
+     "win_%": 50.8,
+     "total_R": 4.0
+    },
+    "with": {
+     "trades": 244,
+     "win_%": 50.8,
+     "total_R": 4.0
+    },
+    "halves_without": [
+     4.0,
+     -0.0
+    ],
+    "halves_with": [
+     4.0,
+     -0.0
+    ],
+    "bootstrap_positive_%": 0.0,
+    "PASS": false
+   },
+   "HALF": {
+    "without": {
+     "trades": 244,
+     "win_%": 50.8,
+     "total_R": 4.0
+    },
+    "with": {
+     "trades": 244,
+     "win_%": 50.8,
+     "total_R": 4.0
+    },
+    "halves_without": [
+     4.0,
+     -0.0
+    ],
+    "halves_with": [
+     4.0,
+     -0.0
+    ],
+    "bootstrap_positive_%": 0.0,
+    "PASS": false
+   }
+  },
+  "moderate": {
+   "N": {
+    "without": {
+     "trades": 516,
+     "win_%": 37.8,
+     "total_R": -28.5
+    },
+    "with": {
+     "trades": 570,
+     "win_%": 48.9,
+     "total_R": -26.9
+    },
+    "halves_without": [
+     -21.0,
+     -7.5
+    ],
+    "halves_with": [
+     -10.7,
+     -16.2
+    ],
+    "trades_closed_before_news": 321,
+    "beats_random_close_%": 71.0,
+    "PASS": false
+   },
+   "BE": {
+    "without": {
+     "trades": 705,
+     "win_%": 38.2,
+     "total_R": -33.6
+    },
+    "with": {
+     "trades": 727,
+     "win_%": 31.5,
+     "total_R": -35.0
+    },
+    "halves_without": [
+     -16.0,
+     -17.6
+    ],
+    "halves_with": [
+     -18.7,
+     -16.3
+    ],
+    "bootstrap_positive_%": 45.0,
+    "PASS": false
+   },
+   "HALF": {
+    "without": {
+     "trades": 705,
+     "win_%": 38.2,
+     "total_R": -33.6
+    },
+    "with": {
+     "trades": 727,
+     "win_%": 48.0,
+     "total_R": -23.5
+    },
+    "halves_without": [
+     -16.0,
+     -17.6
+    ],
+    "halves_with": [
+     -10.1,
+     -13.4
+    ],
+    "bootstrap_positive_%": 72.9,
+    "PASS": false
+   }
+  },
+  "focused": {
+   "N": {
+    "without": {
+     "trades": 111,
+     "win_%": 39.6,
+     "total_R": -1.0
+    },
+    "with": {
+     "trades": 117,
+     "win_%": 50.4,
+     "total_R": -10.1
+    },
+    "halves_without": [
+     -0.5,
+     -0.5
+    ],
+    "halves_with": [
+     1.4,
+     -11.5
+    ],
+    "trades_closed_before_news": 67,
+    "beats_random_close_%": 0.0,
+    "PASS": false
+   },
+   "BE": {
+    "without": {
+     "trades": 164,
+     "win_%": 42.1,
+     "total_R": 7.4
+    },
+    "with": {
+     "trades": 167,
+     "win_%": 35.3,
+     "total_R": 1.5
+    },
+    "halves_without": [
+     -3.0,
+     10.4
+    ],
+    "halves_with": [
+     -4.0,
+     5.5
+    ],
+    "bootstrap_positive_%": 11.4,
+    "PASS": false
+   },
+   "HALF": {
+    "without": {
+     "trades": 164,
+     "win_%": 42.1,
+     "total_R": 7.4
+    },
+    "with": {
+     "trades": 167,
+     "win_%": 47.9,
+     "total_R": -1.2
+    },
+    "halves_without": [
+     -3.0,
+     10.4
+    ],
+    "halves_with": [
+     -4.5,
+     3.3
+    ],
+    "bootstrap_positive_%": 5.1,
+    "PASS": false
+   }
+  }
+ }
+}
