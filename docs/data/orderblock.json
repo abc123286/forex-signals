@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:00:41Z",
+ "updated": "2026-12-10T16:00:43Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -33,7 +33,7 @@
   "win_rate": null,
   "total_r": 0,
   "avg_r": null,
-  "pending": 0,
+  "pending": 3,
   "open": 0
  },
  "news_check": {
@@ -63,6 +63,45 @@
    "status": "skipped",
    "news_skip": true,
    "note": "it would have filled close to red news (USD FOMC Economic Projections, Thu 10 Dec, 03:00 AM MYT), so it is cancelled for safety (news rule)"
+  },
+  {
+   "id": "EURUSD-2026121012",
+   "pair": "EUR/USD",
+   "dir": "SELL",
+   "created": "2026-12-10T16:00:00Z",
+   "entry": 1.08581,
+   "sl": 1.090509,
+   "tp": 1.076412,
+   "sl_pips": 47.0,
+   "tp_pips": 94.0,
+   "valid_until": "2026-12-15T20:00:00Z",
+   "status": "pending"
+  },
+  {
+   "id": "GBPUSD-2026121012",
+   "pair": "GBP/USD",
+   "dir": "SELL",
+   "created": "2026-12-10T16:00:00Z",
+   "entry": 1.30186,
+   "sl": 1.306716,
+   "tp": 1.292149,
+   "sl_pips": 48.6,
+   "tp_pips": 97.1,
+   "valid_until": "2026-12-15T20:00:00Z",
+   "status": "pending"
+  },
+  {
+   "id": "USDJPY-2026121012",
+   "pair": "USD/JPY",
+   "dir": "BUY",
+   "created": "2026-12-10T16:00:00Z",
+   "entry": 161.2838,
+   "sl": 160.905908,
+   "tp": 162.039584,
+   "sl_pips": 37.8,
+   "tp_pips": 75.6,
+   "valid_until": "2026-12-15T20:00:00Z",
+   "status": "pending"
   }
  ],
  "news_history": [
