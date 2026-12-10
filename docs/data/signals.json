@@ -3308,22 +3308,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-10T08:30:00Z",
-      "currency": "CHF",
-      "impact": "High",
-      "title": "SNB Monetary Policy Assessment",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "time": "2026-12-10T08:30:00Z",
-      "currency": "CHF",
-      "impact": "High",
-      "title": "SNB Policy Rate",
-      "forecast": "0.00%",
-      "previous": "0.00%"
-    },
-    {
       "time": "2026-12-10T09:00:00Z",
       "currency": "CHF",
       "impact": "High",
@@ -3380,7 +3364,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-10T10:00:34Z",
+  "updated": "2026-12-10T10:30:33Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
