@@ -43,3 +43,23 @@ for all markets (keeps streaks and cross-market links): beats 98.8%; (b) one coi
 beats 98.9%. Both just BELOW 99.5%. All 12 nearby settings (extreme 5–20%, look-back 2–5 years) stayed positive;
 2-week hold +190.9, starting one day later +94.4. C3 needs 3 years of history, so its "unseen" part only covers
 2021 → Apr 2023 (+16.2; 2022 was −7.1). Verdict: borderline / promising, NOT proven → forward-track only.
+
+## Batch 6b — C3 with stop loss / take profit (rules fixed BEFORE running, 2026-12-10, user asked for SL/TP)
+Same C3 signal and same Monday 00:00 UTC entry. Stop = k × daily ATR(20) from entry; R = that distance.
+Hourly prices decide the path: the stop fills at its level (or at the hour's open if price opened beyond it);
+the TP fills at its level; if one hour touches both, count it as a STOP (cautious). Any trade still open at
+the next Monday 00:00 UTC open is closed there. Spread is paid on every trade (in R).
+- **K1:** SL 1.5 ATR, TP 3 ATR (2R)      - **K2:** SL 1.5 ATR, no TP (close Monday)
+- **K3:** SL 2 ATR, TP 4 ATR (2R)        - **K4:** SL 2 ATR, no TP (close Monday)
+Pass (all required): beats ≥ 99.5% of BOTH random benchmarks — (a) coin-flip direction per trade, with the
+opposite trade properly simulated with its own SL/TP; (b) the same signals shifted in time by one random offset
+shared by all markets (keeps the USD link) — positive in both halves, positive in ≥ 5 of 8 markets.
+Also run on fake random-walk prices. Nothing live changes unless one passes and the user approves.
+
+### 6b result (2026-12-10)
+K1 (SL 1.5 ATR, TP 2R) PASSED the written bar: +59.8R / 636 trades, 50.9% wins, coin 99.8%, time-shift 99.7%,
+6/8 markets, halves +1.7 / +58.2. K2–K4 failed. Fake prices: all four ≈ 0, none passed.
+Extra check after the run (not in the rule): a week-long hold pays overnight swap, which the test left out.
+Adding 3 / 5 / 8 extra pips per trade (gold 1.5 / 2.5 / 4 $) → +38.1 / +23.7 / +2.0R, and the 2021–Apr 2023
+half turns NEGATIVE (−4.8 / −9.2 / −15.7). So after realistic holding costs K1 no longer passes.
+Verdict: not proven; forward-track only if the user wants.

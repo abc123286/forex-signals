@@ -1,0 +1,104 @@
+{
+ "generated": "2026-12-10T08:30:35Z",
+ "fake_prices": true,
+ "K1 SL 1.5 ATR, TP 2R": {
+  "trades": 636,
+  "win_%": 44.3,
+  "total_R": -17.0,
+  "avg_R": -0.027,
+  "worst_trade_R": -1.03,
+  "halves (2021-Apr23, Apr23-26)": [
+   1.5,
+   -18.5
+  ],
+  "beats_coin_flip_%": 21.7,
+  "beats_time_shift_%": 28.2,
+  "per_market": {
+   "EUR/USD": -1.7,
+   "GBP/USD": 6.2,
+   "AUD/USD": -9.4,
+   "NZD/USD": -7.6,
+   "USD/JPY": 7.7,
+   "USD/CAD": -8.1,
+   "USD/CHF": -6.7,
+   "XAU/USD": 2.5
+  },
+  "markets_positive": "3/8",
+  "PASS": false
+ },
+ "K2 SL 1.5 ATR, close Monday": {
+  "trades": 636,
+  "win_%": 44.3,
+  "total_R": -8.5,
+  "avg_R": -0.013,
+  "worst_trade_R": -1.03,
+  "halves (2021-Apr23, Apr23-26)": [
+   7.7,
+   -16.2
+  ],
+  "beats_coin_flip_%": 24.3,
+  "beats_time_shift_%": 34.0,
+  "per_market": {
+   "EUR/USD": -1.5,
+   "GBP/USD": 6.5,
+   "AUD/USD": -11.2,
+   "NZD/USD": -8.3,
+   "USD/JPY": 7.5,
+   "USD/CAD": -5.7,
+   "USD/CHF": -3.9,
+   "XAU/USD": 8.1
+  },
+  "markets_positive": "3/8",
+  "PASS": false
+ },
+ "K3 SL 2 ATR, TP 2R": {
+  "trades": 636,
+  "win_%": 47.3,
+  "total_R": -4.6,
+  "avg_R": -0.007,
+  "worst_trade_R": -1.02,
+  "halves (2021-Apr23, Apr23-26)": [
+   10.8,
+   -15.5
+  ],
+  "beats_coin_flip_%": 32.6,
+  "beats_time_shift_%": 36.2,
+  "per_market": {
+   "EUR/USD": -2.2,
+   "GBP/USD": 5.2,
+   "AUD/USD": -3.9,
+   "NZD/USD": -4.6,
+   "USD/JPY": 0.4,
+   "USD/CAD": -2.0,
+   "USD/CHF": -4.3,
+   "XAU/USD": 6.8
+  },
+  "markets_positive": "3/8",
+  "PASS": false
+ },
+ "K4 SL 2 ATR, close Monday": {
+  "trades": 636,
+  "win_%": 47.3,
+  "total_R": -2.5,
+  "avg_R": -0.004,
+  "worst_trade_R": -1.02,
+  "halves (2021-Apr23, Apr23-26)": [
+   13.2,
+   -15.7
+  ],
+  "beats_coin_flip_%": 34.8,
+  "beats_time_shift_%": 40.0,
+  "per_market": {
+   "EUR/USD": -3.2,
+   "GBP/USD": 4.9,
+   "AUD/USD": -4.5,
+   "NZD/USD": -4.8,
+   "USD/JPY": 0.9,
+   "USD/CAD": -1.4,
+   "USD/CHF": -3.9,
+   "XAU/USD": 9.5
+  },
+  "markets_positive": "3/8",
+  "PASS": false
+ }
+}
