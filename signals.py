@@ -1020,6 +1020,25 @@ def run_demo_fvg(h1_for_demo, now, news_log=None, fetch=None):
         print("Demo fair value gap tracker error (main bot not affected):", e)
 
 
+def send_signal2_telegram(text):
+    """Forex signals 2 (weekly COT, from 10 Dec 2026) -> the signal 2 Telegram group (TELEGRAM_OB_CHAT_ID)."""
+    token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_OB_CHAT_ID")
+    if token and chat:
+        _send_one(token, chat.strip(), text)
+
+
+def run_signal2_cot(data, h1_by_pair, now):
+    """Weekly COT signal 2 messages. No downloads. It can never stop the main bot."""
+    try:
+        import cot_signal
+        prices = {p: c[-1]["close"] for p, c in (h1_by_pair or {}).items()
+                  if c and (now - c[-1]["time"]) <= timedelta(hours=2)}
+        return cot_signal.run(now, data, send_signal2_telegram, prices)
+    except Exception as e:
+        print("Signal 2 (COT) error (main bot not affected):", e)
+        return False
+
+
 def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     now = now or datetime.now(timezone.utc)
     api_key = os.getenv("TWELVEDATA_API_KEY", "")
@@ -1180,6 +1199,8 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
             notify(subject, text)
     run_demo_orderblock(h1_for_demo, now, data.get("news_log"))
     run_demo_fvg(h1_for_demo, now, data.get("news_log"), fetch=None if fetch is fetch_candles else fetch)
+    if run_signal2_cot(data, h1_for_demo, now):
+        changed = True
     if TELEGRAM_ISSUES:
         log = data.setdefault("telegram_issues", [])
         log += [{"time": iso(now), "issue": t} for t in TELEGRAM_ISSUES]

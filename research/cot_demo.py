@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-COT CROWDED-FADE DEMO (signal 4, record-only, NO alerts). Runs every Saturday after weekly.py.
+COT CROWDED-FADE = FOREX SIGNALS 2 (from 10 Dec 2026). Runs every Saturday after weekly.py.
+This file only builds the plan + record; Telegram messages are sent by cot_signal.py (main bot).
 
 Rule (K1 from research batch 6b/6c, see research/PREREGISTRATION_batch6.md):
   Each week the CFTC publishes (Friday) where big speculators stand on each currency and gold.
@@ -10,7 +11,7 @@ Rule (K1 from research batch 6b/6c, see research/PREREGISTRATION_batch6.md):
     - "monday": if neither SL nor TP is hit, close next Monday 00:00 UTC (8am MYT)
     - "friday": if neither is hit, close Friday 15:00 UTC (11pm MYT)
 Writes docs/data/cot_demo.json (read by docs/cot.html). Uses NO Twelve Data credits.
-Never sends alerts and never changes any other signal.
+Never sends alerts itself and never changes any other signal.
 """
 import json
 import os
@@ -77,10 +78,11 @@ def build(now=None, download=True):
     except Exception:
         prev = {}
     seen = prev.get("first_seen", {})
+    planned = prev.get("planned", {})
     cot = T.load_cot()
     out = {"generated": S.iso(now), "note": note, "live_start": S.iso(LIVE_START),
            "rules": {"sl_atr": SL_ATR, "tp_r": TP_R}, "backtest": BACKTEST,
-           "upcoming": [], "versions": {k: {"trades": []} for k in EXITS}, "first_seen": seen}
+           "upcoming": [], "versions": {k: {"trades": []} for k in EXITS}, "first_seen": seen, "planned": planned}
     for ccy, (p, sgn) in T.COT_PAIRS.items():
         if p in EXCLUDE:
             continue
@@ -103,7 +105,7 @@ def build(now=None, download=True):
             seen.setdefault(key, S.iso(now))
             late = datetime.fromisoformat(seen[key].replace("Z", "+00:00")) > t0
             k = max(i for i, t in enumerate(dtimes) if t < t0) if dtimes and dtimes[0] < t0 else None
-            a = atr[k] if k is not None else None
+            a = planned.get(key, {}).get("atr") or (atr[k] if k is not None else None)
             if a is None:
                 continue
             base = {"pair": p, "dir": "BUY" if d == 1 else "SELL", "week_of": str(t0.date()),
@@ -112,6 +114,8 @@ def build(now=None, download=True):
                     "late_report": late, "gold_warning": p == "XAU/USD"}
             if t0 not in hidx:                              # Monday open not in the library yet
                 if t0 > now - timedelta(days=1):
+                    base["ref_price"] = round(h1[-1]["close"], 5)
+                    planned.setdefault(key, {"atr": a, "planned_at": S.iso(now)})
                     out["upcoming"].append(base)
                 continue
             i0 = hidx[t0]

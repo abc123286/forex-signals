@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>COT Crowded-Fade Demo Tracker</title>
+<title>Forex signals 2 - weekly COT</title>
 <style>
   :root { --bg:#0f1420; --card:#171e2e; --line:#26304a; --text:#e6e9f0; --muted:#8a93a8;
           --green:#2ecc71; --red:#ff5c5c; --amber:#f5b041; --blue:#5aa9ff; }
@@ -38,9 +38,10 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>📊 COT Crowded-Fade Tracker (signal 4) <span class="demo">DEMO ONLY · NO ALERTS</span></h1>
+  <h1>📊 Forex signals 2 · weekly COT <span class="demo">LIVE TEST · TELEGRAM ALERTS</span></h1>
   <div class="sub" id="sub">Loading…</div>
-  <div class="warn">Record-only live test. When big speculators' position on a currency is at a 3-year extreme, this bets
+  <div class="sub">Replaced the order-block signal 2 on 10 Dec 2026 (that one still records quietly: <a href="orderblock.html">old signal 2</a>).</div>
+  <div class="warn">Live test (alerts go to the signal 2 Telegram group). When big speculators' position on a currency is at a 3-year extreme, this bets
     <b>against</b> them for one week (SL 1.5 × average day's move, TP 2 × SL). It passed the research test but only
     just, the 2021-23 years were flat, and the edge is small (~+0.09R a trade). <b>Not proven.</b> 7 currency pairs only (gold removed:
     it lost in the test and its stop is far too wide for a small account). Updated every Saturday. Not financial advice.</div>
@@ -68,7 +69,7 @@ const myt = s => s ? new Date(s).toLocaleString("en-GB", {timeZone:"Asia/Kuala_L
 const px = (pair, x) => x == null ? "–" : Number(x).toFixed(pair.includes("JPY") ? 3 : pair.includes("XAU") ? 2 : 5);
 const dir = t => `<span class="${t.dir === "BUY" ? "buy" : "sell"}">${esc(t.dir)}</span> ${esc(t.pair)}${t.gold_warning ? " ⚠️" : ""}`;
 const sR = r => (r > 0 ? "+" : "") + r + "R";
-const NAMES = {monday: "Close next Monday 8am MYT", friday: "Close Friday 11pm MYT"};
+const NAMES = {friday: "Close Friday 11pm MYT (used for alerts)", monday: "Close next Monday 8am MYT (comparison)"};
 let DATA = null, VER = "friday";
 
 async function load() {

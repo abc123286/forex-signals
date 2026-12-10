@@ -29,7 +29,7 @@ jobs:
         env:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
         run: python research/weekly.py
-      - name: COT crowded-fade demo (signal 4, record-only, no alerts, no Twelve Data credits)
+      - name: Forex signals 2 - weekly COT plan + record (no Twelve Data credits)
         continue-on-error: true
         run: python research/cot_demo.py
       - name: Save
