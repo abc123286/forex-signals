@@ -2782,12 +2782,35 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 65",
       "created": "2026-12-07T04:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-10T23:00:00Z",
+      "exit_price": 3674.03,
       "price_at_alert": 3765.84,
       "alerted_at": "2026-12-07T04:00:34Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "Reached TP in about 92h.",
+          "It went against you first (-866.2 pips, 0.94R of the way to SL) before turning: a narrow escape.",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Federal Funds Rate) did not stop it."
+        ],
+        "hours": 92,
+        "mfe_r": 1.01,
+        "mae_r": 0.94,
+        "mfe_pips": 923.4,
+        "mae_pips": 866.2,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "moderate-XAUUSD-202612070400",
@@ -3094,12 +3117,35 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-10T04:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-10T23:00:00Z",
+      "exit_price": 3676.56,
       "price_at_alert": 3781.27,
       "alerted_at": "2026-12-10T04:00:35Z",
-      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y"
+      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y",
+      "review": {
+        "reasons": [
+          "Reached TP in about 20h.",
+          "It went against you first (-350.9 pips, 0.5R of the way to SL) before turning: a narrow escape.",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core CPI m/m) did not stop it."
+        ],
+        "hours": 20,
+        "mfe_r": 1.54,
+        "mae_r": 0.5,
+        "mfe_pips": 1077.7,
+        "mae_pips": 350.9,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "50-69"
+        }
+      }
     },
     {
       "id": "high-XAUUSD-202612100400",
@@ -3185,12 +3231,35 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-10T04:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-10T23:00:00Z",
+      "exit_price": 3676.56,
       "price_at_alert": 3781.27,
       "alerted_at": "2026-12-10T04:00:35Z",
-      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y"
+      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y",
+      "review": {
+        "reasons": [
+          "Reached TP in about 20h.",
+          "It went against you first (-350.9 pips, 0.5R of the way to SL) before turning: a narrow escape.",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core CPI m/m) did not stop it."
+        ],
+        "hours": 20,
+        "mfe_r": 1.54,
+        "mae_r": 0.5,
+        "mfe_pips": 1077.7,
+        "mae_pips": 350.9,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "50-69"
+        }
+      }
     },
     {
       "id": "high-EURUSD-202612100800",
@@ -3474,7 +3543,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-10T23:00:37Z",
+  "updated": "2026-12-10T23:40:32Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
