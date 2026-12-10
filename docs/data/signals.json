@@ -3037,12 +3037,35 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-10T04:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-10T14:00:00Z",
+      "exit_price": 1.0827,
       "price_at_alert": 1.0883,
       "alerted_at": "2026-12-10T04:00:35Z",
-      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y"
+      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y",
+      "review": {
+        "reasons": [
+          "Reached TP in about 11h.",
+          "It moved your way fairly smoothly (worst point only -3.6 pips).",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core CPI m/m) did not stop it."
+        ],
+        "hours": 11,
+        "mfe_r": 1.65,
+        "mae_r": 0.1,
+        "mfe_pips": 61.7,
+        "mae_pips": 3.6,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "50-69"
+        }
+      }
     },
     {
       "id": "moderate-XAUUSD-202612100400",
@@ -3368,7 +3391,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-10T14:00:46Z",
+  "updated": "2026-12-10T14:10:23Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
