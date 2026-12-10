@@ -3197,12 +3197,35 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
       "created": "2026-12-10T08:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-10T14:00:00Z",
+      "exit_price": 1.08176,
       "price_at_alert": 1.08669,
       "alerted_at": "2026-12-10T08:00:39Z",
-      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y"
+      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y",
+      "review": {
+        "reasons": [
+          "Reached TP in about 7h.",
+          "It moved your way fairly smoothly (worst point only -9.1 pips).",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core CPI m/m) did not stop it."
+        ],
+        "hours": 7,
+        "mfe_r": 2.53,
+        "mae_r": 0.37,
+        "mfe_pips": 62.2,
+        "mae_pips": 9.1,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "London",
+          "score_band": "50-69"
+        }
+      }
     },
     {
       "id": "moderate-GBPUSD-202612100800",
@@ -3232,12 +3255,35 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-10T08:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-10T14:00:00Z",
+      "exit_price": 1.29672,
       "price_at_alert": 1.30273,
       "alerted_at": "2026-12-10T08:00:39Z",
-      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y; GBP GDP m/m"
+      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y; GBP GDP m/m",
+      "review": {
+        "reasons": [
+          "Reached TP in about 7h.",
+          "It moved your way fairly smoothly (worst point only -17.5 pips).",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core CPI m/m) did not stop it."
+        ],
+        "hours": 7,
+        "mfe_r": 1.74,
+        "mae_r": 0.44,
+        "mfe_pips": 69.6,
+        "mae_pips": 17.5,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "London",
+          "score_band": "50-69"
+        }
+      }
     },
     {
       "id": "high-GBPUSD-202612100800",
@@ -3267,12 +3313,35 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
       "created": "2026-12-10T08:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-10T14:00:00Z",
+      "exit_price": 1.29739,
       "price_at_alert": 1.30273,
       "alerted_at": "2026-12-10T08:00:39Z",
-      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y; GBP GDP m/m"
+      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y; GBP GDP m/m",
+      "review": {
+        "reasons": [
+          "Reached TP in about 7h.",
+          "It went against you first (-17.5 pips, 0.66R of the way to SL) before turning: a narrow escape.",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core CPI m/m) did not stop it."
+        ],
+        "hours": 7,
+        "mfe_r": 2.61,
+        "mae_r": 0.66,
+        "mfe_pips": 69.6,
+        "mae_pips": 17.5,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "London",
+          "score_band": "50-69"
+        }
+      }
     },
     {
       "id": "focused-GBPUSD-202612100800",
@@ -3302,12 +3371,35 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 60",
       "created": "2026-12-10T08:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-10T14:00:00Z",
+      "exit_price": 1.29672,
       "price_at_alert": 1.30273,
       "alerted_at": "2026-12-10T08:00:39Z",
-      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y; GBP GDP m/m"
+      "news_note": "USD Core CPI m/m; USD Core CPI y/y; USD CPI m/m; USD CPI y/y; GBP GDP m/m",
+      "review": {
+        "reasons": [
+          "Reached TP in about 7h.",
+          "It moved your way fairly smoothly (worst point only -17.5 pips).",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core CPI m/m) did not stop it."
+        ],
+        "hours": 7,
+        "mfe_r": 1.74,
+        "mae_r": 0.44,
+        "mfe_pips": 69.6,
+        "mae_pips": 17.5,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "London",
+          "score_band": "50-69"
+        }
+      }
     }
   ],
   "news_warned": [
@@ -3391,7 +3483,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-10T14:10:23Z",
+  "updated": "2026-12-10T14:40:25Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
