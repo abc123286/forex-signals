@@ -1234,7 +1234,10 @@ if __name__ == "__main__":
     if "--test-fvg" in sys.argv:
         send_fvg_telegram("🧪 <b>[DEMO] Fair value gap tracker</b>\nTest message: this group will receive demo fair value gap setups (GBP/USD, USD/CAD, NZD/USD, EUR/GBP), fills and results.")
     elif "--test-demo" in sys.argv:
-        send_demo_telegram("🧪 <b>[DEMO] Order block tracker</b>\nTest message: this group will receive demo order-block setups, fills and results.")
+        send_signal2_telegram("📊 <b>Forex signals 2 (weekly COT)</b>\nFrom now on this group gets the NEW signal 2 (replaces the order-block one):\n"
+                              "• Saturday: next week's plan (or 'no trades')\n• Monday 8am MYT: 'open now' with SL / TP\n"
+                              "• Friday 11pm MYT: close reminder\n• Saturday: results\nFirst plan: Sat 12 Dec. Expect about 1-2 trades a week.\n\n"
+                              "Not proven yet (live test). Not financial advice.")
     elif "--find-chats" in sys.argv:
         find_telegram_chats()
     elif "--resend-last" in sys.argv:

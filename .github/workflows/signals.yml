@@ -19,7 +19,7 @@ on:
         type: boolean
         default: false
       test_demo:
-        description: "Only send a test message to the demo order-block Telegram group"
+        description: "Only send a test message to the signal 2 Telegram group (weekly COT)"
         type: boolean
         default: false
       find_chats:
