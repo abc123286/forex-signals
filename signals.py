@@ -975,6 +975,11 @@ def weekend_recheck(data, now):
     return True
 
 
+# Telegram alerts for the two demo trackers. Paused on 10 Dec 2026 (user's choice: neither demo passed the
+# 7-year test). The trackers still run and record every setup / fill / result on their dashboards and JSON files.
+DEMO_ALERTS = {"orderblock": False, "fvg": False}
+
+
 def send_demo_telegram(text):
     """Demo order-block alerts go ONLY to their own Telegram group (TELEGRAM_OB_CHAT_ID)."""
     token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_OB_CHAT_ID")
@@ -986,7 +991,8 @@ def run_demo_orderblock(h1_by_pair, now, news_log=None):
     """Update the separate demo tracker. It can never stop the main bot."""
     try:
         import orderblock
-        msgs = orderblock.update(h1_by_pair, now, send=send_demo_telegram, news_log=news_log,
+        msgs = orderblock.update(h1_by_pair, now, send=send_demo_telegram if DEMO_ALERTS["orderblock"] else None,
+                                 news_log=news_log,
                                  news_rules=orderblock.NEWS_RULES)
         for m in msgs:
             print("[demo order block]", m.splitlines()[0], "|", m.splitlines()[1] if len(m.splitlines()) > 1 else "")
@@ -1007,7 +1013,7 @@ def run_demo_fvg(h1_for_demo, now, news_log=None, fetch=None):
         import fvg
         h1 = {"GBP/USD": h1_for_demo["GBP/USD"]} if "GBP/USD" in h1_for_demo else {}
         h1.update(fvg.extra_prices(now, os.getenv("TWELVEDATA_API_KEY", ""), fetch=fetch))
-        msgs = fvg.update(h1, now, send=send_fvg_telegram, news_log=news_log)
+        msgs = fvg.update(h1, now, send=send_fvg_telegram if DEMO_ALERTS["fvg"] else None, news_log=news_log)
         for m in msgs:
             print("[demo fvg]", m.splitlines()[0], "|", m.splitlines()[1] if len(m.splitlines()) > 1 else "")
     except Exception as e:
