@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:00:33Z",
+ "updated": "2026-12-11T08:30:29Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -38,7 +38,7 @@
   "win_rate": 50.0,
   "total_r": 0.84,
   "avg_r": 0.42,
-  "pending": 2,
+  "pending": 1,
   "open": 2
  },
  "news_check": {
@@ -118,7 +118,9 @@
    "sl_pips": 60.4,
    "tp_pips": 120.8,
    "valid_until": "2026-12-16T00:00:00Z",
-   "status": "pending"
+   "status": "skipped",
+   "news_skip": true,
+   "note": "it would have filled close to red news (GBP GDP m/m, Fri 11 Dec, 03:00 PM MYT), so it is cancelled for safety (news rule)"
   },
   {
    "id": "USDCAD-2026121016",
