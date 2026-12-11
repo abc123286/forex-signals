@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:00:39Z",
+ "updated": "2026-12-11T12:00:35Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -38,7 +38,7 @@
   "win_rate": 25.0,
   "total_r": -1.22,
   "avg_r": -0.305,
-  "pending": 1,
+  "pending": 4,
   "open": 0
  },
  "news_check": {
@@ -161,6 +161,45 @@
    "net_pips": -25.7,
    "r": -1.04,
    "near_news": false
+  },
+  {
+   "id": "GBPUSD-2026121108",
+   "pair": "GBP/USD",
+   "dir": "BUY",
+   "created": "2026-12-11T12:00:00Z",
+   "entry": 1.29404,
+   "sl": 1.291027,
+   "tp": 1.300066,
+   "sl_pips": 30.1,
+   "tp_pips": 60.3,
+   "valid_until": "2026-12-16T16:00:00Z",
+   "status": "pending"
+  },
+  {
+   "id": "USDCAD-2026121108",
+   "pair": "USD/CAD",
+   "dir": "SELL",
+   "created": "2026-12-11T12:00:00Z",
+   "entry": 1.43748,
+   "sl": 1.44023,
+   "tp": 1.431981,
+   "sl_pips": 27.5,
+   "tp_pips": 55.0,
+   "valid_until": "2026-12-16T16:00:00Z",
+   "status": "pending"
+  },
+  {
+   "id": "NZDUSD-2026121108",
+   "pair": "NZD/USD",
+   "dir": "BUY",
+   "created": "2026-12-11T12:00:00Z",
+   "entry": 0.53802,
+   "sl": 0.535152,
+   "tp": 0.543755,
+   "sl_pips": 28.7,
+   "tp_pips": 57.4,
+   "valid_until": "2026-12-16T16:00:00Z",
+   "status": "pending"
   }
  ],
  "news_history": [
