@@ -3527,14 +3527,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-11T07:00:00Z",
-      "currency": "GBP",
-      "impact": "High",
-      "title": "GDP m/m",
-      "forecast": "0.1%",
-      "previous": "0.2%"
-    },
-    {
       "time": "2026-12-11T19:00:00Z",
       "currency": "USD",
       "impact": "Medium",
@@ -3543,58 +3535,58 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-11T08:00:33Z",
+  "updated": "2026-12-11T09:00:35Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.08091,
+      "price": 1.08321,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 52.8,
-      "adx": 54.1,
-      "atr_pips": 14.3,
+      "rsi": 60.2,
+      "adx": 51.4,
+      "atr_pips": 15.0,
       "high_48h": 1.08977,
       "low_48h": 1.0755
     },
     {
       "pair": "GBP/USD",
-      "price": 1.29447,
+      "price": 1.29683,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 48.8,
-      "adx": 48.7,
-      "atr_pips": 17.0,
+      "rsi": 57.3,
+      "adx": 46.3,
+      "atr_pips": 17.8,
       "high_48h": 1.30628,
       "low_48h": 1.28971
     },
     {
       "pair": "USD/JPY",
-      "price": 161.252,
+      "price": 161.109,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 41.6,
-      "adx": 21.7,
-      "atr_pips": 17.8,
+      "rsi": 36.9,
+      "adx": 23.0,
+      "atr_pips": 18.1,
       "high_48h": 161.75,
       "low_48h": 160.751
     },
     {
       "pair": "XAU/USD",
-      "price": 3699.23,
+      "price": 3711.92,
       "trend_1h": "up",
       "trend_4h": "flat",
       "trend_daily": "down",
-      "rsi": 46.6,
-      "adx": 30.0,
-      "atr_pips": 230.6,
+      "rsi": 50.5,
+      "adx": 28.3,
+      "atr_pips": 229.1,
       "high_48h": 3852.46,
       "low_48h": 3642.59
     }
   ],
-  "snapshot_time": "2026-12-11T08:00:33Z",
+  "snapshot_time": "2026-12-11T09:00:35Z",
   "news_log": [
     {
       "time": "2026-11-25T00:30:00Z",
