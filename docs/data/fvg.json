@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:30:29Z",
+ "updated": "2026-12-11T11:00:39Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -33,13 +33,13 @@
   "win_rate": "about 38-40%"
  },
  "stats": {
-  "closed": 2,
+  "closed": 4,
   "wins": 1,
-  "win_rate": 50.0,
-  "total_r": 0.84,
-  "avg_r": 0.42,
+  "win_rate": 25.0,
+  "total_r": -1.22,
+  "avg_r": -0.305,
   "pending": 1,
-  "open": 2
+  "open": 0
  },
  "news_check": {
   "near_news": {
@@ -48,9 +48,9 @@
    "total_r": 0
   },
   "away_from_news": {
-   "closed": 2,
-   "win_rate": 50.0,
-   "total_r": 0.84
+   "closed": 4,
+   "win_rate": 25.0,
+   "total_r": -1.22
   }
  },
  "trades": [
@@ -133,9 +133,13 @@
    "sl_pips": 51.9,
    "tp_pips": 103.9,
    "valid_until": "2026-12-16T00:00:00Z",
-   "status": "open",
+   "status": "loss",
    "filled_at": "2026-12-11T07:00:00Z",
    "fill_price": 1.4383,
+   "closed_at": "2026-12-11T10:00:00Z",
+   "exit_price": 1.433107,
+   "net_pips": -52.9,
+   "r": -1.02,
    "near_news": false
   },
   {
@@ -149,9 +153,13 @@
    "sl_pips": 24.7,
    "tp_pips": 49.4,
    "valid_until": "2026-12-16T00:00:00Z",
-   "status": "open",
+   "status": "loss",
    "filled_at": "2026-12-10T22:00:00Z",
    "fill_price": 0.53757,
+   "closed_at": "2026-12-11T10:00:00Z",
+   "exit_price": 0.540042,
+   "net_pips": -25.7,
+   "r": -1.04,
    "near_news": false
   }
  ],
