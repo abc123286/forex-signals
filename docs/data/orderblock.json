@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:00:34Z",
+ "updated": "2026-12-11T07:40:20Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -34,8 +34,8 @@
   "win_rate": null,
   "total_r": 0,
   "avg_r": null,
-  "pending": 3,
-  "open": 0
+  "pending": 2,
+  "open": 1
  },
  "news_check": {
   "near_news": {
@@ -102,7 +102,10 @@
    "sl_pips": 37.8,
    "tp_pips": 75.6,
    "valid_until": "2026-12-15T20:00:00Z",
-   "status": "pending"
+   "status": "open",
+   "filled_at": "2026-12-11T07:00:00Z",
+   "fill_price": 161.2838,
+   "near_news": false
   }
  ],
  "news_history": [
