@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-05T10:52:19Z",
+  "generated": "2026-12-12T16:59:18Z",
   "interval_hours": 1,
   "risk_usd_example": 3.0,
   "ranges": {
     "EUR/USD": {
-      "from": "2026-05-28T11:00:00Z",
-      "to": "2026-12-04T21:00:00Z",
-      "split": "2026-09-24T00:00:00Z",
-      "candles": 3274
+      "from": "2026-06-04T17:00:00Z",
+      "to": "2026-12-11T21:00:00Z",
+      "split": "2026-10-01T03:00:00Z",
+      "candles": 3268
     },
     "GBP/USD": {
-      "from": "2026-05-28T11:00:00Z",
-      "to": "2026-12-04T21:00:00Z",
-      "split": "2026-09-24T00:00:00Z",
-      "candles": 3274
+      "from": "2026-06-04T17:00:00Z",
+      "to": "2026-12-11T21:00:00Z",
+      "split": "2026-10-01T03:00:00Z",
+      "candles": 3268
     },
     "USD/JPY": {
-      "from": "2026-05-28T11:00:00Z",
-      "to": "2026-12-04T21:00:00Z",
-      "split": "2026-09-24T00:00:00Z",
-      "candles": 3274
+      "from": "2026-06-04T17:00:00Z",
+      "to": "2026-12-11T21:00:00Z",
+      "split": "2026-10-01T03:00:00Z",
+      "candles": 3268
     },
     "XAU/USD": {
-      "from": "2026-05-29T01:00:00Z",
-      "to": "2026-12-04T21:00:00Z",
-      "split": "2026-09-24T06:00:00Z",
-      "candles": 3125
+      "from": "2026-06-05T07:00:00Z",
+      "to": "2026-12-11T21:00:00Z",
+      "split": "2026-10-01T08:00:00Z",
+      "candles": 3119
     }
   },
   "notes": [
@@ -37,79 +37,77 @@
   "profiles": {
     "low": {
       "filtered": {
-        "trades": 66,
+        "trades": 67,
         "wins": 43,
-        "losses": 23,
+        "losses": 24,
         "expired": 0,
-        "win_rate": 65.2,
-        "net_r": 20.0,
-        "avg_r": 0.303,
-        "profit_factor": 1.87,
+        "win_rate": 64.2,
+        "net_r": 19.0,
+        "avg_r": 0.284,
+        "profit_factor": 1.79,
         "worst_losing_streak": 3,
         "max_drawdown_r": 4.0,
-        "net_usd": 60.0,
+        "net_usd": 57.0,
         "max_drawdown_usd": 12.0,
         "by_pair": {
           "EUR/USD": {
-            "trades": 17,
-            "wins": 11,
+            "trades": 18,
+            "wins": 12,
             "losses": 6,
             "expired": 0,
-            "win_rate": 64.7,
-            "net_r": 5.0,
-            "avg_r": 0.294,
-            "profit_factor": 1.83,
-            "worst_losing_streak": 2,
-            "max_drawdown_r": 2.0,
-            "net_usd": 15.0,
-            "max_drawdown_usd": 6.0
-          },
-          "GBP/USD": {
-            "trades": 14,
-            "wins": 11,
-            "losses": 3,
-            "expired": 0,
-            "win_rate": 78.6,
-            "net_r": 8.0,
-            "avg_r": 0.571,
-            "profit_factor": 3.67,
-            "worst_losing_streak": 1,
-            "max_drawdown_r": 1.0,
-            "net_usd": 24.0,
-            "max_drawdown_usd": 3.0
-          },
-          "USD/JPY": {
-            "trades": 20,
-            "wins": 11,
-            "losses": 9,
-            "expired": 0,
-            "win_rate": 55.0,
-            "net_r": 2.0,
-            "avg_r": 0.1,
-            "profit_factor": 1.22,
-            "worst_losing_streak": 2,
-            "max_drawdown_r": 2.0,
-            "net_usd": 6.0,
-            "max_drawdown_usd": 6.0
-          },
-          "XAU/USD": {
-            "trades": 15,
-            "wins": 10,
-            "losses": 5,
-            "expired": 0,
             "win_rate": 66.7,
-            "net_r": 5.0,
+            "net_r": 6.0,
             "avg_r": 0.333,
             "profit_factor": 2.0,
             "worst_losing_streak": 2,
             "max_drawdown_r": 2.0,
-            "net_usd": 15.0,
+            "net_usd": 18.0,
             "max_drawdown_usd": 6.0
+          },
+          "GBP/USD": {
+            "trades": 15,
+            "wins": 11,
+            "losses": 4,
+            "expired": 0,
+            "win_rate": 73.3,
+            "net_r": 7.0,
+            "avg_r": 0.467,
+            "profit_factor": 2.75,
+            "worst_losing_streak": 1,
+            "max_drawdown_r": 1.0,
+            "net_usd": 21.0,
+            "max_drawdown_usd": 3.0
+          },
+          "USD/JPY": {
+            "trades": 20,
+            "wins": 10,
+            "losses": 10,
+            "expired": 0,
+            "win_rate": 50.0,
+            "net_r": 0.0,
+            "avg_r": 0.0,
+            "profit_factor": 1.0,
+            "worst_losing_streak": 2,
+            "max_drawdown_r": 2.0,
+            "net_usd": 0.0,
+            "max_drawdown_usd": 6.0
+          },
+          "XAU/USD": {
+            "trades": 14,
+            "wins": 10,
+            "losses": 4,
+            "expired": 0,
+            "win_rate": 71.4,
+            "net_r": 6.0,
+            "avg_r": 0.429,
+            "profit_factor": 2.5,
+            "worst_losing_streak": 1,
+            "max_drawdown_r": 1.0,
+            "net_usd": 18.0,
+            "max_drawdown_usd": 3.0
           }
         },
         "equity": [
-          -1.0,
-          0.0,
           -1.0,
           0.0,
           1.0,
@@ -173,21 +171,24 @@
           17.0,
           18.0,
           19.0,
-          20.0
+          20.0,
+          19.0,
+          20.0,
+          19.0
         ]
       },
       "basic": {
-        "trades": 86,
-        "wins": 54,
+        "trades": 84,
+        "wins": 52,
         "losses": 32,
         "expired": 0,
-        "win_rate": 62.8,
-        "net_r": 22.0,
-        "avg_r": 0.256,
-        "profit_factor": 1.69,
+        "win_rate": 61.9,
+        "net_r": 20.0,
+        "avg_r": 0.238,
+        "profit_factor": 1.62,
         "worst_losing_streak": 4,
         "max_drawdown_r": 5.0,
-        "net_usd": 66.0,
+        "net_usd": 60.0,
         "max_drawdown_usd": 15.0,
         "by_pair": {
           "EUR/USD": {
@@ -206,78 +207,74 @@
           },
           "GBP/USD": {
             "trades": 20,
-            "wins": 14,
-            "losses": 6,
+            "wins": 13,
+            "losses": 7,
             "expired": 0,
-            "win_rate": 70.0,
-            "net_r": 8.0,
-            "avg_r": 0.4,
-            "profit_factor": 2.33,
+            "win_rate": 65.0,
+            "net_r": 6.0,
+            "avg_r": 0.3,
+            "profit_factor": 1.86,
             "worst_losing_streak": 2,
             "max_drawdown_r": 2.0,
-            "net_usd": 24.0,
+            "net_usd": 18.0,
             "max_drawdown_usd": 6.0
           },
           "USD/JPY": {
             "trades": 21,
-            "wins": 12,
-            "losses": 9,
+            "wins": 11,
+            "losses": 10,
             "expired": 0,
-            "win_rate": 57.1,
-            "net_r": 3.0,
-            "avg_r": 0.143,
-            "profit_factor": 1.33,
+            "win_rate": 52.4,
+            "net_r": 1.0,
+            "avg_r": 0.048,
+            "profit_factor": 1.1,
             "worst_losing_streak": 2,
             "max_drawdown_r": 2.0,
-            "net_usd": 9.0,
+            "net_usd": 3.0,
             "max_drawdown_usd": 6.0
           },
           "XAU/USD": {
-            "trades": 22,
+            "trades": 20,
             "wins": 12,
-            "losses": 10,
+            "losses": 8,
             "expired": 0,
-            "win_rate": 54.5,
-            "net_r": 2.0,
-            "avg_r": 0.091,
-            "profit_factor": 1.2,
-            "worst_losing_streak": 3,
-            "max_drawdown_r": 3.0,
-            "net_usd": 6.0,
-            "max_drawdown_usd": 9.0
+            "win_rate": 60.0,
+            "net_r": 4.0,
+            "avg_r": 0.2,
+            "profit_factor": 1.5,
+            "worst_losing_streak": 2,
+            "max_drawdown_r": 2.0,
+            "net_usd": 12.0,
+            "max_drawdown_usd": 6.0
           }
         },
         "equity": [
           -1.0,
-          -2.0,
-          -1.0,
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          2.0,
+          1.0,
+          0.0,
+          1.0,
+          2.0,
+          1.0,
+          2.0,
+          1.0,
+          0.0,
+          1.0,
           0.0,
           -1.0,
           0.0,
           1.0,
-          2.0,
-          3.0,
-          4.0,
-          3.0,
-          2.0,
-          1.0,
-          2.0,
-          3.0,
-          2.0,
-          3.0,
-          2.0,
-          1.0,
-          2.0,
-          1.0,
           0.0,
           1.0,
           2.0,
-          1.0,
-          2.0,
           3.0,
           4.0,
-          5.0,
-          4.0,
+          3.0,
+          2.0,
           3.0,
           4.0,
           5.0,
@@ -287,22 +284,22 @@
           9.0,
           10.0,
           11.0,
-          12.0,
-          11.0,
           10.0,
-          11.0,
+          9.0,
           10.0,
           9.0,
           8.0,
           7.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          8.0,
+          9.0,
           8.0,
           9.0,
           10.0,
           9.0,
-          10.0,
-          9.0,
-          10.0,
-          11.0,
           10.0,
           11.0,
           12.0,
@@ -311,29 +308,31 @@
           15.0,
           16.0,
           17.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
           18.0,
           17.0,
           18.0,
           19.0,
-          20.0,
-          19.0,
-          18.0,
-          19.0,
-          20.0,
-          19.0,
           18.0,
           17.0,
+          16.0,
+          15.0,
           16.0,
           17.0,
           18.0,
           19.0,
           20.0,
           21.0,
-          22.0,
+          20.0,
           21.0,
-          22.0,
+          20.0,
           21.0,
-          22.0
+          20.0,
+          21.0,
+          20.0
         ]
       },
       "score_buckets": [
@@ -345,39 +344,39 @@
         },
         {
           "band": "50 to 69",
-          "trades": 7,
-          "win_rate": 71.4,
-          "avg_r": 0.429
+          "trades": 6,
+          "win_rate": 66.7,
+          "avg_r": 0.333
         },
         {
           "band": "70 and above",
-          "trades": 78,
-          "win_rate": 61.5,
-          "avg_r": 0.231
+          "trades": 77,
+          "win_rate": 61.0,
+          "avg_r": 0.221
         }
       ],
       "time_analysis": {
-        "split": "2026-09-24T00:00:00Z",
+        "split": "2026-10-01T03:00:00Z",
         "practice": {
-          "trades": 37,
-          "win_rate": 59.5,
-          "net_r": 7.0,
-          "avg_r": 0.189
+          "trades": 42,
+          "win_rate": 61.9,
+          "net_r": 10.0,
+          "avg_r": 0.238
         },
         "exam": {
-          "trades": 29,
-          "win_rate": 72.4,
-          "net_r": 13.0,
-          "avg_r": 0.448
+          "trades": 25,
+          "win_rate": 68.0,
+          "net_r": 9.0,
+          "avg_r": 0.36
         },
         "by_session": [
           {
             "name": "Asian",
             "practice": {
-              "trades": 8,
-              "win_rate": 50.0,
-              "net_r": 0.0,
-              "avg_r": 0.0
+              "trades": 7,
+              "win_rate": 57.1,
+              "net_r": 1.0,
+              "avg_r": 0.143
             },
             "exam": {
               "trades": 4,
@@ -389,13 +388,13 @@
           {
             "name": "London",
             "practice": {
-              "trades": 9,
-              "win_rate": 33.3,
+              "trades": 11,
+              "win_rate": 36.4,
               "net_r": -3.0,
-              "avg_r": -0.333
+              "avg_r": -0.273
             },
             "exam": {
-              "trades": 8,
+              "trades": 6,
               "win_rate": 50.0,
               "net_r": 0.0,
               "avg_r": 0.0
@@ -404,39 +403,39 @@
           {
             "name": "London + New York",
             "practice": {
-              "trades": 10,
-              "win_rate": 70.0,
+              "trades": 12,
+              "win_rate": 66.7,
               "net_r": 4.0,
-              "avg_r": 0.4
+              "avg_r": 0.333
             },
             "exam": {
-              "trades": 7,
-              "win_rate": 71.4,
-              "net_r": 3.0,
-              "avg_r": 0.429
+              "trades": 6,
+              "win_rate": 66.7,
+              "net_r": 2.0,
+              "avg_r": 0.333
             }
           },
           {
             "name": "New York",
             "practice": {
-              "trades": 9,
-              "win_rate": 77.8,
-              "net_r": 5.0,
-              "avg_r": 0.556
+              "trades": 10,
+              "win_rate": 80.0,
+              "net_r": 6.0,
+              "avg_r": 0.6
             },
             "exam": {
-              "trades": 8,
-              "win_rate": 100.0,
-              "net_r": 8.0,
-              "avg_r": 1.0
+              "trades": 7,
+              "win_rate": 85.7,
+              "net_r": 5.0,
+              "avg_r": 0.714
             }
           },
           {
             "name": "Late / rollover",
             "practice": {
-              "trades": 1,
+              "trades": 2,
               "win_rate": 100.0,
-              "net_r": 1.0,
+              "net_r": 2.0,
               "avg_r": 1.0
             },
             "exam": {
@@ -451,16 +450,16 @@
           {
             "name": "Mon",
             "practice": {
-              "trades": 6,
-              "win_rate": 83.3,
-              "net_r": 4.0,
-              "avg_r": 0.667
+              "trades": 7,
+              "win_rate": 85.7,
+              "net_r": 5.0,
+              "avg_r": 0.714
             },
             "exam": {
-              "trades": 6,
-              "win_rate": 50.0,
-              "net_r": 0.0,
-              "avg_r": 0.0
+              "trades": 7,
+              "win_rate": 42.9,
+              "net_r": -1.0,
+              "avg_r": -0.143
             }
           },
           {
@@ -481,25 +480,25 @@
           {
             "name": "Wed",
             "practice": {
-              "trades": 8,
-              "win_rate": 50.0,
-              "net_r": 0.0,
-              "avg_r": 0.0
+              "trades": 10,
+              "win_rate": 60.0,
+              "net_r": 2.0,
+              "avg_r": 0.2
             },
             "exam": {
-              "trades": 7,
-              "win_rate": 85.7,
-              "net_r": 5.0,
-              "avg_r": 0.714
+              "trades": 5,
+              "win_rate": 80.0,
+              "net_r": 3.0,
+              "avg_r": 0.6
             }
           },
           {
             "name": "Thu",
             "practice": {
-              "trades": 7,
-              "win_rate": 57.1,
-              "net_r": 1.0,
-              "avg_r": 0.143
+              "trades": 6,
+              "win_rate": 50.0,
+              "net_r": 0.0,
+              "avg_r": 0.0
             },
             "exam": {
               "trades": 3,
@@ -511,31 +510,31 @@
           {
             "name": "Fri",
             "practice": {
-              "trades": 11,
-              "win_rate": 45.5,
+              "trades": 13,
+              "win_rate": 46.2,
               "net_r": -1.0,
-              "avg_r": -0.091
+              "avg_r": -0.077
             },
             "exam": {
-              "trades": 6,
-              "win_rate": 66.7,
+              "trades": 4,
+              "win_rate": 75.0,
               "net_r": 2.0,
-              "avg_r": 0.333
+              "avg_r": 0.5
             }
           },
           {
             "name": "Sun",
             "practice": {
-              "trades": 0,
-              "win_rate": null,
-              "net_r": 0,
-              "avg_r": null
-            },
-            "exam": {
               "trades": 1,
               "win_rate": 100.0,
               "net_r": 1.0,
               "avg_r": 1.0
+            },
+            "exam": {
+              "trades": 0,
+              "win_rate": null,
+              "net_r": 0,
+              "avg_r": null
             }
           }
         ],
@@ -543,10 +542,10 @@
           {
             "name": "EUR/USD",
             "practice": {
-              "trades": 9,
-              "win_rate": 44.4,
-              "net_r": -1.0,
-              "avg_r": -0.111
+              "trades": 10,
+              "win_rate": 50.0,
+              "net_r": 0.0,
+              "avg_r": 0.0
             },
             "exam": {
               "trades": 8,
@@ -558,46 +557,46 @@
           {
             "name": "GBP/USD",
             "practice": {
-              "trades": 6,
-              "win_rate": 83.3,
-              "net_r": 4.0,
-              "avg_r": 0.667
+              "trades": 9,
+              "win_rate": 77.8,
+              "net_r": 5.0,
+              "avg_r": 0.556
             },
             "exam": {
-              "trades": 8,
-              "win_rate": 75.0,
-              "net_r": 4.0,
-              "avg_r": 0.5
+              "trades": 6,
+              "win_rate": 66.7,
+              "net_r": 2.0,
+              "avg_r": 0.333
             }
           },
           {
             "name": "USD/JPY",
             "practice": {
-              "trades": 11,
-              "win_rate": 54.5,
-              "net_r": 1.0,
-              "avg_r": 0.091
+              "trades": 12,
+              "win_rate": 50.0,
+              "net_r": 0.0,
+              "avg_r": 0.0
             },
             "exam": {
-              "trades": 9,
-              "win_rate": 55.6,
-              "net_r": 1.0,
-              "avg_r": 0.111
+              "trades": 8,
+              "win_rate": 50.0,
+              "net_r": 0.0,
+              "avg_r": 0.0
             }
           },
           {
             "name": "XAU/USD",
             "practice": {
               "trades": 11,
-              "win_rate": 63.6,
-              "net_r": 3.0,
-              "avg_r": 0.273
+              "win_rate": 72.7,
+              "net_r": 5.0,
+              "avg_r": 0.455
             },
             "exam": {
-              "trades": 4,
-              "win_rate": 75.0,
-              "net_r": 2.0,
-              "avg_r": 0.5
+              "trades": 3,
+              "win_rate": 66.7,
+              "net_r": 1.0,
+              "avg_r": 0.333
             }
           }
         ],
@@ -611,10 +610,10 @@
             "avg_r": null
           },
           "exam_all": {
-            "trades": 29,
-            "win_rate": 72.4,
-            "net_r": 13.0,
-            "avg_r": 0.448
+            "trades": 25,
+            "win_rate": 68.0,
+            "net_r": 9.0,
+            "avg_r": 0.36
           },
           "exam_kept": {
             "trades": 0,
@@ -628,266 +627,72 @@
         }
       },
       "review_stats": {
-        "losses": 23,
+        "losses": 24,
         "wins": 43,
-        "loss_in_profit_half_r": 39.1,
+        "loss_in_profit_half_r": 41.7,
         "loss_in_profit_1r": 0.0,
-        "loss_never_in_profit": 21.7,
-        "loss_quick_2h": 13.0,
-        "win_near_sl_first": 27.9,
-        "avg_hours_win": 12.0,
-        "avg_hours_loss": 12.1
+        "loss_never_in_profit": 20.8,
+        "loss_quick_2h": 12.5,
+        "win_near_sl_first": 25.6,
+        "avg_hours_win": 11.7,
+        "avg_hours_loss": 14.4
       }
     },
     "moderate": {
       "filtered": {
-        "trades": 202,
-        "wins": 85,
-        "losses": 117,
+        "trades": 207,
+        "wins": 84,
+        "losses": 123,
         "expired": 0,
-        "win_rate": 42.1,
-        "net_r": 10.5,
-        "avg_r": 0.052,
-        "profit_factor": 1.09,
+        "win_rate": 40.6,
+        "net_r": 3.0,
+        "avg_r": 0.014,
+        "profit_factor": 1.02,
         "worst_losing_streak": 14,
         "max_drawdown_r": 15.5,
-        "net_usd": 31.5,
+        "net_usd": 9.0,
         "max_drawdown_usd": 46.5,
         "by_pair": {
           "EUR/USD": {
-            "trades": 52,
-            "wins": 26,
-            "losses": 26,
-            "expired": 0,
-            "win_rate": 50.0,
-            "net_r": 13.0,
-            "avg_r": 0.25,
-            "profit_factor": 1.5,
-            "worst_losing_streak": 5,
-            "max_drawdown_r": 5.0,
-            "net_usd": 39.0,
-            "max_drawdown_usd": 15.0
-          },
-          "GBP/USD": {
-            "trades": 50,
-            "wins": 19,
-            "losses": 31,
-            "expired": 0,
-            "win_rate": 38.0,
-            "net_r": -2.5,
-            "avg_r": -0.05,
-            "profit_factor": 0.92,
-            "worst_losing_streak": 6,
-            "max_drawdown_r": 11.0,
-            "net_usd": -7.5,
-            "max_drawdown_usd": 33.0
-          },
-          "USD/JPY": {
-            "trades": 54,
-            "wins": 20,
-            "losses": 34,
-            "expired": 0,
-            "win_rate": 37.0,
-            "net_r": -4.0,
-            "avg_r": -0.074,
-            "profit_factor": 0.88,
-            "worst_losing_streak": 7,
-            "max_drawdown_r": 12.5,
-            "net_usd": -12.0,
-            "max_drawdown_usd": 37.5
-          },
-          "XAU/USD": {
-            "trades": 46,
-            "wins": 20,
-            "losses": 26,
-            "expired": 0,
-            "win_rate": 43.5,
-            "net_r": 4.0,
-            "avg_r": 0.087,
-            "profit_factor": 1.15,
-            "worst_losing_streak": 4,
-            "max_drawdown_r": 5.5,
-            "net_usd": 12.0,
-            "max_drawdown_usd": 16.5
-          }
-        },
-        "equity": [
-          -1.0,
-          -2.0,
-          -1.5,
-          1.5,
-          3.0,
-          6.0,
-          9.0,
-          10.5,
-          11.0,
-          9.0,
-          8.0,
-          8.5,
-          6.5,
-          5.5,
-          8.5,
-          9.0,
-          8.0,
-          6.0,
-          6.5,
-          8.0,
-          11.0,
-          9.0,
-          7.0,
-          6.0,
-          4.0,
-          4.5,
-          6.0,
-          4.0,
-          4.5,
-          6.0,
-          6.5,
-          4.5,
-          3.5,
-          1.5,
-          2.0,
-          3.5,
-          6.5,
-          4.5,
-          3.5,
-          1.5,
-          2.0,
-          5.0,
-          4.0,
-          4.5,
-          7.5,
-          9.0,
-          9.5,
-          7.5,
-          9.0,
-          9.5,
-          10.0,
-          11.5,
-          12.0,
-          12.5,
-          11.5,
-          9.5,
-          7.5,
-          6.5,
-          9.5,
-          7.5,
-          5.5,
-          4.5,
-          2.5,
-          3.0,
-          2.0,
-          2.5,
-          3.0,
-          4.5,
-          2.5,
-          0.5,
-          2.0,
-          5.0,
-          8.0,
-          7.0,
-          7.5,
-          5.5,
-          7.0,
-          5.0,
-          8.0,
-          9.5,
-          10.0,
-          13.0,
-          11.0,
-          12.5,
-          10.5,
-          13.5,
-          15.0,
-          13.0,
-          13.5,
-          15.0,
-          13.0,
-          11.0,
-          10.0,
-          8.0,
-          6.0,
-          5.0,
-          3.0,
-          1.0,
-          2.5,
-          3.0,
-          1.0,
-          1.5,
-          3.0,
-          1.0,
-          1.5,
-          0.5,
-          1.0,
-          4.0,
-          3.0,
-          3.5,
-          4.0,
-          3.0,
-          3.5,
-          4.0,
-          3.0,
-          3.5,
-          4.0,
-          5.5,
-          8.5,
-          10.5
-        ]
-      },
-      "basic": {
-        "trades": 205,
-        "wins": 85,
-        "losses": 120,
-        "expired": 0,
-        "win_rate": 41.5,
-        "net_r": 7.5,
-        "avg_r": 0.037,
-        "profit_factor": 1.06,
-        "worst_losing_streak": 14,
-        "max_drawdown_r": 16.5,
-        "net_usd": 22.5,
-        "max_drawdown_usd": 49.5,
-        "by_pair": {
-          "EUR/USD": {
-            "trades": 54,
-            "wins": 26,
+            "trades": 55,
+            "wins": 27,
             "losses": 28,
             "expired": 0,
-            "win_rate": 48.1,
-            "net_r": 11.0,
-            "avg_r": 0.204,
-            "profit_factor": 1.39,
+            "win_rate": 49.1,
+            "net_r": 12.5,
+            "avg_r": 0.227,
+            "profit_factor": 1.45,
             "worst_losing_streak": 5,
             "max_drawdown_r": 5.0,
-            "net_usd": 33.0,
+            "net_usd": 37.5,
             "max_drawdown_usd": 15.0
           },
           "GBP/USD": {
-            "trades": 50,
-            "wins": 19,
-            "losses": 31,
+            "trades": 51,
+            "wins": 18,
+            "losses": 33,
             "expired": 0,
-            "win_rate": 38.0,
-            "net_r": -2.5,
-            "avg_r": -0.05,
-            "profit_factor": 0.92,
+            "win_rate": 35.3,
+            "net_r": -6.0,
+            "avg_r": -0.118,
+            "profit_factor": 0.82,
             "worst_losing_streak": 6,
             "max_drawdown_r": 11.0,
-            "net_usd": -7.5,
+            "net_usd": -18.0,
             "max_drawdown_usd": 33.0
           },
           "USD/JPY": {
             "trades": 54,
-            "wins": 20,
-            "losses": 34,
+            "wins": 19,
+            "losses": 35,
             "expired": 0,
-            "win_rate": 37.0,
-            "net_r": -4.0,
-            "avg_r": -0.074,
-            "profit_factor": 0.88,
+            "win_rate": 35.2,
+            "net_r": -6.5,
+            "avg_r": -0.12,
+            "profit_factor": 0.81,
             "worst_losing_streak": 7,
             "max_drawdown_r": 12.5,
-            "net_usd": -12.0,
+            "net_usd": -19.5,
             "max_drawdown_usd": 37.5
           },
           "XAU/USD": {
@@ -907,125 +712,319 @@
         },
         "equity": [
           -1.0,
-          -2.0,
-          -1.5,
-          1.5,
-          3.0,
-          6.0,
-          9.0,
-          10.5,
-          11.0,
-          9.0,
-          7.0,
-          8.5,
-          6.5,
-          7.0,
-          8.5,
-          9.0,
-          7.0,
-          7.5,
-          6.5,
-          9.5,
-          10.0,
-          9.0,
-          7.0,
-          5.0,
-          3.0,
-          4.5,
-          5.0,
-          5.5,
-          4.5,
-          5.0,
-          5.5,
-          4.5,
-          2.5,
           0.5,
-          1.0,
-          2.5,
+          3.5,
+          4.0,
           5.5,
           3.5,
+          1.5,
+          2.0,
+          1.0,
+          1.5,
+          4.5,
+          3.5,
+          1.5,
+          2.0,
+          2.5,
+          4.0,
+          4.5,
           2.5,
           0.5,
+          -0.5,
+          -2.5,
+          0.5,
+          -0.5,
+          0.0,
+          0.5,
+          1.0,
+          0.0,
+          -2.0,
+          -4.0,
+          -3.5,
+          -2.0,
+          1.0,
+          -1.0,
+          -2.0,
+          -4.0,
+          -3.5,
+          -0.5,
+          -1.5,
+          -1.0,
+          2.0,
+          2.5,
+          4.0,
+          2.0,
+          5.0,
+          4.0,
+          4.5,
+          7.5,
+          5.5,
+          7.0,
+          5.0,
+          3.0,
+          2.0,
+          2.5,
+          3.0,
+          1.0,
+          0.0,
+          -2.0,
+          -4.0,
+          -3.5,
+          -2.0,
+          -4.0,
+          -1.0,
+          -2.0,
+          -4.0,
+          -3.5,
+          -0.5,
+          1.0,
+          1.5,
+          2.0,
+          0.0,
+          1.5,
+          -0.5,
+          2.5,
+          4.0,
+          4.5,
+          7.5,
+          5.5,
+          7.0,
+          5.0,
+          8.0,
+          8.5,
+          7.5,
+          8.0,
+          8.5,
+          7.5,
+          5.5,
+          3.5,
+          1.5,
+          0.5,
+          -1.5,
+          -3.5,
+          -4.5,
+          -1.5,
+          -3.5,
+          -3.0,
+          -4.0,
+          -3.5,
+          -3.0,
+          -5.0,
+          -6.0,
+          -3.0,
+          -2.5,
+          -3.5,
+          -0.5,
+          -2.5,
+          -2.0,
+          -0.5,
+          -2.5,
+          -2.0,
+          -1.5,
+          0.0,
+          3.0,
+          3.5,
+          5.0,
+          3.0,
           1.0,
           4.0,
           3.0,
+          1.0,
+          3.0
+        ]
+      },
+      "basic": {
+        "trades": 210,
+        "wins": 84,
+        "losses": 126,
+        "expired": 0,
+        "win_rate": 40.0,
+        "net_r": 0.0,
+        "avg_r": 0.0,
+        "profit_factor": 1.0,
+        "worst_losing_streak": 14,
+        "max_drawdown_r": 16.5,
+        "net_usd": 0.0,
+        "max_drawdown_usd": 49.5,
+        "by_pair": {
+          "EUR/USD": {
+            "trades": 57,
+            "wins": 27,
+            "losses": 30,
+            "expired": 0,
+            "win_rate": 47.4,
+            "net_r": 10.5,
+            "avg_r": 0.184,
+            "profit_factor": 1.35,
+            "worst_losing_streak": 5,
+            "max_drawdown_r": 5.0,
+            "net_usd": 31.5,
+            "max_drawdown_usd": 15.0
+          },
+          "GBP/USD": {
+            "trades": 51,
+            "wins": 18,
+            "losses": 33,
+            "expired": 0,
+            "win_rate": 35.3,
+            "net_r": -6.0,
+            "avg_r": -0.118,
+            "profit_factor": 0.82,
+            "worst_losing_streak": 6,
+            "max_drawdown_r": 11.0,
+            "net_usd": -18.0,
+            "max_drawdown_usd": 33.0
+          },
+          "USD/JPY": {
+            "trades": 54,
+            "wins": 19,
+            "losses": 35,
+            "expired": 0,
+            "win_rate": 35.2,
+            "net_r": -6.5,
+            "avg_r": -0.12,
+            "profit_factor": 0.81,
+            "worst_losing_streak": 7,
+            "max_drawdown_r": 12.5,
+            "net_usd": -19.5,
+            "max_drawdown_usd": 37.5
+          },
+          "XAU/USD": {
+            "trades": 48,
+            "wins": 20,
+            "losses": 28,
+            "expired": 0,
+            "win_rate": 41.7,
+            "net_r": 2.0,
+            "avg_r": 0.042,
+            "profit_factor": 1.07,
+            "worst_losing_streak": 4,
+            "max_drawdown_r": 5.5,
+            "net_usd": 6.0,
+            "max_drawdown_usd": 16.5
+          }
+        },
+        "equity": [
+          -1.0,
+          0.5,
           3.5,
-          6.5,
-          8.0,
-          6.0,
-          6.5,
-          7.0,
-          8.5,
-          6.5,
-          9.5,
-          11.0,
-          9.0,
-          9.5,
-          8.5,
-          6.5,
+          4.0,
           4.5,
-          7.5,
-          6.5,
-          4.5,
-          2.5,
+          3.5,
           1.5,
-          -0.5,
+          2.0,
           0.0,
-          0.5,
-          -0.5,
+          1.5,
+          4.5,
           2.5,
           0.5,
-          -0.5,
-          0.0,
-          3.0,
-          6.0,
-          5.0,
+          2.0,
+          2.5,
           5.5,
           3.5,
+          2.5,
+          0.5,
+          -1.5,
+          -1.0,
+          0.5,
+          -1.5,
+          -1.0,
+          -0.5,
+          1.0,
+          -1.0,
+          -3.0,
+          -5.0,
+          -3.5,
+          -3.0,
+          0.0,
+          -2.0,
+          -3.0,
+          -5.0,
+          -4.5,
+          -1.5,
+          -2.5,
+          -2.0,
+          1.0,
+          1.5,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          1.0,
+          4.0,
+          4.5,
           5.0,
-          3.0,
-          6.0,
-          7.5,
-          8.0,
-          11.0,
-          9.0,
-          10.5,
-          8.5,
-          11.5,
-          13.0,
-          11.0,
-          11.5,
-          12.0,
-          11.0,
-          9.0,
-          7.0,
-          6.0,
           4.0,
           2.0,
           0.0,
-          -1.0,
-          -0.5,
+          0.5,
+          2.0,
           0.0,
+          -2.0,
+          -4.0,
+          -5.0,
+          -4.5,
+          -4.0,
+          -6.0,
+          -4.5,
+          -4.0,
+          -6.0,
+          -5.5,
+          -4.0,
           -1.0,
           -0.5,
           0.0,
           -1.0,
           -0.5,
           -2.5,
-          -2.0,
+          0.5,
+          2.0,
+          2.5,
+          5.5,
+          3.5,
+          5.0,
+          3.0,
+          6.0,
+          6.5,
+          5.5,
+          6.0,
+          6.5,
+          4.5,
+          3.5,
+          1.5,
           -0.5,
+          -2.5,
+          -3.5,
+          -5.5,
+          -7.5,
+          -4.5,
+          -5.5,
+          -7.5,
+          -7.0,
+          -6.5,
+          -7.5,
+          -7.0,
+          -9.0,
+          -6.0,
+          -4.5,
+          -6.5,
+          -3.5,
+          -5.5,
+          -6.5,
+          -3.5,
+          -5.5,
+          -5.0,
+          -3.5,
+          -3.0,
           0.0,
           0.5,
           2.0,
           0.0,
-          0.5,
+          -2.0,
           1.0,
           0.0,
-          0.5,
-          1.0,
-          2.5,
-          5.5,
-          7.5
+          -2.0,
+          0.0
         ]
       },
       "score_buckets": [
@@ -1037,30 +1036,30 @@
         },
         {
           "band": "50 to 69",
-          "trades": 23,
-          "win_rate": 39.1,
-          "avg_r": -0.022
+          "trades": 24,
+          "win_rate": 37.5,
+          "avg_r": -0.062
         },
         {
           "band": "70 and above",
-          "trades": 179,
-          "win_rate": 41.9,
-          "avg_r": 0.047
+          "trades": 183,
+          "win_rate": 40.4,
+          "avg_r": 0.011
         }
       ],
       "time_analysis": {
-        "split": "2026-09-24T00:00:00Z",
+        "split": "2026-10-01T03:00:00Z",
         "practice": {
-          "trades": 121,
-          "win_rate": 42.1,
-          "net_r": 6.5,
-          "avg_r": 0.054
+          "trades": 126,
+          "win_rate": 41.3,
+          "net_r": 4.0,
+          "avg_r": 0.032
         },
         "exam": {
           "trades": 81,
-          "win_rate": 42.0,
-          "net_r": 4.0,
-          "avg_r": 0.049
+          "win_rate": 39.5,
+          "net_r": -1.0,
+          "avg_r": -0.012
         },
         "by_session": [
           {
@@ -1072,70 +1071,70 @@
               "avg_r": 0.071
             },
             "exam": {
-              "trades": 14,
-              "win_rate": 35.7,
-              "net_r": -1.5,
-              "avg_r": -0.107
+              "trades": 18,
+              "win_rate": 44.4,
+              "net_r": 2.0,
+              "avg_r": 0.111
             }
           },
           {
             "name": "London",
             "practice": {
-              "trades": 29,
-              "win_rate": 55.2,
-              "net_r": 11.0,
-              "avg_r": 0.379
+              "trades": 30,
+              "win_rate": 50.0,
+              "net_r": 7.5,
+              "avg_r": 0.25
             },
             "exam": {
-              "trades": 18,
-              "win_rate": 33.3,
-              "net_r": -3.0,
-              "avg_r": -0.167
+              "trades": 17,
+              "win_rate": 35.3,
+              "net_r": -2.0,
+              "avg_r": -0.118
             }
           },
           {
             "name": "London + New York",
             "practice": {
               "trades": 34,
-              "win_rate": 50.0,
-              "net_r": 8.5,
-              "avg_r": 0.25
+              "win_rate": 47.1,
+              "net_r": 6.0,
+              "avg_r": 0.176
             },
             "exam": {
-              "trades": 22,
-              "win_rate": 63.6,
-              "net_r": 13.0,
-              "avg_r": 0.591
+              "trades": 19,
+              "win_rate": 63.2,
+              "net_r": 11.0,
+              "avg_r": 0.579
             }
           },
           {
             "name": "New York",
             "practice": {
-              "trades": 31,
-              "win_rate": 22.6,
-              "net_r": -13.5,
-              "avg_r": -0.435
+              "trades": 33,
+              "win_rate": 30.3,
+              "net_r": -8.0,
+              "avg_r": -0.242
             },
             "exam": {
-              "trades": 20,
-              "win_rate": 30.0,
-              "net_r": -5.0,
-              "avg_r": -0.25
+              "trades": 19,
+              "win_rate": 15.8,
+              "net_r": -11.5,
+              "avg_r": -0.605
             }
           },
           {
             "name": "Late / rollover",
             "practice": {
-              "trades": 6,
-              "win_rate": 33.3,
-              "net_r": -1.0,
-              "avg_r": -0.167
+              "trades": 8,
+              "win_rate": 25.0,
+              "net_r": -3.0,
+              "avg_r": -0.375
             },
             "exam": {
-              "trades": 7,
-              "win_rate": 42.9,
-              "net_r": 0.5,
-              "avg_r": 0.071
+              "trades": 8,
+              "win_rate": 37.5,
+              "net_r": -0.5,
+              "avg_r": -0.062
             }
           }
         ],
@@ -1143,55 +1142,55 @@
           {
             "name": "Mon",
             "practice": {
-              "trades": 23,
-              "win_rate": 47.8,
-              "net_r": 4.5,
-              "avg_r": 0.196
+              "trades": 25,
+              "win_rate": 48.0,
+              "net_r": 5.0,
+              "avg_r": 0.2
             },
             "exam": {
               "trades": 16,
-              "win_rate": 31.2,
-              "net_r": -3.5,
-              "avg_r": -0.219
+              "win_rate": 25.0,
+              "net_r": -6.0,
+              "avg_r": -0.375
             }
           },
           {
             "name": "Tue",
             "practice": {
-              "trades": 18,
-              "win_rate": 66.7,
-              "net_r": 12.0,
-              "avg_r": 0.667
+              "trades": 19,
+              "win_rate": 63.2,
+              "net_r": 11.0,
+              "avg_r": 0.579
             },
             "exam": {
-              "trades": 16,
-              "win_rate": 37.5,
-              "net_r": -1.0,
-              "avg_r": -0.062
+              "trades": 19,
+              "win_rate": 42.1,
+              "net_r": 1.0,
+              "avg_r": 0.053
             }
           },
           {
             "name": "Wed",
             "practice": {
-              "trades": 29,
-              "win_rate": 24.1,
-              "net_r": -11.5,
-              "avg_r": -0.397
+              "trades": 32,
+              "win_rate": 28.1,
+              "net_r": -9.5,
+              "avg_r": -0.297
             },
             "exam": {
-              "trades": 16,
-              "win_rate": 56.2,
-              "net_r": 6.5,
-              "avg_r": 0.406
+              "trades": 14,
+              "win_rate": 50.0,
+              "net_r": 3.5,
+              "avg_r": 0.25
             }
           },
           {
             "name": "Thu",
             "practice": {
-              "trades": 30,
-              "win_rate": 30.0,
-              "net_r": -7.5,
-              "avg_r": -0.25
+              "trades": 23,
+              "win_rate": 21.7,
+              "net_r": -10.5,
+              "avg_r": -0.457
             },
             "exam": {
               "trades": 14,
@@ -1203,25 +1202,724 @@
           {
             "name": "Fri",
             "practice": {
-              "trades": 20,
-              "win_rate": 55.0,
+              "trades": 25,
+              "win_rate": 52.0,
               "net_r": 7.5,
-              "avg_r": 0.375
+              "avg_r": 0.3
             },
             "exam": {
               "trades": 17,
-              "win_rate": 52.9,
-              "net_r": 5.5,
-              "avg_r": 0.324
+              "win_rate": 47.1,
+              "net_r": 3.0,
+              "avg_r": 0.176
             }
           },
           {
             "name": "Sun",
             "practice": {
+              "trades": 2,
+              "win_rate": 50.0,
+              "net_r": 0.5,
+              "avg_r": 0.25
+            },
+            "exam": {
               "trades": 1,
-              "win_rate": 100.0,
-              "net_r": 1.5,
-              "avg_r": 1.5
+              "win_rate": 0.0,
+              "net_r": -1.0,
+              "avg_r": -1.0
+            }
+          }
+        ],
+        "by_pair": [
+          {
+            "name": "EUR/USD",
+            "practice": {
+              "trades": 35,
+              "win_rate": 48.6,
+              "net_r": 7.5,
+              "avg_r": 0.214
+            },
+            "exam": {
+              "trades": 20,
+              "win_rate": 50.0,
+              "net_r": 5.0,
+              "avg_r": 0.25
+            }
+          },
+          {
+            "name": "GBP/USD",
+            "practice": {
+              "trades": 33,
+              "win_rate": 36.4,
+              "net_r": -3.0,
+              "avg_r": -0.091
+            },
+            "exam": {
+              "trades": 18,
+              "win_rate": 33.3,
+              "net_r": -3.0,
+              "avg_r": -0.167
+            }
+          },
+          {
+            "name": "USD/JPY",
+            "practice": {
+              "trades": 29,
+              "win_rate": 37.9,
+              "net_r": -1.5,
+              "avg_r": -0.052
+            },
+            "exam": {
+              "trades": 25,
+              "win_rate": 32.0,
+              "net_r": -5.0,
+              "avg_r": -0.2
+            }
+          },
+          {
+            "name": "XAU/USD",
+            "practice": {
+              "trades": 29,
+              "win_rate": 41.4,
+              "net_r": 1.0,
+              "avg_r": 0.034
+            },
+            "exam": {
+              "trades": 18,
+              "win_rate": 44.4,
+              "net_r": 2.0,
+              "avg_r": 0.111
+            }
+          }
+        ],
+        "filter": {
+          "sessions": [
+            "Asian",
+            "London",
+            "London + New York"
+          ],
+          "pairs": [
+            "EUR/USD",
+            "XAU/USD"
+          ],
+          "practice_kept": {
+            "trades": 43,
+            "win_rate": 53.5,
+            "net_r": 14.5,
+            "avg_r": 0.337
+          },
+          "exam_all": {
+            "trades": 81,
+            "win_rate": 39.5,
+            "net_r": -1.0,
+            "avg_r": -0.012
+          },
+          "exam_kept": {
+            "trades": 27,
+            "win_rate": 51.9,
+            "net_r": 8.0,
+            "avg_r": 0.296
+          },
+          "helps": true,
+          "profitable": true,
+          "verdict": "Passed the final exam: on months it had never seen, the time/pair filter did better AND made money (before spreads). Worth trying on a demo account. Caution: only 27 exam trades, so this could still be luck."
+        }
+      },
+      "review_stats": {
+        "losses": 123,
+        "wins": 84,
+        "loss_in_profit_half_r": 50.4,
+        "loss_in_profit_1r": 17.9,
+        "loss_never_in_profit": 23.6,
+        "loss_quick_2h": 19.5,
+        "win_near_sl_first": 40.5,
+        "avg_hours_win": 11.9,
+        "avg_hours_loss": 10.7
+      }
+    },
+    "high": {
+      "filtered": {
+        "trades": 475,
+        "wins": 140,
+        "losses": 335,
+        "expired": 0,
+        "win_rate": 29.5,
+        "net_r": -55.0,
+        "avg_r": -0.116,
+        "profit_factor": 0.84,
+        "worst_losing_streak": 15,
+        "max_drawdown_r": 86.0,
+        "net_usd": -165.0,
+        "max_drawdown_usd": 258.0,
+        "by_pair": {
+          "EUR/USD": {
+            "trades": 123,
+            "wins": 43,
+            "losses": 80,
+            "expired": 0,
+            "win_rate": 35.0,
+            "net_r": 6.0,
+            "avg_r": 0.049,
+            "profit_factor": 1.07,
+            "worst_losing_streak": 10,
+            "max_drawdown_r": 17.0,
+            "net_usd": 18.0,
+            "max_drawdown_usd": 51.0
+          },
+          "GBP/USD": {
+            "trades": 114,
+            "wins": 39,
+            "losses": 75,
+            "expired": 0,
+            "win_rate": 34.2,
+            "net_r": 3.0,
+            "avg_r": 0.026,
+            "profit_factor": 1.04,
+            "worst_losing_streak": 9,
+            "max_drawdown_r": 13.0,
+            "net_usd": 9.0,
+            "max_drawdown_usd": 39.0
+          },
+          "USD/JPY": {
+            "trades": 115,
+            "wins": 31,
+            "losses": 84,
+            "expired": 0,
+            "win_rate": 27.0,
+            "net_r": -22.0,
+            "avg_r": -0.191,
+            "profit_factor": 0.74,
+            "worst_losing_streak": 11,
+            "max_drawdown_r": 29.0,
+            "net_usd": -66.0,
+            "max_drawdown_usd": 87.0
+          },
+          "XAU/USD": {
+            "trades": 123,
+            "wins": 27,
+            "losses": 96,
+            "expired": 0,
+            "win_rate": 22.0,
+            "net_r": -42.0,
+            "avg_r": -0.341,
+            "profit_factor": 0.56,
+            "worst_losing_streak": 11,
+            "max_drawdown_r": 43.0,
+            "net_usd": -126.0,
+            "max_drawdown_usd": 129.0
+          }
+        },
+        "equity": [
+          -1.0,
+          2.0,
+          4.0,
+          3.0,
+          2.0,
+          -2.0,
+          -6.0,
+          -4.0,
+          -8.0,
+          -12.0,
+          -10.0,
+          -8.0,
+          -6.0,
+          -10.0,
+          -14.0,
+          -18.0,
+          -16.0,
+          -14.0,
+          -18.0,
+          -22.0,
+          -20.0,
+          -24.0,
+          -25.0,
+          -26.0,
+          -30.0,
+          -33.0,
+          -31.0,
+          -32.0,
+          -30.0,
+          -31.0,
+          -29.0,
+          -30.0,
+          -31.0,
+          -35.0,
+          -30.0,
+          -25.0,
+          -29.0,
+          -30.0,
+          -34.0,
+          -32.0,
+          -30.0,
+          -34.0,
+          -29.0,
+          -33.0,
+          -31.0,
+          -29.0,
+          -30.0,
+          -28.0,
+          -26.0,
+          -26.0,
+          -27.0,
+          -31.0,
+          -32.0,
+          -36.0,
+          -40.0,
+          -44.0,
+          -45.0,
+          -49.0,
+          -47.0,
+          -48.0,
+          -49.0,
+          -50.0,
+          -48.0,
+          -52.0,
+          -53.0,
+          -51.0,
+          -52.0,
+          -50.0,
+          -54.0,
+          -55.0,
+          -50.0,
+          -48.0,
+          -52.0,
+          -52.0,
+          -53.0,
+          -57.0,
+          -52.0,
+          -56.0,
+          -51.0,
+          -49.0,
+          -47.0,
+          -51.0,
+          -52.0,
+          -53.0,
+          -51.0,
+          -52.0,
+          -53.0,
+          -57.0,
+          -61.0,
+          -59.0,
+          -60.0,
+          -61.0,
+          -62.0,
+          -66.0,
+          -67.0,
+          -71.0,
+          -75.0,
+          -78.0,
+          -76.0,
+          -77.0,
+          -78.0,
+          -79.0,
+          -74.0,
+          -75.0,
+          -79.0,
+          -74.0,
+          -69.0,
+          -70.0,
+          -68.0,
+          -63.0,
+          -64.0,
+          -65.0,
+          -60.0,
+          -55.0,
+          -59.0,
+          -57.0,
+          -61.0,
+          -59.0,
+          -60.0,
+          -55.0
+        ]
+      },
+      "basic": {
+        "trades": 476,
+        "wins": 141,
+        "losses": 335,
+        "expired": 0,
+        "win_rate": 29.6,
+        "net_r": -53.0,
+        "avg_r": -0.111,
+        "profit_factor": 0.84,
+        "worst_losing_streak": 15,
+        "max_drawdown_r": 84.0,
+        "net_usd": -159.0,
+        "max_drawdown_usd": 252.0,
+        "by_pair": {
+          "EUR/USD": {
+            "trades": 123,
+            "wins": 43,
+            "losses": 80,
+            "expired": 0,
+            "win_rate": 35.0,
+            "net_r": 6.0,
+            "avg_r": 0.049,
+            "profit_factor": 1.07,
+            "worst_losing_streak": 10,
+            "max_drawdown_r": 17.0,
+            "net_usd": 18.0,
+            "max_drawdown_usd": 51.0
+          },
+          "GBP/USD": {
+            "trades": 114,
+            "wins": 39,
+            "losses": 75,
+            "expired": 0,
+            "win_rate": 34.2,
+            "net_r": 3.0,
+            "avg_r": 0.026,
+            "profit_factor": 1.04,
+            "worst_losing_streak": 9,
+            "max_drawdown_r": 13.0,
+            "net_usd": 9.0,
+            "max_drawdown_usd": 39.0
+          },
+          "USD/JPY": {
+            "trades": 115,
+            "wins": 31,
+            "losses": 84,
+            "expired": 0,
+            "win_rate": 27.0,
+            "net_r": -22.0,
+            "avg_r": -0.191,
+            "profit_factor": 0.74,
+            "worst_losing_streak": 11,
+            "max_drawdown_r": 29.0,
+            "net_usd": -66.0,
+            "max_drawdown_usd": 87.0
+          },
+          "XAU/USD": {
+            "trades": 124,
+            "wins": 28,
+            "losses": 96,
+            "expired": 0,
+            "win_rate": 22.6,
+            "net_r": -40.0,
+            "avg_r": -0.323,
+            "profit_factor": 0.58,
+            "worst_losing_streak": 11,
+            "max_drawdown_r": 41.0,
+            "net_usd": -120.0,
+            "max_drawdown_usd": 123.0
+          }
+        },
+        "equity": [
+          -1.0,
+          2.0,
+          4.0,
+          3.0,
+          2.0,
+          -2.0,
+          -6.0,
+          -4.0,
+          -8.0,
+          -12.0,
+          -10.0,
+          -8.0,
+          -6.0,
+          -10.0,
+          -14.0,
+          -18.0,
+          -16.0,
+          -14.0,
+          -18.0,
+          -22.0,
+          -20.0,
+          -24.0,
+          -25.0,
+          -26.0,
+          -30.0,
+          -34.0,
+          -29.0,
+          -30.0,
+          -28.0,
+          -29.0,
+          -27.0,
+          -27.0,
+          -28.0,
+          -32.0,
+          -27.0,
+          -25.0,
+          -26.0,
+          -27.0,
+          -31.0,
+          -29.0,
+          -30.0,
+          -31.0,
+          -29.0,
+          -30.0,
+          -31.0,
+          -29.0,
+          -30.0,
+          -25.0,
+          -26.0,
+          -24.0,
+          -25.0,
+          -29.0,
+          -30.0,
+          -34.0,
+          -38.0,
+          -42.0,
+          -43.0,
+          -47.0,
+          -45.0,
+          -46.0,
+          -47.0,
+          -50.0,
+          -48.0,
+          -49.0,
+          -50.0,
+          -51.0,
+          -49.0,
+          -47.0,
+          -51.0,
+          -52.0,
+          -50.0,
+          -45.0,
+          -49.0,
+          -50.0,
+          -51.0,
+          -55.0,
+          -50.0,
+          -54.0,
+          -49.0,
+          -47.0,
+          -45.0,
+          -49.0,
+          -50.0,
+          -51.0,
+          -49.0,
+          -50.0,
+          -51.0,
+          -55.0,
+          -59.0,
+          -57.0,
+          -58.0,
+          -61.0,
+          -59.0,
+          -63.0,
+          -64.0,
+          -68.0,
+          -72.0,
+          -76.0,
+          -74.0,
+          -75.0,
+          -76.0,
+          -77.0,
+          -72.0,
+          -73.0,
+          -77.0,
+          -72.0,
+          -67.0,
+          -68.0,
+          -66.0,
+          -61.0,
+          -62.0,
+          -63.0,
+          -58.0,
+          -53.0,
+          -57.0,
+          -55.0,
+          -59.0,
+          -57.0,
+          -58.0,
+          -53.0
+        ]
+      },
+      "score_buckets": [
+        {
+          "band": "Below 50",
+          "trades": 18,
+          "win_rate": 27.8,
+          "avg_r": -0.167
+        },
+        {
+          "band": "50 to 69",
+          "trades": 85,
+          "win_rate": 27.1,
+          "avg_r": -0.188
+        },
+        {
+          "band": "70 and above",
+          "trades": 373,
+          "win_rate": 30.3,
+          "avg_r": -0.091
+        }
+      ],
+      "time_analysis": {
+        "split": "2026-10-01T03:00:00Z",
+        "practice": {
+          "trades": 300,
+          "win_rate": 27.7,
+          "net_r": -51.0,
+          "avg_r": -0.17
+        },
+        "exam": {
+          "trades": 175,
+          "win_rate": 32.6,
+          "net_r": -4.0,
+          "avg_r": -0.023
+        },
+        "by_session": [
+          {
+            "name": "Asian",
+            "practice": {
+              "trades": 66,
+              "win_rate": 19.7,
+              "net_r": -27.0,
+              "avg_r": -0.409
+            },
+            "exam": {
+              "trades": 61,
+              "win_rate": 36.1,
+              "net_r": 5.0,
+              "avg_r": 0.082
+            }
+          },
+          {
+            "name": "London",
+            "practice": {
+              "trades": 79,
+              "win_rate": 35.4,
+              "net_r": 5.0,
+              "avg_r": 0.063
+            },
+            "exam": {
+              "trades": 33,
+              "win_rate": 33.3,
+              "net_r": 0.0,
+              "avg_r": 0.0
+            }
+          },
+          {
+            "name": "London + New York",
+            "practice": {
+              "trades": 74,
+              "win_rate": 25.7,
+              "net_r": -17.0,
+              "avg_r": -0.23
+            },
+            "exam": {
+              "trades": 33,
+              "win_rate": 36.4,
+              "net_r": 3.0,
+              "avg_r": 0.091
+            }
+          },
+          {
+            "name": "New York",
+            "practice": {
+              "trades": 65,
+              "win_rate": 29.2,
+              "net_r": -8.0,
+              "avg_r": -0.123
+            },
+            "exam": {
+              "trades": 34,
+              "win_rate": 23.5,
+              "net_r": -10.0,
+              "avg_r": -0.294
+            }
+          },
+          {
+            "name": "Late / rollover",
+            "practice": {
+              "trades": 16,
+              "win_rate": 25.0,
+              "net_r": -4.0,
+              "avg_r": -0.25
+            },
+            "exam": {
+              "trades": 14,
+              "win_rate": 28.6,
+              "net_r": -2.0,
+              "avg_r": -0.143
+            }
+          }
+        ],
+        "by_weekday": [
+          {
+            "name": "Mon",
+            "practice": {
+              "trades": 57,
+              "win_rate": 36.8,
+              "net_r": 6.0,
+              "avg_r": 0.105
+            },
+            "exam": {
+              "trades": 34,
+              "win_rate": 35.3,
+              "net_r": 2.0,
+              "avg_r": 0.059
+            }
+          },
+          {
+            "name": "Tue",
+            "practice": {
+              "trades": 58,
+              "win_rate": 29.3,
+              "net_r": -7.0,
+              "avg_r": -0.121
+            },
+            "exam": {
+              "trades": 28,
+              "win_rate": 46.4,
+              "net_r": 11.0,
+              "avg_r": 0.393
+            }
+          },
+          {
+            "name": "Wed",
+            "practice": {
+              "trades": 62,
+              "win_rate": 29.0,
+              "net_r": -8.0,
+              "avg_r": -0.129
+            },
+            "exam": {
+              "trades": 33,
+              "win_rate": 30.3,
+              "net_r": -3.0,
+              "avg_r": -0.091
+            }
+          },
+          {
+            "name": "Thu",
+            "practice": {
+              "trades": 50,
+              "win_rate": 18.0,
+              "net_r": -23.0,
+              "avg_r": -0.46
+            },
+            "exam": {
+              "trades": 41,
+              "win_rate": 19.5,
+              "net_r": -17.0,
+              "avg_r": -0.415
+            }
+          },
+          {
+            "name": "Fri",
+            "practice": {
+              "trades": 68,
+              "win_rate": 25.0,
+              "net_r": -17.0,
+              "avg_r": -0.25
+            },
+            "exam": {
+              "trades": 37,
+              "win_rate": 37.8,
+              "net_r": 5.0,
+              "avg_r": 0.135
+            }
+          },
+          {
+            "name": "Sun",
+            "practice": {
+              "trades": 5,
+              "win_rate": 20.0,
+              "net_r": -2.0,
+              "avg_r": -0.4
             },
             "exam": {
               "trades": 2,
@@ -1235,755 +1933,55 @@
           {
             "name": "EUR/USD",
             "practice": {
-              "trades": 34,
-              "win_rate": 47.1,
-              "net_r": 6.0,
-              "avg_r": 0.176
+              "trades": 82,
+              "win_rate": 31.7,
+              "net_r": -4.0,
+              "avg_r": -0.049
             },
             "exam": {
-              "trades": 18,
-              "win_rate": 55.6,
-              "net_r": 7.0,
-              "avg_r": 0.389
+              "trades": 41,
+              "win_rate": 41.5,
+              "net_r": 10.0,
+              "avg_r": 0.244
             }
           },
           {
             "name": "GBP/USD",
             "practice": {
-              "trades": 30,
-              "win_rate": 36.7,
-              "net_r": -2.5,
-              "avg_r": -0.083
-            },
-            "exam": {
-              "trades": 20,
-              "win_rate": 40.0,
-              "net_r": 0.0,
-              "avg_r": 0.0
-            }
-          },
-          {
-            "name": "USD/JPY",
-            "practice": {
-              "trades": 31,
-              "win_rate": 41.9,
-              "net_r": 1.5,
-              "avg_r": 0.048
-            },
-            "exam": {
-              "trades": 23,
-              "win_rate": 30.4,
-              "net_r": -5.5,
-              "avg_r": -0.239
-            }
-          },
-          {
-            "name": "XAU/USD",
-            "practice": {
-              "trades": 26,
-              "win_rate": 42.3,
-              "net_r": 1.5,
-              "avg_r": 0.058
-            },
-            "exam": {
-              "trades": 20,
-              "win_rate": 45.0,
-              "net_r": 2.5,
-              "avg_r": 0.125
-            }
-          }
-        ],
-        "filter": {
-          "sessions": [
-            "Asian",
-            "London",
-            "London + New York"
-          ],
-          "pairs": [
-            "EUR/USD",
-            "USD/JPY",
-            "XAU/USD"
-          ],
-          "practice_kept": {
-            "trades": 64,
-            "win_rate": 51.6,
-            "net_r": 18.5,
-            "avg_r": 0.289
-          },
-          "exam_all": {
-            "trades": 81,
-            "win_rate": 42.0,
-            "net_r": 4.0,
-            "avg_r": 0.049
-          },
-          "exam_kept": {
-            "trades": 43,
-            "win_rate": 46.5,
-            "net_r": 7.0,
-            "avg_r": 0.163
-          },
-          "helps": true,
-          "profitable": true,
-          "verdict": "Passed the final exam: on months it had never seen, the time/pair filter did better AND made money (before spreads). Worth trying on a demo account."
-        }
-      },
-      "review_stats": {
-        "losses": 117,
-        "wins": 85,
-        "loss_in_profit_half_r": 49.6,
-        "loss_in_profit_1r": 18.8,
-        "loss_never_in_profit": 24.8,
-        "loss_quick_2h": 19.7,
-        "win_near_sl_first": 40.0,
-        "avg_hours_win": 12.2,
-        "avg_hours_loss": 10.6
-      }
-    },
-    "high": {
-      "filtered": {
-        "trades": 479,
-        "wins": 140,
-        "losses": 339,
-        "expired": 0,
-        "win_rate": 29.2,
-        "net_r": -59.0,
-        "avg_r": -0.123,
-        "profit_factor": 0.83,
-        "worst_losing_streak": 15,
-        "max_drawdown_r": 86.0,
-        "net_usd": -177.0,
-        "max_drawdown_usd": 258.0,
-        "by_pair": {
-          "EUR/USD": {
-            "trades": 122,
-            "wins": 41,
-            "losses": 81,
-            "expired": 0,
-            "win_rate": 33.6,
-            "net_r": 1.0,
-            "avg_r": 0.008,
-            "profit_factor": 1.01,
-            "worst_losing_streak": 10,
-            "max_drawdown_r": 17.0,
-            "net_usd": 3.0,
-            "max_drawdown_usd": 51.0
-          },
-          "GBP/USD": {
-            "trades": 114,
-            "wins": 39,
-            "losses": 75,
-            "expired": 0,
-            "win_rate": 34.2,
-            "net_r": 3.0,
-            "avg_r": 0.026,
-            "profit_factor": 1.04,
-            "worst_losing_streak": 9,
-            "max_drawdown_r": 13.0,
-            "net_usd": 9.0,
-            "max_drawdown_usd": 39.0
-          },
-          "USD/JPY": {
-            "trades": 119,
-            "wins": 32,
-            "losses": 87,
-            "expired": 0,
-            "win_rate": 26.9,
-            "net_r": -23.0,
-            "avg_r": -0.193,
-            "profit_factor": 0.74,
-            "worst_losing_streak": 11,
-            "max_drawdown_r": 29.0,
-            "net_usd": -69.0,
-            "max_drawdown_usd": 87.0
-          },
-          "XAU/USD": {
-            "trades": 124,
-            "wins": 28,
-            "losses": 96,
-            "expired": 0,
-            "win_rate": 22.6,
-            "net_r": -40.0,
-            "avg_r": -0.323,
-            "profit_factor": 0.58,
-            "worst_losing_streak": 11,
-            "max_drawdown_r": 46.0,
-            "net_usd": -120.0,
-            "max_drawdown_usd": 138.0
-          }
-        },
-        "equity": [
-          -1.0,
-          -4.0,
-          -5.0,
-          -6.0,
-          -1.0,
-          -5.0,
-          -3.0,
-          -1.0,
-          1.0,
-          -3.0,
-          -1.0,
-          -5.0,
-          -9.0,
-          -10.0,
-          -11.0,
-          -15.0,
-          -16.0,
-          -14.0,
-          -9.0,
-          -13.0,
-          -17.0,
-          -21.0,
-          -19.0,
-          -17.0,
-          -21.0,
-          -25.0,
-          -26.0,
-          -27.0,
-          -28.0,
-          -29.0,
-          -33.0,
-          -37.0,
-          -35.0,
-          -36.0,
-          -34.0,
-          -35.0,
-          -33.0,
-          -34.0,
-          -35.0,
-          -39.0,
-          -34.0,
-          -29.0,
-          -33.0,
-          -34.0,
-          -38.0,
-          -36.0,
-          -34.0,
-          -38.0,
-          -33.0,
-          -37.0,
-          -35.0,
-          -33.0,
-          -34.0,
-          -32.0,
-          -30.0,
-          -28.0,
-          -32.0,
-          -36.0,
-          -37.0,
-          -41.0,
-          -45.0,
-          -49.0,
-          -50.0,
-          -54.0,
-          -49.0,
-          -53.0,
-          -54.0,
-          -55.0,
-          -53.0,
-          -57.0,
-          -58.0,
-          -56.0,
-          -57.0,
-          -55.0,
-          -59.0,
-          -60.0,
-          -52.0,
-          -53.0,
-          -57.0,
-          -55.0,
-          -59.0,
-          -57.0,
-          -58.0,
-          -59.0,
-          -54.0,
-          -49.0,
-          -53.0,
-          -57.0,
-          -55.0,
-          -53.0,
-          -54.0,
-          -58.0,
-          -59.0,
-          -63.0,
-          -64.0,
-          -62.0,
-          -66.0,
-          -64.0,
-          -68.0,
-          -69.0,
-          -73.0,
-          -77.0,
-          -81.0,
-          -79.0,
-          -80.0,
-          -81.0,
-          -82.0,
-          -80.0,
-          -78.0,
-          -82.0,
-          -80.0,
-          -75.0,
-          -73.0,
-          -71.0,
-          -69.0,
-          -67.0,
-          -71.0,
-          -66.0,
-          -61.0,
-          -59.0
-        ]
-      },
-      "basic": {
-        "trades": 480,
-        "wins": 141,
-        "losses": 339,
-        "expired": 0,
-        "win_rate": 29.4,
-        "net_r": -57.0,
-        "avg_r": -0.119,
-        "profit_factor": 0.83,
-        "worst_losing_streak": 15,
-        "max_drawdown_r": 84.0,
-        "net_usd": -171.0,
-        "max_drawdown_usd": 252.0,
-        "by_pair": {
-          "EUR/USD": {
-            "trades": 122,
-            "wins": 41,
-            "losses": 81,
-            "expired": 0,
-            "win_rate": 33.6,
-            "net_r": 1.0,
-            "avg_r": 0.008,
-            "profit_factor": 1.01,
-            "worst_losing_streak": 10,
-            "max_drawdown_r": 17.0,
-            "net_usd": 3.0,
-            "max_drawdown_usd": 51.0
-          },
-          "GBP/USD": {
-            "trades": 114,
-            "wins": 39,
-            "losses": 75,
-            "expired": 0,
-            "win_rate": 34.2,
-            "net_r": 3.0,
-            "avg_r": 0.026,
-            "profit_factor": 1.04,
-            "worst_losing_streak": 9,
-            "max_drawdown_r": 13.0,
-            "net_usd": 9.0,
-            "max_drawdown_usd": 39.0
-          },
-          "USD/JPY": {
-            "trades": 119,
-            "wins": 32,
-            "losses": 87,
-            "expired": 0,
-            "win_rate": 26.9,
-            "net_r": -23.0,
-            "avg_r": -0.193,
-            "profit_factor": 0.74,
-            "worst_losing_streak": 11,
-            "max_drawdown_r": 29.0,
-            "net_usd": -69.0,
-            "max_drawdown_usd": 87.0
-          },
-          "XAU/USD": {
-            "trades": 125,
-            "wins": 29,
-            "losses": 96,
-            "expired": 0,
-            "win_rate": 23.2,
-            "net_r": -38.0,
-            "avg_r": -0.304,
-            "profit_factor": 0.6,
-            "worst_losing_streak": 11,
-            "max_drawdown_r": 44.0,
-            "net_usd": -114.0,
-            "max_drawdown_usd": 132.0
-          }
-        },
-        "equity": [
-          -1.0,
-          -5.0,
-          -6.0,
-          -4.0,
-          -2.0,
-          -6.0,
-          -4.0,
-          -2.0,
-          0.0,
-          -1.0,
-          -2.0,
-          -6.0,
-          -10.0,
-          -8.0,
-          -12.0,
-          -16.0,
-          -14.0,
-          -12.0,
-          -10.0,
-          -14.0,
-          -18.0,
-          -22.0,
-          -20.0,
-          -18.0,
-          -22.0,
-          -26.0,
-          -24.0,
-          -28.0,
-          -29.0,
-          -30.0,
-          -34.0,
-          -38.0,
-          -33.0,
-          -34.0,
-          -32.0,
-          -33.0,
-          -31.0,
-          -32.0,
-          -33.0,
-          -37.0,
-          -32.0,
-          -27.0,
-          -31.0,
-          -32.0,
-          -36.0,
-          -34.0,
-          -32.0,
-          -36.0,
-          -31.0,
-          -35.0,
-          -33.0,
-          -31.0,
-          -32.0,
-          -30.0,
-          -28.0,
-          -26.0,
-          -30.0,
-          -34.0,
-          -35.0,
-          -39.0,
-          -43.0,
-          -47.0,
-          -48.0,
-          -52.0,
-          -47.0,
-          -51.0,
-          -52.0,
-          -53.0,
-          -51.0,
-          -55.0,
-          -56.0,
-          -54.0,
-          -55.0,
-          -53.0,
-          -57.0,
-          -58.0,
-          -50.0,
-          -51.0,
-          -55.0,
-          -53.0,
-          -57.0,
-          -55.0,
-          -56.0,
-          -57.0,
-          -52.0,
-          -47.0,
-          -51.0,
-          -55.0,
-          -53.0,
-          -51.0,
-          -52.0,
-          -56.0,
-          -57.0,
-          -61.0,
-          -62.0,
-          -60.0,
-          -64.0,
-          -62.0,
-          -66.0,
-          -67.0,
-          -71.0,
-          -75.0,
-          -79.0,
-          -77.0,
-          -78.0,
-          -79.0,
-          -80.0,
-          -78.0,
-          -76.0,
-          -80.0,
-          -78.0,
-          -73.0,
-          -71.0,
-          -69.0,
-          -67.0,
-          -65.0,
-          -69.0,
-          -64.0,
-          -59.0,
-          -57.0
-        ]
-      },
-      "score_buckets": [
-        {
-          "band": "Below 50",
-          "trades": 18,
-          "win_rate": 27.8,
-          "avg_r": -0.167
-        },
-        {
-          "band": "50 to 69",
-          "trades": 85,
-          "win_rate": 25.9,
-          "avg_r": -0.224
-        },
-        {
-          "band": "70 and above",
-          "trades": 377,
-          "win_rate": 30.2,
-          "avg_r": -0.093
-        }
-      ],
-      "time_analysis": {
-        "split": "2026-09-24T00:00:00Z",
-        "practice": {
-          "trades": 305,
-          "win_rate": 27.9,
-          "net_r": -50.0,
-          "avg_r": -0.164
-        },
-        "exam": {
-          "trades": 174,
-          "win_rate": 31.6,
-          "net_r": -9.0,
-          "avg_r": -0.052
-        },
-        "by_session": [
-          {
-            "name": "Asian",
-            "practice": {
-              "trades": 70,
-              "win_rate": 20.0,
-              "net_r": -28.0,
-              "avg_r": -0.4
-            },
-            "exam": {
-              "trades": 57,
-              "win_rate": 33.3,
-              "net_r": 0.0,
-              "avg_r": 0.0
-            }
-          },
-          {
-            "name": "London",
-            "practice": {
-              "trades": 86,
-              "win_rate": 33.7,
-              "net_r": 1.0,
-              "avg_r": 0.012
-            },
-            "exam": {
-              "trades": 31,
-              "win_rate": 25.8,
-              "net_r": -7.0,
-              "avg_r": -0.226
-            }
-          },
-          {
-            "name": "London + New York",
-            "practice": {
-              "trades": 73,
-              "win_rate": 28.8,
-              "net_r": -10.0,
-              "avg_r": -0.137
-            },
-            "exam": {
-              "trades": 37,
-              "win_rate": 35.1,
-              "net_r": 2.0,
-              "avg_r": 0.054
-            }
-          },
-          {
-            "name": "New York",
-            "practice": {
-              "trades": 62,
-              "win_rate": 29.0,
-              "net_r": -8.0,
-              "avg_r": -0.129
-            },
-            "exam": {
-              "trades": 35,
-              "win_rate": 28.6,
-              "net_r": -5.0,
-              "avg_r": -0.143
-            }
-          },
-          {
-            "name": "Late / rollover",
-            "practice": {
-              "trades": 14,
-              "win_rate": 21.4,
-              "net_r": -5.0,
-              "avg_r": -0.357
-            },
-            "exam": {
-              "trades": 14,
-              "win_rate": 35.7,
-              "net_r": 1.0,
-              "avg_r": 0.071
-            }
-          }
-        ],
-        "by_weekday": [
-          {
-            "name": "Mon",
-            "practice": {
-              "trades": 58,
-              "win_rate": 37.9,
-              "net_r": 8.0,
-              "avg_r": 0.138
-            },
-            "exam": {
-              "trades": 35,
-              "win_rate": 37.1,
-              "net_r": 4.0,
-              "avg_r": 0.114
-            }
-          },
-          {
-            "name": "Tue",
-            "practice": {
-              "trades": 59,
-              "win_rate": 32.2,
-              "net_r": -2.0,
-              "avg_r": -0.034
-            },
-            "exam": {
-              "trades": 24,
-              "win_rate": 45.8,
-              "net_r": 9.0,
-              "avg_r": 0.375
-            }
-          },
-          {
-            "name": "Wed",
-            "practice": {
-              "trades": 57,
-              "win_rate": 26.3,
-              "net_r": -12.0,
-              "avg_r": -0.211
+              "trades": 78,
+              "win_rate": 32.1,
+              "net_r": -3.0,
+              "avg_r": -0.038
             },
             "exam": {
               "trades": 36,
-              "win_rate": 33.3,
-              "net_r": 0.0,
-              "avg_r": 0.0
-            }
-          },
-          {
-            "name": "Thu",
-            "practice": {
-              "trades": 57,
-              "win_rate": 19.3,
-              "net_r": -24.0,
-              "avg_r": -0.421
-            },
-            "exam": {
-              "trades": 38,
-              "win_rate": 15.8,
-              "net_r": -20.0,
-              "avg_r": -0.526
-            }
-          },
-          {
-            "name": "Fri",
-            "practice": {
-              "trades": 70,
-              "win_rate": 24.3,
-              "net_r": -19.0,
-              "avg_r": -0.271
-            },
-            "exam": {
-              "trades": 38,
-              "win_rate": 34.2,
-              "net_r": 1.0,
-              "avg_r": 0.026
-            }
-          },
-          {
-            "name": "Sun",
-            "practice": {
-              "trades": 4,
-              "win_rate": 25.0,
-              "net_r": -1.0,
-              "avg_r": -0.25
-            },
-            "exam": {
-              "trades": 3,
-              "win_rate": 0.0,
-              "net_r": -3.0,
-              "avg_r": -1.0
-            }
-          }
-        ],
-        "by_pair": [
-          {
-            "name": "EUR/USD",
-            "practice": {
-              "trades": 84,
-              "win_rate": 29.8,
-              "net_r": -9.0,
-              "avg_r": -0.107
-            },
-            "exam": {
-              "trades": 38,
-              "win_rate": 42.1,
-              "net_r": 10.0,
-              "avg_r": 0.263
-            }
-          },
-          {
-            "name": "GBP/USD",
-            "practice": {
-              "trades": 80,
-              "win_rate": 31.2,
-              "net_r": -5.0,
-              "avg_r": -0.062
-            },
-            "exam": {
-              "trades": 34,
-              "win_rate": 41.2,
-              "net_r": 8.0,
-              "avg_r": 0.235
+              "win_rate": 38.9,
+              "net_r": 6.0,
+              "avg_r": 0.167
             }
           },
           {
             "name": "USD/JPY",
             "practice": {
               "trades": 69,
-              "win_rate": 27.5,
-              "net_r": -12.0,
-              "avg_r": -0.174
+              "win_rate": 24.6,
+              "net_r": -18.0,
+              "avg_r": -0.261
             },
             "exam": {
-              "trades": 50,
-              "win_rate": 26.0,
-              "net_r": -11.0,
-              "avg_r": -0.22
+              "trades": 46,
+              "win_rate": 30.4,
+              "net_r": -4.0,
+              "avg_r": -0.087
             }
           },
           {
             "name": "XAU/USD",
             "practice": {
-              "trades": 72,
-              "win_rate": 22.2,
-              "net_r": -24.0,
-              "avg_r": -0.333
+              "trades": 71,
+              "win_rate": 21.1,
+              "net_r": -26.0,
+              "avg_r": -0.366
             },
             "exam": {
               "trades": 52,
@@ -2005,10 +2003,10 @@
             "avg_r": null
           },
           "exam_all": {
-            "trades": 174,
-            "win_rate": 31.6,
-            "net_r": -9.0,
-            "avg_r": -0.052
+            "trades": 175,
+            "win_rate": 32.6,
+            "net_r": -4.0,
+            "avg_r": -0.023
           },
           "exam_kept": {
             "trades": 0,
@@ -2022,30 +2020,30 @@
         }
       },
       "review_stats": {
-        "losses": 339,
+        "losses": 335,
         "wins": 140,
         "loss_in_profit_half_r": 50.1,
-        "loss_in_profit_1r": 25.7,
-        "loss_never_in_profit": 32.4,
-        "loss_quick_2h": 42.2,
-        "win_near_sl_first": 39.3,
+        "loss_in_profit_1r": 26.6,
+        "loss_never_in_profit": 31.6,
+        "loss_quick_2h": 42.4,
+        "win_near_sl_first": 37.1,
         "avg_hours_win": 9.1,
         "avg_hours_loss": 5.1
       }
     },
     "focused": {
       "filtered": {
-        "trades": 49,
+        "trades": 52,
         "wins": 19,
-        "losses": 30,
+        "losses": 33,
         "expired": 0,
-        "win_rate": 38.8,
-        "net_r": -1.5,
-        "avg_r": -0.031,
-        "profit_factor": 0.95,
+        "win_rate": 36.5,
+        "net_r": -4.5,
+        "avg_r": -0.087,
+        "profit_factor": 0.86,
         "worst_losing_streak": 5,
         "max_drawdown_r": 7.5,
-        "net_usd": -4.5,
+        "net_usd": -13.5,
         "max_drawdown_usd": 22.5,
         "by_pair": {
           "EUR/USD": {
@@ -2063,17 +2061,17 @@
             "max_drawdown_usd": 0.0
           },
           "GBP/USD": {
-            "trades": 26,
-            "wins": 9,
-            "losses": 17,
+            "trades": 27,
+            "wins": 8,
+            "losses": 19,
             "expired": 0,
-            "win_rate": 34.6,
-            "net_r": -3.5,
-            "avg_r": -0.135,
-            "profit_factor": 0.79,
+            "win_rate": 29.6,
+            "net_r": -7.0,
+            "avg_r": -0.259,
+            "profit_factor": 0.63,
             "worst_losing_streak": 7,
             "max_drawdown_r": 7.0,
-            "net_usd": -10.5,
+            "net_usd": -21.0,
             "max_drawdown_usd": 21.0
           },
           "USD/JPY": {
@@ -2091,84 +2089,87 @@
             "max_drawdown_usd": 0.0
           },
           "XAU/USD": {
-            "trades": 23,
-            "wins": 10,
-            "losses": 13,
+            "trades": 25,
+            "wins": 11,
+            "losses": 14,
             "expired": 0,
-            "win_rate": 43.5,
-            "net_r": 2.0,
-            "avg_r": 0.087,
-            "profit_factor": 1.15,
+            "win_rate": 44.0,
+            "net_r": 2.5,
+            "avg_r": 0.1,
+            "profit_factor": 1.18,
             "worst_losing_streak": 3,
             "max_drawdown_r": 3.5,
-            "net_usd": 6.0,
+            "net_usd": 7.5,
             "max_drawdown_usd": 10.5
           }
         },
         "equity": [
-          1.5,
-          0.5,
-          -0.5,
+          -1.0,
+          -2.0,
+          -3.0,
+          -4.0,
+          -2.5,
+          -3.5,
+          -4.5,
+          -5.5,
+          -6.5,
+          -7.5,
+          -6.0,
+          -4.5,
+          -5.5,
+          -6.5,
+          -7.5,
+          -6.0,
+          -4.5,
+          -3.0,
           -1.5,
           -2.5,
-          -1.0,
+          -3.5,
+          -4.5,
+          -5.5,
+          -4.0,
+          -2.5,
+          -3.5,
+          -4.5,
+          -5.5,
+          -6.5,
+          -5.0,
+          -3.5,
           -2.0,
           -3.0,
           -4.0,
           -5.0,
           -6.0,
           -4.5,
+          -5.5,
+          -4.0,
+          -5.0,
+          -3.5,
+          -4.5,
+          -3.0,
+          -1.5,
+          -2.5,
+          -3.5,
+          -2.0,
           -3.0,
           -4.0,
           -5.0,
           -6.0,
-          -4.5,
-          -3.0,
-          -1.5,
-          0.0,
-          -1.0,
-          -2.0,
-          -3.0,
-          -4.0,
-          -2.5,
-          -1.0,
-          -2.0,
-          -3.0,
-          -4.0,
-          -5.0,
-          -3.5,
-          -2.0,
-          -0.5,
-          -1.5,
-          -2.5,
-          -3.5,
-          -4.5,
-          -3.0,
-          -4.0,
-          -2.5,
-          -3.5,
-          -2.0,
-          -3.0,
-          -1.5,
-          0.0,
-          -1.0,
-          -2.0,
-          -0.5,
-          -1.5
+          -4.5
         ]
       },
       "basic": {
-        "trades": 49,
+        "trades": 52,
         "wins": 19,
-        "losses": 30,
+        "losses": 33,
         "expired": 0,
-        "win_rate": 38.8,
-        "net_r": -1.5,
-        "avg_r": -0.031,
-        "profit_factor": 0.95,
+        "win_rate": 36.5,
+        "net_r": -4.5,
+        "avg_r": -0.087,
+        "profit_factor": 0.86,
         "worst_losing_streak": 5,
         "max_drawdown_r": 7.5,
-        "net_usd": -4.5,
+        "net_usd": -13.5,
         "max_drawdown_usd": 22.5,
         "by_pair": {
           "EUR/USD": {
@@ -2186,17 +2187,17 @@
             "max_drawdown_usd": 0.0
           },
           "GBP/USD": {
-            "trades": 26,
-            "wins": 9,
-            "losses": 17,
+            "trades": 27,
+            "wins": 8,
+            "losses": 19,
             "expired": 0,
-            "win_rate": 34.6,
-            "net_r": -3.5,
-            "avg_r": -0.135,
-            "profit_factor": 0.79,
+            "win_rate": 29.6,
+            "net_r": -7.0,
+            "avg_r": -0.259,
+            "profit_factor": 0.63,
             "worst_losing_streak": 7,
             "max_drawdown_r": 7.0,
-            "net_usd": -10.5,
+            "net_usd": -21.0,
             "max_drawdown_usd": 21.0
           },
           "USD/JPY": {
@@ -2214,70 +2215,73 @@
             "max_drawdown_usd": 0.0
           },
           "XAU/USD": {
-            "trades": 23,
-            "wins": 10,
-            "losses": 13,
+            "trades": 25,
+            "wins": 11,
+            "losses": 14,
             "expired": 0,
-            "win_rate": 43.5,
-            "net_r": 2.0,
-            "avg_r": 0.087,
-            "profit_factor": 1.15,
+            "win_rate": 44.0,
+            "net_r": 2.5,
+            "avg_r": 0.1,
+            "profit_factor": 1.18,
             "worst_losing_streak": 3,
             "max_drawdown_r": 3.5,
-            "net_usd": 6.0,
+            "net_usd": 7.5,
             "max_drawdown_usd": 10.5
           }
         },
         "equity": [
-          1.5,
-          0.5,
-          -0.5,
+          -1.0,
+          -2.0,
+          -3.0,
+          -4.0,
+          -2.5,
+          -3.5,
+          -4.5,
+          -5.5,
+          -6.5,
+          -7.5,
+          -6.0,
+          -4.5,
+          -5.5,
+          -6.5,
+          -7.5,
+          -6.0,
+          -4.5,
+          -3.0,
           -1.5,
           -2.5,
-          -1.0,
+          -3.5,
+          -4.5,
+          -5.5,
+          -4.0,
+          -2.5,
+          -3.5,
+          -4.5,
+          -5.5,
+          -6.5,
+          -5.0,
+          -3.5,
           -2.0,
           -3.0,
           -4.0,
           -5.0,
           -6.0,
           -4.5,
+          -5.5,
+          -4.0,
+          -5.0,
+          -3.5,
+          -4.5,
+          -3.0,
+          -1.5,
+          -2.5,
+          -3.5,
+          -2.0,
           -3.0,
           -4.0,
           -5.0,
           -6.0,
-          -4.5,
-          -3.0,
-          -1.5,
-          0.0,
-          -1.0,
-          -2.0,
-          -3.0,
-          -4.0,
-          -2.5,
-          -1.0,
-          -2.0,
-          -3.0,
-          -4.0,
-          -5.0,
-          -3.5,
-          -2.0,
-          -0.5,
-          -1.5,
-          -2.5,
-          -3.5,
-          -4.5,
-          -3.0,
-          -4.0,
-          -2.5,
-          -3.5,
-          -2.0,
-          -3.0,
-          -1.5,
-          0.0,
-          -1.0,
-          -2.0,
-          -0.5,
-          -1.5
+          -4.5
         ]
       },
       "score_buckets": [
@@ -2289,60 +2293,60 @@
         },
         {
           "band": "50 to 69",
-          "trades": 11,
-          "win_rate": 18.2,
-          "avg_r": -0.545
+          "trades": 13,
+          "win_rate": 23.1,
+          "avg_r": -0.423
         },
         {
           "band": "70 and above",
-          "trades": 38,
-          "win_rate": 44.7,
-          "avg_r": 0.118
+          "trades": 39,
+          "win_rate": 41.0,
+          "avg_r": 0.026
         }
       ],
       "time_analysis": {
-        "split": "2026-09-24T00:00:00Z",
+        "split": "2026-10-01T03:00:00Z",
         "practice": {
-          "trades": 27,
-          "win_rate": 37.0,
-          "net_r": -2.0,
-          "avg_r": -0.074
+          "trades": 29,
+          "win_rate": 31.0,
+          "net_r": -6.5,
+          "avg_r": -0.224
         },
         "exam": {
-          "trades": 22,
-          "win_rate": 40.9,
-          "net_r": 0.5,
-          "avg_r": 0.023
+          "trades": 23,
+          "win_rate": 43.5,
+          "net_r": 2.0,
+          "avg_r": 0.087
         },
         "by_session": [
           {
             "name": "Asian",
             "practice": {
               "trades": 15,
-              "win_rate": 33.3,
-              "net_r": -2.5,
-              "avg_r": -0.167
+              "win_rate": 26.7,
+              "net_r": -5.0,
+              "avg_r": -0.333
             },
             "exam": {
-              "trades": 13,
-              "win_rate": 38.5,
-              "net_r": -0.5,
-              "avg_r": -0.038
+              "trades": 15,
+              "win_rate": 40.0,
+              "net_r": 0.0,
+              "avg_r": 0.0
             }
           },
           {
             "name": "London",
             "practice": {
-              "trades": 12,
-              "win_rate": 41.7,
-              "net_r": 0.5,
-              "avg_r": 0.042
+              "trades": 14,
+              "win_rate": 35.7,
+              "net_r": -1.5,
+              "avg_r": -0.107
             },
             "exam": {
-              "trades": 9,
-              "win_rate": 44.4,
-              "net_r": 1.0,
-              "avg_r": 0.111
+              "trades": 8,
+              "win_rate": 50.0,
+              "net_r": 2.0,
+              "avg_r": 0.25
             }
           },
           {
@@ -2395,10 +2399,10 @@
           {
             "name": "Mon",
             "practice": {
-              "trades": 5,
-              "win_rate": 20.0,
-              "net_r": -2.5,
-              "avg_r": -0.5
+              "trades": 6,
+              "win_rate": 16.7,
+              "net_r": -3.5,
+              "avg_r": -0.583
             },
             "exam": {
               "trades": 6,
@@ -2425,16 +2429,16 @@
           {
             "name": "Wed",
             "practice": {
-              "trades": 4,
-              "win_rate": 25.0,
-              "net_r": -1.5,
-              "avg_r": -0.375
+              "trades": 6,
+              "win_rate": 16.7,
+              "net_r": -3.5,
+              "avg_r": -0.583
             },
             "exam": {
-              "trades": 4,
-              "win_rate": 25.0,
-              "net_r": -1.5,
-              "avg_r": -0.375
+              "trades": 5,
+              "win_rate": 40.0,
+              "net_r": 0.0,
+              "avg_r": 0.0
             }
           },
           {
@@ -2455,10 +2459,10 @@
           {
             "name": "Fri",
             "practice": {
-              "trades": 6,
-              "win_rate": 33.3,
-              "net_r": -1.0,
-              "avg_r": -0.167
+              "trades": 5,
+              "win_rate": 20.0,
+              "net_r": -2.5,
+              "avg_r": -0.5
             },
             "exam": {
               "trades": 4,
@@ -2503,15 +2507,15 @@
             "name": "GBP/USD",
             "practice": {
               "trades": 16,
-              "win_rate": 31.2,
-              "net_r": -3.5,
-              "avg_r": -0.219
+              "win_rate": 25.0,
+              "net_r": -6.0,
+              "avg_r": -0.375
             },
             "exam": {
-              "trades": 10,
-              "win_rate": 40.0,
-              "net_r": 0.0,
-              "avg_r": 0.0
+              "trades": 11,
+              "win_rate": 36.4,
+              "net_r": -1.0,
+              "avg_r": -0.091
             }
           },
           {
@@ -2532,16 +2536,16 @@
           {
             "name": "XAU/USD",
             "practice": {
-              "trades": 11,
-              "win_rate": 45.5,
-              "net_r": 1.5,
-              "avg_r": 0.136
+              "trades": 13,
+              "win_rate": 38.5,
+              "net_r": -0.5,
+              "avg_r": -0.038
             },
             "exam": {
               "trades": 12,
-              "win_rate": 41.7,
-              "net_r": 0.5,
-              "avg_r": 0.042
+              "win_rate": 50.0,
+              "net_r": 3.0,
+              "avg_r": 0.25
             }
           }
         ],
@@ -2555,10 +2559,10 @@
             "avg_r": null
           },
           "exam_all": {
-            "trades": 22,
-            "win_rate": 40.9,
-            "net_r": 0.5,
-            "avg_r": 0.023
+            "trades": 23,
+            "win_rate": 43.5,
+            "net_r": 2.0,
+            "avg_r": 0.087
           },
           "exam_kept": {
             "trades": 0,
@@ -2572,15 +2576,15 @@
         }
       },
       "review_stats": {
-        "losses": 30,
+        "losses": 33,
         "wins": 19,
-        "loss_in_profit_half_r": 50.0,
-        "loss_in_profit_1r": 16.7,
-        "loss_never_in_profit": 23.3,
-        "loss_quick_2h": 20.0,
-        "win_near_sl_first": 42.1,
-        "avg_hours_win": 8.7,
-        "avg_hours_loss": 10.2
+        "loss_in_profit_half_r": 51.5,
+        "loss_in_profit_1r": 15.2,
+        "loss_never_in_profit": 21.2,
+        "loss_quick_2h": 24.2,
+        "win_near_sl_first": 36.8,
+        "avg_hours_win": 8.9,
+        "avg_hours_loss": 10.3
       }
     }
   },
@@ -2593,15 +2597,15 @@
     },
     {
       "band": "50 to 69",
-      "trades": 126,
-      "win_rate": 30.2,
-      "avg_r": -0.179
+      "trades": 128,
+      "win_rate": 30.5,
+      "avg_r": -0.164
     },
     {
       "band": "70 and above",
       "trades": 672,
-      "win_rate": 37.8,
-      "avg_r": -0.006
+      "win_rate": 37.2,
+      "avg_r": -0.021
     }
   ]
 }
