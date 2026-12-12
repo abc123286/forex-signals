@@ -1,20 +1,20 @@
-# Weekly research - 2026-12-10
+# Weekly research - 2026-12-12
 
 Same rules as the live bots, re-tested on the research library with the newest week added. Fair counting shown (cautious in the JSON). Results are in R (1R = the risk of one trade). Not financial advice.
 
 ## Price library
 
-- EUR/USD: 42443 candles 2020-01-30 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- GBP/USD: 42487 candles 2020-01-30 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- USD/JPY: 42438 candles 2020-01-29 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- XAU/USD: 40530 candles 2020-01-24 -> 2026-12-10 08:00:00+00:00 (+79 new)
-- AUD/USD: 42455 candles 2020-01-29 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- NZD/USD: 42473 candles 2020-01-29 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- USD/CAD: 42475 candles 2020-01-29 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- USD/CHF: 42455 candles 2020-01-29 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- EUR/JPY: 37615 candles 2020-11-10 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- GBP/JPY: 22818 candles 2023-03-31 -> 2026-12-10 08:00:00+00:00 (+83 new)
-- EUR/GBP: 42487 candles 2020-01-30 -> 2026-12-10 08:00:00+00:00 (+83 new)
+- EUR/USD: 42480 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- GBP/USD: 42524 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- USD/JPY: 42475 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- XAU/USD: 40566 candles 2020-01-24 -> 2026-12-11 21:00:00+00:00 (+36 new)
+- AUD/USD: 42492 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- NZD/USD: 42510 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- USD/CAD: 42512 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- USD/CHF: 42492 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- EUR/JPY: 37652 candles 2020-11-10 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- GBP/JPY: 22855 candles 2023-03-31 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- EUR/GBP: 42524 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+37 new)
 
 ## Forex signals (main bot) - its own weekly backtest
 
@@ -31,20 +31,20 @@ Period 2023-06-14 -> 2026-12-04
 
 | Pairs | Whole period | Last 52 weeks | Last 13 weeks | Beats random | Pairs + |
 |---|---|---|---|---|---|
-| Its own pairs | +42.0R / 451 trades | +27.6R / 58 trades | +9.6R / 13 trades | 92.7% | 2/3 |
-| Other pairs (check) | -40.3R / 778 trades | +26.5R / 115 trades | +2.3R / 20 trades | 20.8% | 2/7 |
+| Its own pairs | +42.0R / 451 trades | +28.4R / 56 trades | +9.6R / 13 trades | 92.7% | 2/3 |
+| Other pairs (check) | -40.3R / 778 trades | +27.6R / 114 trades | +2.3R / 20 trades | 20.8% | 2/7 |
 
 Per pair (whole period, fair): EUR/USD -7.3R, GBP/USD +24.6R, USD/JPY +24.7R
 
-Live demo so far: no finished trades yet (pending 0, open 0)
+Live demo so far: no finished trades yet (pending 2, open 1)
 
 ## Forex signals 3 - fair value gap
 
 | Pairs | Whole period | Last 52 weeks | Last 13 weeks | Beats random | Pairs + |
 |---|---|---|---|---|---|
-| Its own pairs | +79.2R / 1815 trades | +41.5R / 245 trades | +16.3R / 67 trades | 98.7% | 4/4 |
-| Other pairs (check) | +22.8R / 2582 trades | -27.6R / 392 trades | +6.1R / 95 trades | 82.6% | 5/6 |
+| Its own pairs | +75.1R / 1819 trades | +36.6R / 247 trades | +12.3R / 68 trades | 98.0% | 4/4 |
+| Other pairs (check) | +17.6R / 2587 trades | -32.6R / 394 trades | -1.0R / 99 trades | 83.9% | 5/6 |
 
-Per pair (whole period, fair): GBP/USD +8.1R, USD/CAD +9.2R, NZD/USD +43.1R, EUR/GBP +18.7R
+Per pair (whole period, fair): GBP/USD +6.0R, USD/CAD +8.2R, NZD/USD +42.1R, EUR/GBP +18.7R
 
-Live demo so far: 2 finished, 1 wins (50.0%), total +0.84R, pending 1, open 0
+Live demo so far: 5 finished, 1 wins (20.0%), total -2.25R, pending 1, open 2

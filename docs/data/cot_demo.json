@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:57:24Z",
+ "generated": "2026-12-12T06:45:44Z",
  "note": "",
  "live_start": "2026-12-14T00:00:00Z",
  "rules": {
@@ -22,7 +22,21 @@
    "hit_SL_%": 30.7
   }
  },
- "upcoming": [],
+ "upcoming": [
+  {
+   "pair": "USD/CHF",
+   "dir": "BUY",
+   "week_of": "2026-12-14",
+   "entry_time": "Mon 14 Dec 08:00 MYT",
+   "atr": 0.00615,
+   "sl_pips": 92.3,
+   "tp_pips": 184.6,
+   "big_traders_net_%": -14.5,
+   "late_report": false,
+   "gold_warning": false,
+   "ref_price": 0.86274
+  }
+ ],
  "versions": {
   "monday": {
    "trades": [],
@@ -53,6 +67,13 @@
    }
   }
  },
- "first_seen": {},
- "planned": {}
+ "first_seen": {
+  "USD/CHF|2026-12-14": "2026-12-12T06:45:44Z"
+ },
+ "planned": {
+  "USD/CHF|2026-12-14": {
+   "atr": 0.006153000000000003,
+   "planned_at": "2026-12-12T06:45:44Z"
+  }
+ }
 }
