@@ -1,0 +1,31 @@
+{
+ "fake_prices": false,
+ "trades": 391,
+ "window": "2021-01-04 -> 2025-03-24",
+ "base_total_R": 42.8,
+ "N1 close 1h before any red news": {
+  "total_R": -4.9,
+  "vs_base": -47.7,
+  "win_%": 46.8,
+  "trades_changed": 350,
+  "bootstrap_improves_%": 0.2,
+  "improvement_halves": [
+   -12.8,
+   -34.9
+  ],
+  "PASS": false
+ },
+ "N2 close 1h before central-bank decisions": {
+  "total_R": 29.7,
+  "vs_base": -13.1,
+  "win_%": 51.4,
+  "trades_changed": 55,
+  "bootstrap_improves_%": 3.64,
+  "improvement_halves": [
+   -6.7,
+   -6.3
+  ],
+  "PASS": false
+ },
+ "base_win_%": 51.9
+}

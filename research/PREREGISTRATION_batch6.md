@@ -63,3 +63,17 @@ Extra check after the run (not in the rule): a week-long hold pays overnight swa
 Adding 3 / 5 / 8 extra pips per trade (gold 1.5 / 2.5 / 4 $) → +38.1 / +23.7 / +2.0R, and the 2021–Apr 2023
 half turns NEGATIVE (−4.8 / −9.2 / −15.7). So after realistic holding costs K1 no longer passes.
 Verdict: not proven; forward-track only if the user wants.
+
+## Batch 6d — signal 2 (weekly COT) with a news rule — rules fixed BEFORE running (2026-12-12, user asked)
+Base = live signal 2: C3 signal, 7 pairs (no gold), entry Monday 00:00 UTC, SL 1.5 ATR, TP 2R, close Friday 15:00 UTC.
+News = research/ff_calendar_high.csv.gz (high impact), which only runs to early Apr 2025, so the window is all
+signal-2 trades starting Feb 2021 → 24 Mar 2025. Halves split at 1 Apr 2023.
+- **N1:** close the trade at the open of the hour that starts 1 hour before ANY red news for either currency of
+  the pair (e.g. USD or CHF for USD/CHF), if that comes before SL/TP/Friday.
+- **N2:** same, but only for central-bank rate decisions (Fed, ECB, BoE, BoJ, SNB, RBA, RBNZ, BoC).
+Compared trade-by-trade with the base on the same trades. Pass (all): total R higher than base; paired bootstrap
+(5,000 resamples of the per-trade differences) shows an improvement in ≥ 99%; the improvement is positive in both halves.
+### 6d result (2026-12-12): both FAIL — news rules made signal 2 worse
+391 trades (Jan 2021 → Mar 2025), base +42.8R (51.9% wins). N1 (any red news): −4.9R (−47.7R vs base, 350 of 391
+trades cut short, worse in both halves). N2 (central-bank decisions): +29.7R (−13.1R vs base, worse in both halves).
+Fake prices: no systematic effect. Decision: no change to signal 2.
