@@ -4,28 +4,28 @@ Same rules as the live bots, re-tested on the research library with the newest w
 
 ## Price library
 
-- EUR/USD: 42480 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- GBP/USD: 42524 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- USD/JPY: 42475 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- XAU/USD: 40566 candles 2020-01-24 -> 2026-12-11 21:00:00+00:00 (+36 new)
-- AUD/USD: 42492 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- NZD/USD: 42510 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- USD/CAD: 42512 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- USD/CHF: 42492 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- EUR/JPY: 37652 candles 2020-11-10 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- GBP/JPY: 22855 candles 2023-03-31 -> 2026-12-11 21:00:00+00:00 (+37 new)
-- EUR/GBP: 42524 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+37 new)
+- EUR/USD: 42480 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- GBP/USD: 42524 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- USD/JPY: 42475 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- XAU/USD: 40566 candles 2020-01-24 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- AUD/USD: 42492 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- NZD/USD: 42510 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- USD/CAD: 42512 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- USD/CHF: 42492 candles 2020-01-29 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- EUR/JPY: 37652 candles 2020-11-10 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- GBP/JPY: 22855 candles 2023-03-31 -> 2026-12-11 21:00:00+00:00 (+0 new)
+- EUR/GBP: 42524 candles 2020-01-30 -> 2026-12-11 21:00:00+00:00 (+0 new)
 
 ## Forex signals (main bot) - its own weekly backtest
 
-Period 2023-06-14 -> 2026-12-04
+Period 2023-06-23 -> 2026-12-11
 
 | Level | Trades | Win % | Total |
 |---|---|---|---|
-| low | 156 | 50.0 | +0.0R |
-| moderate | 373 | 37.9 | -18.89R |
-| high | 760 | 32.5 | -19.0R |
-| focused | 91 | 42.2 | +5.61R |
+| low | 157 | 50.3 | +1.0R |
+| moderate | 372 | 38.5 | -12.89R |
+| high | 761 | 32.6 | -17.0R |
+| focused | 93 | 42.4 | +6.11R |
 
 ## Forex signals 2 - order block
 
