@@ -3555,7 +3555,7 @@
       "currency": "USD",
       "impact": "High",
       "title": "PPI m/m",
-      "forecast": "-0.2%",
+      "forecast": "-0.1%",
       "previous": "0.3%"
     },
     {
@@ -3579,7 +3579,7 @@
       "currency": "EUR",
       "impact": "Medium",
       "title": "French Flash Manufacturing PMI",
-      "forecast": "48.0",
+      "forecast": "47.9",
       "previous": "47.9"
     },
     {
@@ -3603,7 +3603,7 @@
       "currency": "EUR",
       "impact": "Medium",
       "title": "German Flash Services PMI",
-      "forecast": "54.7",
+      "forecast": "54.6",
       "previous": "54.0"
     },
     {
@@ -3651,7 +3651,7 @@
       "currency": "AUD",
       "impact": "High",
       "title": "Employment Change",
-      "forecast": "20.5K",
+      "forecast": "23.0K",
       "previous": "-43.5K"
     },
     {
@@ -3683,7 +3683,7 @@
       "currency": "GBP",
       "impact": "High",
       "title": "MPC Official Bank Rate Votes",
-      "forecast": "6-0-3",
+      "forecast": "5-0-4",
       "previous": "9-0-0"
     },
     {
@@ -3715,7 +3715,7 @@
       "currency": "USD",
       "impact": "Medium",
       "title": "Philly Fed Manufacturing Index",
-      "forecast": "11.8",
+      "forecast": "12.3",
       "previous": "6.3"
     },
     {
@@ -3755,7 +3755,7 @@
       "currency": "GBP",
       "impact": "Medium",
       "title": "Retail Sales m/m",
-      "forecast": "-0.2%",
+      "forecast": "-0.3%",
       "previous": "0.7%"
     },
     {
@@ -3783,7 +3783,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-14T21:00:43Z",
+  "updated": "2026-12-14T21:50:29Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
