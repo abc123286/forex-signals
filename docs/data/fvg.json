@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:00:38Z",
+ "updated": "2026-12-14T20:00:34Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -41,7 +41,7 @@
   "win_rate": 14.3,
   "total_r": -4.32,
   "avg_r": -0.617,
-  "pending": 1,
+  "pending": 2,
   "open": 0
  },
  "news_check": {
@@ -224,6 +224,19 @@
    "net_pips": -29.7,
    "r": -1.03,
    "near_news": false
+  },
+  {
+   "id": "USDCAD-2026121416",
+   "pair": "USD/CAD",
+   "dir": "BUY",
+   "created": "2026-12-14T20:00:00Z",
+   "entry": 1.44235,
+   "sl": 1.439889,
+   "tp": 1.447271,
+   "sl_pips": 24.6,
+   "tp_pips": 49.2,
+   "valid_until": "2026-12-18T04:00:00Z",
+   "status": "pending"
   }
  ],
  "news_history": [
