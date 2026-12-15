@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:00:28Z",
+ "updated": "2026-12-15T12:10:19Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -32,13 +32,13 @@
   "win_rate": "about 38-42%"
  },
  "stats": {
-  "closed": 0,
-  "wins": 0,
-  "win_rate": null,
-  "total_r": 0,
-  "avg_r": null,
+  "closed": 1,
+  "wins": 1,
+  "win_rate": 100.0,
+  "total_r": 1.98,
+  "avg_r": 1.98,
   "pending": 2,
-  "open": 1
+  "open": 0
  },
  "news_check": {
   "near_news": {
@@ -47,9 +47,9 @@
    "total_r": 0
   },
   "away_from_news": {
-   "closed": 0,
-   "win_rate": null,
-   "total_r": 0
+   "closed": 1,
+   "win_rate": 100.0,
+   "total_r": 1.98
   }
  },
  "trades": [
@@ -105,9 +105,13 @@
    "sl_pips": 37.8,
    "tp_pips": 75.6,
    "valid_until": "2026-12-15T20:00:00Z",
-   "status": "open",
+   "status": "win",
    "filled_at": "2026-12-11T07:00:00Z",
    "fill_price": 161.2838,
+   "closed_at": "2026-12-15T12:00:00Z",
+   "exit_price": 162.039584,
+   "net_pips": 74.8,
+   "r": 1.98,
    "near_news": false
   }
  ],
