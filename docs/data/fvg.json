@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:10:19Z",
+ "updated": "2026-12-15T13:00:35Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -37,13 +37,13 @@
   "win_rate": "about 38-40%"
  },
  "stats": {
-  "closed": 7,
-  "wins": 1,
-  "win_rate": 14.3,
-  "total_r": -4.32,
-  "avg_r": -0.617,
+  "closed": 8,
+  "wins": 2,
+  "win_rate": 25.0,
+  "total_r": -3.94,
+  "avg_r": -0.493,
   "pending": 0,
-  "open": 1
+  "open": 0
  },
  "news_check": {
   "near_news": {
@@ -52,9 +52,9 @@
    "total_r": 0
   },
   "away_from_news": {
-   "closed": 7,
-   "win_rate": 14.3,
-   "total_r": -4.32
+   "closed": 8,
+   "win_rate": 25.0,
+   "total_r": -3.94
   }
  },
  "trades": [
@@ -238,9 +238,14 @@
    "sl_pips": 24.6,
    "tp_pips": 49.2,
    "valid_until": "2026-12-18T04:00:00Z",
-   "status": "open",
+   "status": "news",
    "filled_at": "2026-12-14T20:00:00Z",
    "fill_price": 1.44235,
+   "closed_at": "2026-12-15T12:00:00Z",
+   "exit_price": 1.44339,
+   "net_pips": 9.4,
+   "r": 0.38,
+   "note": "closed before red news (USD Core PPI m/m, Tue 15 Dec, 09:30 PM MYT) - news rule",
    "near_news": false
   }
  ],
