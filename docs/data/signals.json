@@ -3527,14 +3527,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-15T19:20:00Z",
-      "currency": "CAD",
-      "impact": "Medium",
-      "title": "BOC Gov Macklem Speaks",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-16T07:00:00Z",
       "currency": "GBP",
       "impact": "High",
@@ -3751,7 +3743,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-15T21:00:25Z",
+  "updated": "2026-12-15T21:20:18Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
