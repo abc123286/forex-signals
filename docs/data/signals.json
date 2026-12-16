@@ -3527,14 +3527,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-16T21:45:00Z",
-      "currency": "NZD",
-      "impact": "High",
-      "title": "GDP q/q",
-      "forecast": "0.5%",
-      "previous": "0.2%"
-    },
-    {
       "time": "2026-12-17T00:30:00Z",
       "currency": "AUD",
       "impact": "High",
@@ -3671,7 +3663,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-16T23:00:27Z",
+  "updated": "2026-12-16T23:50:18Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
