@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:20:16Z",
+ "updated": "2026-12-16T08:00:31Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -25,7 +25,8 @@
   "EURUSD-2026121012|2026-12-15T13:00:00Z|pause",
   "GBPUSD-2026121012|2026-12-15T13:00:00Z|pause",
   "EURUSD-2026121012|2026-12-15T13:00:00Z|resume",
-  "GBPUSD-2026121012|2026-12-15T13:00:00Z|resume"
+  "GBPUSD-2026121012|2026-12-15T13:00:00Z|resume",
+  "GBPUSD-2026121604|2026-12-16T06:00:00Z|pause"
  ],
  "rules": "SMC order block, 4H, limit at the order block edge, SL beyond it + 0.25 ATR, TP 2R, valid 20 candles, max 30 candles, one trade per pair. News rule (since 7 Dec 2026): no fills from 1h before to 2h after red news for the pair. DEMO ONLY.",
  "backtest": {
@@ -41,7 +42,7 @@
   "win_rate": 100.0,
   "total_r": 1.98,
   "avg_r": 1.98,
-  "pending": 0,
+  "pending": 1,
   "open": 0
  },
  "news_check": {
@@ -119,6 +120,19 @@
    "net_pips": 74.8,
    "r": 1.98,
    "near_news": false
+  },
+  {
+   "id": "GBPUSD-2026121604",
+   "pair": "GBP/USD",
+   "dir": "SELL",
+   "created": "2026-12-16T08:00:00Z",
+   "entry": 1.28381,
+   "sl": 1.287135,
+   "tp": 1.277159,
+   "sl_pips": 33.3,
+   "tp_pips": 66.5,
+   "valid_until": "2026-12-21T12:00:00Z",
+   "status": "pending"
   }
  ],
  "news_history": [
