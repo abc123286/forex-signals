@@ -3671,40 +3671,40 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-16T22:00:25Z",
+  "updated": "2026-12-16T23:00:27Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.06673,
+      "price": 1.0669,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 19.9,
-      "adx": 41.1,
-      "atr_pips": 11.1,
+      "rsi": 21.9,
+      "adx": 41.8,
+      "atr_pips": 10.8,
       "high_48h": 1.07793,
       "low_48h": 1.06622
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27576,
+      "price": 1.2759,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 38.1,
-      "adx": 46.5,
-      "atr_pips": 15.6,
+      "rsi": 38.9,
+      "adx": 46.0,
+      "atr_pips": 15.7,
       "high_48h": 1.28641,
       "low_48h": 1.27293
     },
     {
       "pair": "USD/JPY",
-      "price": 162.217,
+      "price": 162.242,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 59.8,
-      "adx": 23.0,
+      "rsi": 61.0,
+      "adx": 21.6,
       "atr_pips": 11.9,
       "high_48h": 162.271,
       "low_48h": 161.665
@@ -3722,7 +3722,7 @@
       "low_48h": 3613.89
     }
   ],
-  "snapshot_time": "2026-12-16T22:00:25Z",
+  "snapshot_time": "2026-12-16T23:00:27Z",
   "news_log": [
     {
       "time": "2026-11-30T01:05:00Z",
