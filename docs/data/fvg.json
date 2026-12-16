@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:50:17Z",
+ "updated": "2026-12-16T12:00:31Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -42,7 +42,7 @@
   "win_rate": 25.0,
   "total_r": -3.94,
   "avg_r": -0.493,
-  "pending": 0,
+  "pending": 1,
   "open": 0
  },
  "news_check": {
@@ -247,6 +247,19 @@
    "r": 0.38,
    "note": "closed before red news (USD Core PPI m/m, Tue 15 Dec, 09:30 PM MYT) - news rule",
    "near_news": false
+  },
+  {
+   "id": "GBPUSD-2026121608",
+   "pair": "GBP/USD",
+   "dir": "SELL",
+   "created": "2026-12-16T12:00:00Z",
+   "entry": 1.27909,
+   "sl": 1.282684,
+   "tp": 1.271902,
+   "sl_pips": 35.9,
+   "tp_pips": 71.9,
+   "valid_until": "2026-12-21T16:00:00Z",
+   "status": "pending"
   }
  ],
  "news_history": [
