@@ -3527,22 +3527,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-16T08:15:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "French Flash Manufacturing PMI",
-      "forecast": "47.9",
-      "previous": "47.9"
-    },
-    {
-      "time": "2026-12-16T08:15:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "French Flash Services PMI",
-      "forecast": "48.1",
-      "previous": "46.6"
-    },
-    {
       "time": "2026-12-16T08:30:00Z",
       "currency": "EUR",
       "impact": "Medium",
@@ -3735,7 +3719,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-16T10:00:29Z",
+  "updated": "2026-12-16T10:20:19Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
