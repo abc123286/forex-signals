@@ -3527,22 +3527,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-16T08:30:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "German Flash Manufacturing PMI",
-      "forecast": "54.8",
-      "previous": "55.0"
-    },
-    {
-      "time": "2026-12-16T08:30:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "German Flash Services PMI",
-      "forecast": "54.6",
-      "previous": "54.0"
-    },
-    {
       "time": "2026-12-16T09:30:00Z",
       "currency": "GBP",
       "impact": "Medium",
@@ -3719,7 +3703,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-16T10:20:19Z",
+  "updated": "2026-12-16T10:30:32Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
