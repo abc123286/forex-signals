@@ -1,0 +1,5 @@
+base (all dips): 109 trades, 6.9R, 66.1% wins
+news dips: 26 (as trades: 1.2R, 65.4% wins, avg 0.045R)
+kept normal dips: 83 trades, 5.7R, 66.3% wins, avg 0.069R
+beats random removal: 57.48% | halves kept vs expected-at-random: [(3.4, 5.5), (2.4, -0.6)]
+FAIL

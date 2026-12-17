@@ -50,3 +50,15 @@ base on the same window; beats 5,000 random removals of the same number of trade
 ### 8b result: FAIL (no change). 267 add-on trades in the window, +19.7R. News-driven dips: 80 trades, +1.4R,
 57.5% wins (avg +0.02R); no-news dips: 187 trades, +18.3R, 67.4% wins (avg +0.10R). News dips are weaker, as the user
 suspected, but still slightly positive, so skipping them lowers the total; beats random removal only 83.5%.
+
+## Batch 8c — the same news rule on NEW data (Apr 2025 → Nov 2026) — fixed BEFORE running (2026-12-17)
+News source: public GitHub project janickfarrell/newfac (nightly Forex Factory calendar CSV, times in UTC), high-impact
+rows from 2025 on saved as research/data/ff_calendar_high_2025_2026.csv.gz. Checked against the trusted archive for
+Jan 2023 → Mar 2025: 95.5% of trusted events have an identical time+currency row (97.2% within 1 hour).
+Window: add-on trades (2-ATR stop version) in weeks 7 Apr 2025 → 30 Nov 2026. Same rule N and same pass test as 8b
+(kept total higher than base; beats 5,000 random removals ≥ 99%; better in both halves of the window, split 1 Jan 2026).
+### 8c result: FAIL (no change). Apr 2025 → Nov 2026: 109 add-on trades, +6.9R, 66.1% wins. News dips: 26, +1.2R
+(65.4% wins, avg +0.045R); normal dips: 83, +5.7R (66.3% wins, avg +0.069R). Beats random removal 57.5%.
+Both windows together (Feb 2021 → Nov 2026): news dips 106 trades avg about +0.025R, normal dips 271 trades avg about
++0.09R — news dips are consistently a bit weaker, but the difference is not proven. The live add-on keeps the user's
+"skip news dips" choice (it costs little either way).
