@@ -59,6 +59,13 @@ def main():
                 continue
             d = row[i_date].strip()
             rows[(d, ccy)] = [d, ccy] + [int(float(row[i].strip() or 0)) for i in (i_ncl, i_ncs, i_nrl, i_nrs, i_oi)]
+    try:                                      # keep older years already saved (added once by get_old_data.py)
+        with gzip.open(OUT, "rt") as f:
+            for r in csv.DictReader(f):
+                if r["date"] < "2018-01-01":
+                    rows.setdefault((r["date"], r["ccy"]), [r["date"], r["ccy"]] + [int(r[k]) for k in ("nc_long", "nc_short", "nr_long", "nr_short", "oi")])
+    except Exception:
+        pass
     out = sorted(rows.values())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with gzip.open(OUT, "wt", newline="") as f:
