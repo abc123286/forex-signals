@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T20:01:52Z",
+ "generated": "2026-12-17T06:41:38Z",
  "note": "",
  "live_start": "2026-12-14T00:00:00Z",
  "rules": {
@@ -22,27 +22,36 @@
    "hit_SL_%": 30.7
   }
  },
- "upcoming": [
-  {
-   "pair": "USD/CHF",
-   "dir": "BUY",
-   "week_of": "2026-12-14",
-   "entry_time": "Mon 14 Dec 08:00 MYT",
-   "atr": 0.00615,
-   "sl_pips": 92.3,
-   "tp_pips": 184.6,
-   "big_traders_net_%": -14.5,
-   "late_report": false,
-   "gold_warning": false,
-   "ref_price": 0.86274
-  }
- ],
+ "upcoming": [],
  "versions": {
   "monday": {
-   "trades": [],
+   "trades": [
+    {
+     "pair": "USD/CHF",
+     "dir": "BUY",
+     "week_of": "2026-12-14",
+     "entry_time": "Mon 14 Dec 08:00 MYT",
+     "atr": 0.00615,
+     "sl_pips": 92.3,
+     "tp_pips": 184.6,
+     "big_traders_net_%": -14.5,
+     "late_report": false,
+     "gold_warning": false,
+     "entry": 0.86271,
+     "sl": 0.85348,
+     "tp": 0.88117,
+     "status": "open",
+     "close_by": "Mon 21 Dec 08:00 MYT",
+     "exit": 0.87278,
+     "exit_time": "Thu 17 Dec 14:00 MYT",
+     "how": "",
+     "r": 1.08,
+     "pips": 99.7
+    }
+   ],
    "stats": {
     "closed": 0,
-    "open": 0,
+    "open": 1,
     "wins": 0,
     "losses": 0,
     "win_%": null,
@@ -53,10 +62,33 @@
    }
   },
   "friday": {
-   "trades": [],
+   "trades": [
+    {
+     "pair": "USD/CHF",
+     "dir": "BUY",
+     "week_of": "2026-12-14",
+     "entry_time": "Mon 14 Dec 08:00 MYT",
+     "atr": 0.00615,
+     "sl_pips": 92.3,
+     "tp_pips": 184.6,
+     "big_traders_net_%": -14.5,
+     "late_report": false,
+     "gold_warning": false,
+     "entry": 0.86271,
+     "sl": 0.85348,
+     "tp": 0.88117,
+     "status": "open",
+     "close_by": "Fri 18 Dec 23:00 MYT",
+     "exit": 0.87278,
+     "exit_time": "Thu 17 Dec 14:00 MYT",
+     "how": "",
+     "r": 1.08,
+     "pips": 99.7
+    }
+   ],
    "stats": {
     "closed": 0,
-    "open": 0,
+    "open": 1,
     "wins": 0,
     "losses": 0,
     "win_%": null,
