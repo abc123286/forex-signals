@@ -1,0 +1,78 @@
+{
+ "generated": "2026-12-17T06:09:21Z",
+ "fake_prices": true,
+ "M1 momentum, look-back 1 month(s)": {
+  "months": 82,
+  "trades": 317,
+  "win_%": 41.6,
+  "total_R": 8.0,
+  "halves (unseen 2020-23, 2023-26)": [
+   -8.8,
+   16.7
+  ],
+  "beats_random_%": 43.1,
+  "worst_trade_R": -1.01,
+  "PASS": false
+ },
+ "M3 momentum, look-back 3 month(s)": {
+  "months": 80,
+  "trades": 308,
+  "win_%": 46.1,
+  "total_R": 55.4,
+  "halves (unseen 2020-23, 2023-26)": [
+   34.8,
+   20.7
+  ],
+  "beats_random_%": 98.4,
+  "worst_trade_R": -1.02,
+  "PASS": false
+ },
+ "L1 London breakout, TP 1R": {
+  "trades": 9882,
+  "win_%": 47.7,
+  "total": -576.6,
+  "halves (unseen 2020-23, 2023-26)": [
+   -201.6,
+   -375.0
+  ],
+  "beats_coin_flip_%": 20.6,
+  "per_market": {
+   "EUR/USD": -87.4,
+   "GBP/USD": -47.4,
+   "USD/JPY": -53.7,
+   "AUD/USD": 28.4,
+   "NZD/USD": -41.9,
+   "USD/CAD": -74.5,
+   "USD/CHF": -110.5,
+   "EUR/JPY": -35.1,
+   "GBP/JPY": -13.6,
+   "EUR/GBP": -141.0
+  },
+  "markets_positive": "1/10",
+  "PASS": false
+ },
+ "L2 London breakout, TP 2R": {
+  "trades": 9882,
+  "win_%": 44.4,
+  "total": -463.3,
+  "halves (unseen 2020-23, 2023-26)": [
+   -153.2,
+   -310.1
+  ],
+  "beats_coin_flip_%": 17.4,
+  "per_market": {
+   "EUR/USD": -82.4,
+   "GBP/USD": -49.6,
+   "USD/JPY": -21.4,
+   "AUD/USD": 26.6,
+   "NZD/USD": -39.8,
+   "USD/CAD": -57.9,
+   "USD/CHF": -106.5,
+   "EUR/JPY": -23.6,
+   "GBP/JPY": 0.2,
+   "EUR/GBP": -108.8
+  },
+  "markets_positive": "2/10",
+  "PASS": false
+ }
+}
