@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:00:27Z",
+ "updated": "2026-12-17T00:00:36Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -44,7 +44,7 @@
   "win_rate": 25.0,
   "total_r": -3.94,
   "avg_r": -0.493,
-  "pending": 1,
+  "pending": 2,
   "open": 0
  },
  "news_check": {
@@ -261,6 +261,19 @@
    "sl_pips": 36.0,
    "tp_pips": 72.0,
    "valid_until": "2026-12-21T16:00:00Z",
+   "status": "pending"
+  },
+  {
+   "id": "EURGBP-2026121620",
+   "pair": "EUR/GBP",
+   "dir": "SELL",
+   "created": "2026-12-17T00:00:00Z",
+   "entry": 0.83703,
+   "sl": 0.837895,
+   "tp": 0.8353,
+   "sl_pips": 8.6,
+   "tp_pips": 17.3,
+   "valid_until": "2026-12-22T04:00:00Z",
    "status": "pending"
   }
  ],
