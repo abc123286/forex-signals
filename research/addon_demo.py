@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-SIGNAL 2 ADD-ON (record-only, NO alerts). Runs every Saturday after research/cot_demo.py.
+SIGNAL 2 ADD-ON - weekly RECORD for the dashboard. Runs every Saturday after research/cot_demo.py.
+Live Telegram alerts for the same rule are sent by cot_addon.py inside the main bot (since 17 Dec 2026).
 
 Rule (research batch 8 "E1", stop-loss version, news-driven dips skipped - user's choice 17 Dec 2026):
   In a week when signal 2 (weekly COT) has a trade on a pair, watch that pair's 4-hour candles (Mon 00:00 UTC to the
@@ -10,7 +11,7 @@ Rule (research batch 8 "E1", stop-loss version, news-driven dips skipped - user'
   5-candle average, or after 20 candles, or at the stop. One add-on trade per pair at a time.
   If a high-impact news event for either currency happened during the triggering 4H candle or the one before,
   the dip is logged as "skipped (news)" instead of traded.
-Writes docs/data/addon_demo.json (shown on docs/cot.html). Uses no Twelve Data credits. Sends nothing.
+Writes docs/data/addon_demo.json (shown on docs/cot.html). Uses no Twelve Data credits. Sends nothing itself.
 """
 import json
 import os

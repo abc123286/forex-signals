@@ -32,7 +32,7 @@ jobs:
       - name: Forex signals 2 - weekly COT plan + record (no Twelve Data credits)
         continue-on-error: true
         run: python research/cot_demo.py
-      - name: Signal 2 add-on - dip-buys in signal 2's direction (record only, no alerts, no credits)
+      - name: Signal 2 add-on - weekly record for the dashboard (no credits)
         continue-on-error: true
         run: python research/addon_demo.py
       - name: Save

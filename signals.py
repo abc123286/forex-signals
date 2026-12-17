@@ -1039,6 +1039,16 @@ def run_signal2_cot(data, h1_by_pair, now):
         return False
 
 
+def run_signal2_addon(data, h1_by_pair, now, fetch, api_key):
+    """Signal 2 add-on (dip-buys in signal 2's direction). It can never stop the main bot."""
+    try:
+        import cot_addon
+        return cot_addon.run(now, data, send_signal2_telegram, fetch, api_key, h1_by_pair)
+    except Exception as e:
+        print("Signal 2 add-on error (main bot not affected):", e)
+        return False
+
+
 def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     now = now or datetime.now(timezone.utc)
     api_key = os.getenv("TWELVEDATA_API_KEY", "")
@@ -1200,6 +1210,8 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     run_demo_orderblock(h1_for_demo, now, data.get("news_log"))
     run_demo_fvg(h1_for_demo, now, data.get("news_log"), fetch=None if fetch is fetch_candles else fetch)
     if run_signal2_cot(data, h1_for_demo, now):
+        changed = True
+    if run_signal2_addon(data, h1_for_demo, now, fetch, api_key):
         changed = True
     if TELEGRAM_ISSUES:
         log = data.setdefault("telegram_issues", [])
