@@ -40,3 +40,13 @@ direction lose in every setting (−14.6 / −50.2 / −74.7 …), agree-trades 
 (the 20/80 unseen half −10.2), with +1 pip extra cost (+50.9), and with a stop loss: 2 ATR → 382 trades, 65.4% wins,
 +28.4R (+3.8 / +24.6), 3 ATR → +21.3R. Caveats: RSI(2) and COT were both picked after seeing earlier results;
 the 2021-23 part is small; average only about +0.07R a trade with a 2-ATR stop. Verdict: promising, not proven.
+
+## Batch 8b — add-on (E1 with 2-ATR stop) with a news rule — rules fixed BEFORE running (2026-12-17, user asked)
+Window: trades signalled Feb 2021 → 24 Mar 2025 (news calendar coverage). News = high-impact events for either
+currency of the pair. **N:** skip the dip-buy if any such event happened during the 4-hour candle that triggered it
+or the 4-hour candle before (i.e. the dip may be news-driven). Pass (all): kept trades' total R higher than the
+base on the same window; beats 5,000 random removals of the same number of trades ≥ 99%; better in both halves
+(split 1 Apr 2023).
+### 8b result: FAIL (no change). 267 add-on trades in the window, +19.7R. News-driven dips: 80 trades, +1.4R,
+57.5% wins (avg +0.02R); no-news dips: 187 trades, +18.3R, 67.4% wins (avg +0.10R). News dips are weaker, as the user
+suspected, but still slightly positive, so skipping them lowers the total; beats random removal only 83.5%.

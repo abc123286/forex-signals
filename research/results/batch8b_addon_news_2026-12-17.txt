@@ -1,0 +1,5 @@
+window trades 267: total 19.7R, 64.4% wins
+news-driven dips (skipped): 80 trades, 1.4R, 57.5% wins, avg 0.018R
+kept (no news): 187 trades, 18.3R, 67.4% wins, avg 0.098R
+beats random removal: 83.52% | halves kept vs expected-at-random: [(3.1, 3.0), (15.2, 10.6)]
+FAIL
