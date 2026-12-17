@@ -3527,14 +3527,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-17T13:45:00Z",
-      "currency": "EUR",
-      "impact": "High",
-      "title": "ECB Press Conference",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-18T03:30:00Z",
       "currency": "JPY",
       "impact": "High",
@@ -3591,7 +3583,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-17T15:30:25Z",
+  "updated": "2026-12-17T15:50:46Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
