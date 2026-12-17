@@ -62,3 +62,16 @@ Window: add-on trades (2-ATR stop version) in weeks 7 Apr 2025 → 30 Nov 2026. 
 Both windows together (Feb 2021 → Nov 2026): news dips 106 trades avg about +0.025R, normal dips 271 trades avg about
 +0.09R — news dips are consistently a bit weaker, but the difference is not proven. The live add-on keeps the user's
 "skip news dips" choice (it costs little either way).
+
+## Batch 8d — add-on: close BEFORE red news — rules fixed BEFORE running (2026-12-17, user asked)
+Base = live add-on (2-ATR stop, news-driven dips skipped), Feb 2021 → 30 Nov 2026. News = trusted archive up to
+31 Mar 2025 + the newfac file from 1 Apr 2025 (high impact, either currency of the pair). Trades are re-run on
+HOURLY prices for both base and variants (stop checked hourly; bounce / 20-candle exits still on 4H closes).
+- **CN1:** if a red news event for either currency is due while the trade is open, close at the open of the hour
+  that starts 1 hour before the news (if the trade is still open then).
+- **CN2:** same, but only for central-bank rate decisions (Fed, ECB, BoE, BoJ, SNB, RBA, RBNZ, BoC).
+Pass (all): total R higher than base; paired bootstrap of per-trade differences shows improvement ≥ 99%;
+improvement positive in both halves (split 10 Apr 2023). Also run on fake prices.
+### 8d result: both FAIL — closing before news made the add-on slightly worse. Base (live version, hourly stop check)
+275 trades, +24.0R, 67.6% wins. CN1 (any red news): +19.0R (−5.0R, 86 trades cut short, worse in 2023-26).
+CN2 (central-bank decisions): +22.5R (−1.5R, 8 trades changed). Fake prices: no systematic effect. No change.
