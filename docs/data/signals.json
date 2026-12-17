@@ -3647,7 +3647,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-17T08:02:57Z",
+  "updated": "2026-12-17T08:10:44Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -3998,7 +3998,9 @@
     "open": {},
     "done": [],
     "skipped": [],
-    "last_bar": {},
+    "last_bar": {
+      "USD/CHF": "2026-12-17T08:00:00Z"
+    },
     "cooldown": {}
   }
 }
