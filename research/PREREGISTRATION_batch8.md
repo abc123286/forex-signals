@@ -1,0 +1,42 @@
+# Batch 8 — stocks→yen, oil→CAD, multi-market trend, combined near-misses — rules fixed BEFORE running (2026-12-17)
+Data: research library (hourly FX + gold, Feb 2020 → 11 Dec 2026) + daily SPY, QQQ, USO, TLT, BTC/USD from
+Twelve Data (research/data/extra_daily.csv.gz; silver was not available on the free plan). Halves split at
+10 Apr 2023. Every test also runs on fake random-walk prices. 5 rules, so the pass bar is beating random ≥ 99.5%.
+Every trade has a stop loss (user preference). Results in R.
+
+## S. Stocks → yen (USD/JPY, EUR/JPY, GBP/JPY)
+If SPY's daily return (close vs previous close) is ≤ −1.5% → SELL the yen pairs (yen up) at the next FX daily open
+(00:00 UTC on the next weekday after the US close); ≥ +1.5% → BUY them. SL 1.5 × daily ATR(20), TP 2R, close at that
+day's 21:00 UTC if neither is hit (hourly path; SL first if one hour touches both). Pass: beats coin flip ≥ 99.5%,
+both halves > 0, ≥ 2 of 3 pairs positive.
+## O. Oil → Canadian dollar (USD/CAD)
+USO daily return ≥ +2% → SELL USD/CAD (CAD up); ≤ −2% → BUY. Same mechanics as S. Pass: ≥ 99.5%, both halves > 0.
+## T. Trend following across many markets (daily)
+16 markets: 10 FX pairs, gold, SPY, QQQ, USO, TLT, BTC. Close above the highest high of the previous 50 days →
+BUY at the next daily open (below the 50-day low → SELL). Exit at the next open after a close beyond the opposite
+25-day channel, or at the stop 3 × ATR(20) from entry. One trade per market at a time. Costs: FX/gold = library
+spreads; SPY/QQQ/TLT 0.02% of price, USO 0.05%, BTC 0.10% per trade. Pass: beats coin flip ≥ 99.5%, both halves > 0,
+≥ 9 of 16 markets positive.
+## E1. RSI(2) dips only in the direction of the week's COT signal
+Batch 5's RSI(2) rule (4-hour candles, SMA 200 filter, exit on SMA 5, max 20 candles) on the 7 COT pairs, but a
+trade is taken only when signal 2 (COT crowded-fade) points the same way for that pair that week (Monday 00:00 UTC
+to the next Monday). Result in ATR units like batch 5. Pass: beats coin flip ≥ 99.5%, both halves > 0.
+## E2. Signal 2 only when the 50-day trend agrees
+Live signal 2 (COT, 7 pairs, SL 1.5 ATR, TP 2R, close Friday 15:00 UTC), kept only when the pair's last daily close
+before entry is on the same side of its 50-day average as the trade (above for BUY, below for SELL).
+Pass: the filtered trades beat the removed ones, i.e. total R of kept trades higher than signal 2's average per trade
+× kept count, paired check ≥ 99.5% (5,000 random removals of the same number of trades), and both halves better.
+
+Nothing live changes unless something passes and the user approves.
+
+## Result (2026-12-17)
+S stocks→yen +15.3R / 540 trades, beats coin flip 88.8%, unseen half −3.8 → FAIL.  O oil→CAD −6.6R → FAIL.
+T multi-market trend +20.6R / 462, beats 58.8%, 2023-26 half −34.8, only 5/16 markets positive (BTC +67, gold +18.5) → FAIL.
+E2 signal 2 + 50-day trend: kept trades beat random removal only 91.8% → FAIL (no change to signal 2).
+**E1 RSI(2) dips only in the COT direction PASSED:** 366 trades, 66.9% wins, +65.3 ATR, beats coin flip 99.9%,
+halves +10.1 / +55.2, 6/7 pairs positive. Fake prices: −16.0, no pass.
+Extra checks after the run (results/batch8_E1_extra_checks_2026-12-17.txt): the same RSI(2) dips AGAINST the COT
+direction lose in every setting (−14.6 / −50.2 / −74.7 …), agree-trades stay positive for RSI thresholds 5/95 to 20/80
+(the 20/80 unseen half −10.2), with +1 pip extra cost (+50.9), and with a stop loss: 2 ATR → 382 trades, 65.4% wins,
++28.4R (+3.8 / +24.6), 3 ATR → +21.3R. Caveats: RSI(2) and COT were both picked after seeing earlier results;
+the 2021-23 part is small; average only about +0.07R a trade with a 2-ATR stop. Verdict: promising, not proven.

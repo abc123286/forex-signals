@@ -1,0 +1,106 @@
+{
+ "generated": "2026-12-17T06:20:01Z",
+ "fake_prices": true,
+ "S stocks->yen": {
+  "trades": 1052,
+  "win_%": 47.4,
+  "total": -13.6,
+  "halves (unseen 2020-23, 2023-26)": [
+   2.7,
+   -16.3
+  ],
+  "beats_coin_flip_%": 38.6,
+  "per_market": {
+   "USD/JPY": 0.5,
+   "EUR/JPY": -12.3,
+   "GBP/JPY": -1.8
+  },
+  "markets_positive": "1/3",
+  "PASS": false
+ },
+ "O oil->CAD": {
+  "trades": 802,
+  "win_%": 46.8,
+  "total": -24.1,
+  "halves (unseen 2020-23, 2023-26)": [
+   -19.3,
+   -4.8
+  ],
+  "beats_coin_flip_%": 13.5,
+  "per_market": {
+   "USD/CAD": -24.1
+  },
+  "markets_positive": "0/1",
+  "PASS": false
+ },
+ "T multi-market trend 50/25": {
+  "trades": 478,
+  "win_%": 32.0,
+  "total": 69.4,
+  "halves (unseen 2020-23, 2023-26)": [
+   17.3,
+   52.0
+  ],
+  "beats_coin_flip_%": 75.3,
+  "per_market": {
+   "EUR/USD": -16.0,
+   "GBP/USD": -5.8,
+   "USD/JPY": 9.6,
+   "AUD/USD": -4.0,
+   "NZD/USD": 67.0,
+   "USD/CAD": 11.2,
+   "USD/CHF": -7.0,
+   "EUR/JPY": -7.4,
+   "GBP/JPY": 4.1,
+   "EUR/GBP": -2.8,
+   "XAU/USD": 2.0,
+   "SPY": 19.5,
+   "QQQ": -10.9,
+   "USO": 6.4,
+   "TLT": -8.6,
+   "BTC/USD": 12.0
+  },
+  "markets_positive": "8/16",
+  "PASS": false
+ },
+ "E1 RSI(2) with COT direction": {
+  "trades": 324,
+  "win_%": 60.2,
+  "total": -16.0,
+  "halves (unseen 2020-23, 2023-26)": [
+   -5.0,
+   -11.0
+  ],
+  "beats_coin_flip_%": 47.1,
+  "per_market": {
+   "EUR/USD": -0.2,
+   "GBP/USD": 8.5,
+   "AUD/USD": -17.5,
+   "NZD/USD": 6.0,
+   "USD/JPY": 5.4,
+   "USD/CAD": -3.0,
+   "USD/CHF": -15.2
+  },
+  "markets_positive": "3/7",
+  "PASS": false
+ },
+ "E2 signal 2 only with 50-day trend": {
+  "all_trades": 553,
+  "kept": 256,
+  "kept_total_R": -20.1,
+  "all_total_R": -45.6,
+  "kept_win_%": 43.0,
+  "beats_random_removal_%": 53.7,
+  "halves kept vs expected": [
+   [
+    -7.6,
+    -12.3
+   ],
+   [
+    -12.5,
+    -8.8
+   ]
+  ],
+  "PASS": false
+ }
+}

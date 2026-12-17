@@ -1,0 +1,8 @@
+E1 as tested (ATR units): agree 366 trades 66.9% wins total 65.3 halves [10.1, 55.2] | against COT 420 -> -14.6 | no COT week 2606 -> 115.7 | beats random subset of COT-week trades 98.46% | of all RSI2 trades 97.0%
+RSI 5/95: agree 189 trades 68.8% wins total 35.4 halves [5.0, 30.4] | against COT 226 -> -6.6 | no COT week 1374 -> 72.2 | beats random subset of COT-week trades 93.7% | of all RSI2 trades 92.36%
+RSI 15/85: agree 493 trades 63.5% wins total 45.3 halves [5.3, 40.0] | against COT 568 -> -50.2 | no COT week 3525 -> 127.7 | beats random subset of COT-week trades 98.08% | of all RSI2 trades 86.9%
+RSI 20/80: agree 595 trades 62.5% wins total 25.6 halves [-10.2, 35.8] | against COT 670 -> -74.7 | no COT week 4278 -> 76.7 | beats random subset of COT-week trades 97.06% | of all RSI2 trades 76.22%
++1 pip extra cost: agree 366 trades 66.1% wins total 50.9 halves [6.6, 44.3] | against COT 420 -> -29.7 | no COT week 2606 -> 18.1 | beats random subset of COT-week trades 98.28% | of all RSI2 trades 96.78%
+with STOP 2 ATR (R units): agree 382 trades 65.4% wins total 28.4 halves [3.8, 24.6] | against COT 457 -> -16.3 | no COT week 2778 -> 23.1 | beats random subset of COT-week trades 99.52% | of all RSI2 trades 98.44%
+with STOP 3 ATR (R units): agree 372 trades 66.7% wins total 21.3 halves [2.3, 19.0] | against COT 433 -> -9.3 | no COT week 2670 -> 17.7 | beats random subset of COT-week trades 99.38% | of all RSI2 trades 98.66%
+STOP 2 ATR +1 pip (R units): agree 382 trades 64.7% wins total 20.9 halves [1.9, 19.0] | against COT 457 -> -24.5 | no COT week 2778 -> -28.7 | beats random subset of COT-week trades 99.4% | of all RSI2 trades 98.3%
