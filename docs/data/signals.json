@@ -3527,14 +3527,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-17T11:15:00Z",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "EU Economic Summit",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-17T12:00:00Z",
       "currency": "GBP",
       "impact": "High",
@@ -3647,7 +3639,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-17T13:00:25Z",
+  "updated": "2026-12-17T13:20:28Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
