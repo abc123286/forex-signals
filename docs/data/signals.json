@@ -3561,14 +3561,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-18T06:30:00Z",
-      "currency": "JPY",
-      "impact": "High",
-      "title": "BOJ Press Conference",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-18T07:00:00Z",
       "currency": "GBP",
       "impact": "Medium",
@@ -3601,7 +3593,7 @@
       "previous": "3.5%"
     }
   ],
-  "updated": "2026-12-18T08:10:46Z",
+  "updated": "2026-12-18T08:30:25Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
