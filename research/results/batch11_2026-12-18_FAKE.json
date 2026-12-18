@@ -1,0 +1,118 @@
+{
+ "generated": "2026-12-18T03:00:54Z",
+ "fake_prices": true,
+ "N New York open breakout": {
+  "trades": 7691,
+  "win_%": 44.5,
+  "total": -11851281.8,
+  "halves (unseen 2020-23, 2023-26)": [
+   -11515028.0,
+   -336253.9
+  ],
+  "beats_coin_flip_%": 14.9,
+  "per_market": {
+   "EUR/USD": -38.8,
+   "GBP/USD": -25.8,
+   "USD/JPY": -11514892.6,
+   "AUD/USD": -80.2,
+   "NZD/USD": -120.6,
+   "USD/CAD": -90801.1,
+   "USD/CHF": -169117.2,
+   "EUR/JPY": -21.3,
+   "GBP/JPY": -32.7,
+   "EUR/GBP": -76151.5
+  },
+  "markets_positive": "0/10",
+  "PASS": false
+ },
+ "RN round-number rejection": {
+  "trades": 1186,
+  "win_%": 40.3,
+  "total": -82.2,
+  "halves (unseen 2020-23, 2023-26)": [
+   -18.3,
+   -63.9
+  ],
+  "beats_coin_flip_%": 41.3,
+  "per_market": {
+   "EUR/USD": -20.4,
+   "GBP/USD": -1.0,
+   "USD/JPY": 7.3,
+   "AUD/USD": -5.8,
+   "NZD/USD": -0.0,
+   "USD/CAD": -15.6,
+   "USD/CHF": -22.9,
+   "EUR/JPY": 29.8,
+   "GBP/JPY": -53.5,
+   "EUR/GBP": -0.0
+  },
+  "markets_positive": "2/10",
+  "PASS": false
+ },
+ "TS previous-day sweep": {
+  "trades": 11582,
+  "win_%": 38.2,
+  "total": -730.0,
+  "halves (unseen 2020-23, 2023-26)": [
+   -286.7,
+   -443.3
+  ],
+  "beats_coin_flip_%": 98.4,
+  "per_market": {
+   "EUR/USD": -22.6,
+   "GBP/USD": -71.0,
+   "USD/JPY": -61.3,
+   "AUD/USD": 0.4,
+   "NZD/USD": -179.7,
+   "USD/CAD": -103.4,
+   "USD/CHF": -128.5,
+   "EUR/JPY": -22.0,
+   "GBP/JPY": -46.0,
+   "EUR/GBP": -95.8
+  },
+  "markets_positive": "1/10",
+  "PASS": false
+ },
+ "PV pivot bounce": {
+  "trades": 10632,
+  "win_%": 46.0,
+  "total": -1714.9,
+  "halves (unseen 2020-23, 2023-26)": [
+   -720.3,
+   -994.7
+  ],
+  "beats_coin_flip_%": 53.6,
+  "per_market": {
+   "EUR/USD": -160.8,
+   "GBP/USD": -170.6,
+   "USD/JPY": -142.4,
+   "AUD/USD": -190.6,
+   "NZD/USD": -223.7,
+   "USD/CAD": -159.9,
+   "USD/CHF": -211.9,
+   "EUR/JPY": -109.6,
+   "GBP/JPY": -60.4,
+   "EUR/GBP": -285.1
+  },
+  "markets_positive": "0/10",
+  "PASS": false
+ },
+ "CB correlation break": {
+  "trades": 312,
+  "win_%": 52.2,
+  "total": 4.4,
+  "halves (unseen 2020-23, 2023-26)": [
+   9.5,
+   -5.2
+  ],
+  "beats_coin_flip_%": 70.9,
+  "per_market": {
+   "EUR/GBP": 6.2,
+   "EUR/JPY": 0.4,
+   "GBP/JPY": -4.4,
+   "AUD/NZD": 2.2
+  },
+  "markets_positive": "3/4",
+  "PASS": false
+ }
+}
