@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:50:38Z",
+ "updated": "2026-12-18T03:50:20Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -265,6 +265,16 @@
    "time": "2026-12-17T13:45:00Z",
    "currency": "EUR",
    "title": "ECB Press Conference"
+  },
+  {
+   "time": "2026-12-18T02:53:00Z",
+   "currency": "JPY",
+   "title": "BOJ Policy Rate"
+  },
+  {
+   "time": "2026-12-18T02:53:00Z",
+   "currency": "JPY",
+   "title": "Monetary Policy Statement"
   },
   {
    "time": "2026-12-18T03:30:00Z",
