@@ -3716,11 +3716,11 @@
       "previous": "2.9%"
     }
   ],
-  "updated": "2026-12-20T23:00:34Z",
+  "updated": "2026-12-20T23:07:13Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.0672,
+      "price": 1.06722,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
@@ -3732,7 +3732,7 @@
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27716,
+      "price": 1.27737,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
@@ -3744,7 +3744,7 @@
     },
     {
       "pair": "USD/JPY",
-      "price": 161.654,
+      "price": 161.716,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
@@ -3755,7 +3755,7 @@
       "low_48h": 160.787
     }
   ],
-  "snapshot_time": "2026-12-20T23:00:34Z",
+  "snapshot_time": "2026-12-20T23:07:13Z",
   "news_log": [
     {
       "time": "2026-11-30T01:05:00Z",
