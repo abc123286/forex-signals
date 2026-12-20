@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:00:31Z",
+ "updated": "2026-12-20T05:50:21Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -290,6 +290,21 @@
    "time": "2026-12-18T06:30:00Z",
    "currency": "JPY",
    "title": "BOJ Press Conference"
+  },
+  {
+   "time": "2026-12-23T13:30:00Z",
+   "currency": "USD",
+   "title": "Core PCE Price Index m/m"
+  },
+  {
+   "time": "2026-12-23T13:30:00Z",
+   "currency": "USD",
+   "title": "Final GDP q/q"
+  },
+  {
+   "time": "2026-12-24T01:05:00Z",
+   "currency": "JPY",
+   "title": "BOJ Gov Ueda Speaks"
   }
  ]
 }

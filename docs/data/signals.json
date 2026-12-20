@@ -3658,8 +3658,65 @@
     "XAU/USD|2026-12-10T13:30:00Z|CPI m/m",
     "XAU/USD|2026-12-10T13:30:00Z|CPI y/y"
   ],
-  "news": [],
-  "updated": "2026-12-19T10:20:28Z",
+  "news": [
+    {
+      "time": "2026-12-22T15:00:00Z",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "CB Consumer Confidence",
+      "forecast": "101.6",
+      "previous": "103.3"
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "currency": "CAD",
+      "impact": "High",
+      "title": "GDP m/m",
+      "forecast": "0.2%",
+      "previous": "-0.3%"
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Core PCE Price Index m/m",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Final GDP q/q",
+      "forecast": "4.3%",
+      "previous": "4.3%"
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Final GDP Price Index q/q",
+      "forecast": "1.9%",
+      "previous": "1.9%"
+    },
+    {
+      "time": "2026-12-24T01:05:00Z",
+      "currency": "JPY",
+      "impact": "High",
+      "title": "BOJ Gov Ueda Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-12-24T23:30:00Z",
+      "currency": "JPY",
+      "impact": "Medium",
+      "title": "Tokyo Core CPI y/y",
+      "forecast": "3.2%",
+      "previous": "2.9%"
+    }
+  ],
+  "updated": "2026-12-20T05:50:21Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -3991,6 +4048,26 @@
       "time": "2026-12-18T06:30:00Z",
       "currency": "JPY",
       "title": "BOJ Press Conference"
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "currency": "CAD",
+      "title": "GDP m/m"
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "currency": "USD",
+      "title": "Core PCE Price Index m/m"
+    },
+    {
+      "time": "2026-12-23T13:30:00Z",
+      "currency": "USD",
+      "title": "Final GDP q/q"
+    },
+    {
+      "time": "2026-12-24T01:05:00Z",
+      "currency": "JPY",
+      "title": "BOJ Gov Ueda Speaks"
     }
   ],
   "skipped_setups": {
