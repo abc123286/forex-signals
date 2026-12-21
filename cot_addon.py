@@ -138,6 +138,8 @@ def check_pair(pair, want, c, now, data, st, send):
     if not want or a[i] is None or r2[i] is None or i < 200:
         return changed
     s200 = sma(cl, 200, i)
+    st["checks"][pair] = {"candle": S.iso(c[i]["time"]), "close": cl[i], "rsi2": round(r2[i], 2),
+                          "sma200": round(s200, 5), "want": "BUY" if want == 1 else "SELL", "checked": S.iso(now)}
     d = 1 if (cl[i] > s200 and r2[i] < 10) else -1 if (cl[i] < s200 and r2[i] > 90) else 0
     if d != want:
         return changed
@@ -167,8 +169,8 @@ def check_pair(pair, want, c, now, data, st, send):
 def run(now, data, send, fetch, api_key, h1_by_pair):
     """Called by signals.run() every 10 minutes. Returns True if data changed."""
     st = data.setdefault("cot_addon", {})
-    for k in ("open", "done", "skipped", "last_bar", "cooldown"):
-        st.setdefault(k, {} if k in ("open", "last_bar", "cooldown") else [])
+    for k in ("open", "done", "skipped", "last_bar", "cooldown", "checks"):
+        st.setdefault(k, {} if k in ("open", "last_bar", "cooldown", "checks") else [])
     if S.market_closed(now - timedelta(hours=1), "EUR/USD"):
         return False
     bar = now.replace(minute=0, second=0, microsecond=0)
@@ -195,7 +197,13 @@ def run(now, data, send, fetch, api_key, h1_by_pair):
             except Exception as e:
                 print(f"[signal 2 add-on] could not download {pair}: {e}")
                 continue
-        c = S.build_candles([x for x in h1 if x["time"] + timedelta(hours=1) <= now], 4, now)
+        closed_h = [x for x in h1 if x["time"] + timedelta(hours=1) <= now]
+        if not closed_h:
+            continue
+        if closed_h[-1]["time"] < bar - timedelta(hours=1) and now - bar < timedelta(minutes=35):
+            print(f"[signal 2 add-on] {pair}: last hour of the 4H candle not in the data yet - will retry")
+            continue      # fix 21 Dec 2026: wait for the full 4H candle; after 35 min accept it (hour genuinely missing)
+        c = S.build_candles(closed_h, 4, now)
         if not c or c[-1]["time"] != bar - timedelta(hours=4):
             continue                                 # the candle that just closed is not in the data yet: retry
         changed |= check_pair(pair, dirs.get(pair), c, now, data, st, send)
