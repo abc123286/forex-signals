@@ -3738,64 +3738,59 @@
       "previous": "2.9%"
     }
   ],
-  "updated": "2026-12-22T07:20:21Z",
+  "updated": "2026-12-22T08:20:41Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.06903,
+      "price": 1.07033,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 38.0,
-      "adx": 15.7,
-      "atr_pips": 10.1,
-      "high_48h": 1.07415,
+      "rsi": 43.7,
+      "adx": 16.7,
+      "atr_pips": 10.2,
+      "high_48h": 1.07288,
       "low_48h": 1.06642
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27573,
+      "price": 1.27742,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 37.4,
-      "adx": 22.0,
+      "rsi": 40.6,
+      "adx": 23.6,
       "atr_pips": 13.5,
-      "high_48h": 1.28176,
+      "high_48h": 1.28085,
       "low_48h": 1.27418
     },
     {
       "pair": "USD/JPY",
-      "price": 161.491,
+      "price": 161.529,
       "trend_1h": "up",
-      "trend_4h": "up",
+      "trend_4h": "flat",
       "trend_daily": "up",
-      "rsi": 46.2,
-      "adx": 12.5,
+      "rsi": 42.7,
+      "adx": 13.7,
       "atr_pips": 12.5,
       "high_48h": 161.934,
-      "low_48h": 161.036
+      "low_48h": 161.117
     },
     {
       "pair": "XAU/USD",
-      "price": 3598.32,
+      "price": 3594.24,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 30.8,
-      "adx": 28.6,
-      "atr_pips": 132.1,
+      "rsi": 31.2,
+      "adx": 29.0,
+      "atr_pips": 133.1,
       "high_48h": 3687.86,
-      "low_48h": 3591.93
+      "low_48h": 3589.38
     }
   ],
-  "snapshot_time": "2026-12-22T07:20:21Z",
+  "snapshot_time": "2026-12-22T08:20:41Z",
   "news_log": [
-    {
-      "time": "2026-12-01T08:15:00Z",
-      "currency": "AUD",
-      "title": "RBA Gov Bullock Speaks"
-    },
     {
       "time": "2026-12-02T00:30:00Z",
       "currency": "AUD",
