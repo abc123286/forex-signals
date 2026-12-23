@@ -3678,7 +3678,9 @@
     "XAU/USD|2026-12-10T13:30:00Z|Core CPI m/m",
     "XAU/USD|2026-12-10T13:30:00Z|Core CPI y/y",
     "XAU/USD|2026-12-10T13:30:00Z|CPI m/m",
-    "XAU/USD|2026-12-10T13:30:00Z|CPI y/y"
+    "XAU/USD|2026-12-10T13:30:00Z|CPI y/y",
+    "USD/JPY|2026-12-23T13:30:00Z|Core PCE Price Index m/m",
+    "USD/JPY|2026-12-23T13:30:00Z|Final GDP q/q"
   ],
   "news": [
     {
@@ -3730,7 +3732,7 @@
       "previous": "2.9%"
     }
   ],
-  "updated": "2026-12-23T12:20:26Z",
+  "updated": "2026-12-23T12:30:29Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
