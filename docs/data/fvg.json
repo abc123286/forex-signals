@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:00:32Z",
+ "updated": "2026-12-23T06:00:32Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -42,13 +42,13 @@
   "win_rate": "about 38-40%"
  },
  "stats": {
-  "closed": 11,
+  "closed": 12,
   "wins": 3,
-  "win_rate": 27.3,
-  "total_r": -5.13,
-  "avg_r": -0.466,
+  "win_rate": 25.0,
+  "total_r": -6.16,
+  "avg_r": -0.513,
   "pending": 0,
-  "open": 1
+  "open": 0
  },
  "news_check": {
   "near_news": {
@@ -57,9 +57,9 @@
    "total_r": -0.11
   },
   "away_from_news": {
-   "closed": 9,
-   "win_rate": 22.2,
-   "total_r": -5.02
+   "closed": 10,
+   "win_rate": 20.0,
+   "total_r": -6.05
   }
  },
  "trades": [
@@ -316,9 +316,13 @@
    "sl_pips": 23.5,
    "tp_pips": 46.9,
    "valid_until": "2026-12-26T00:00:00Z",
-   "status": "open",
+   "status": "loss",
    "filled_at": "2026-12-22T16:00:00Z",
    "fill_price": 1.27837,
+   "closed_at": "2026-12-23T05:00:00Z",
+   "exit_price": 1.276024,
+   "net_pips": -24.3,
+   "r": -1.03,
    "near_news": false
   },
   {
