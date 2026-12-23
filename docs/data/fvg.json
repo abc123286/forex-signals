@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:00:29Z",
+ "updated": "2026-12-23T10:00:31Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -47,8 +47,8 @@
   "win_rate": 25.0,
   "total_r": -6.16,
   "avg_r": -0.513,
-  "pending": 1,
-  "open": 0
+  "pending": 0,
+  "open": 1
  },
  "news_check": {
   "near_news": {
@@ -356,7 +356,10 @@
    "sl_pips": 10.4,
    "tp_pips": 20.8,
    "valid_until": "2026-12-28T12:00:00Z",
-   "status": "pending"
+   "status": "open",
+   "filled_at": "2026-12-23T09:00:00Z",
+   "fill_price": 0.53721,
+   "near_news": false
   }
  ],
  "news_history": [
