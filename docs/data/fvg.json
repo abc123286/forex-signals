@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:20:26Z",
+ "updated": "2026-12-23T13:00:43Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -43,13 +43,13 @@
   "win_rate": "about 38-40%"
  },
  "stats": {
-  "closed": 12,
+  "closed": 13,
   "wins": 3,
-  "win_rate": 25.0,
-  "total_r": -6.16,
-  "avg_r": -0.513,
+  "win_rate": 23.1,
+  "total_r": -6.24,
+  "avg_r": -0.48,
   "pending": 0,
-  "open": 1
+  "open": 0
  },
  "news_check": {
   "near_news": {
@@ -58,9 +58,9 @@
    "total_r": -0.11
   },
   "away_from_news": {
-   "closed": 10,
-   "win_rate": 20.0,
-   "total_r": -6.05
+   "closed": 11,
+   "win_rate": 18.2,
+   "total_r": -6.13
   }
  },
  "trades": [
@@ -357,9 +357,14 @@
    "sl_pips": 10.4,
    "tp_pips": 20.8,
    "valid_until": "2026-12-28T12:00:00Z",
-   "status": "open",
+   "status": "news",
    "filled_at": "2026-12-23T09:00:00Z",
    "fill_price": 0.53721,
+   "closed_at": "2026-12-23T12:00:00Z",
+   "exit_price": 0.53719,
+   "net_pips": -0.8,
+   "r": -0.08,
+   "note": "closed before red news (USD Core PCE Price Index m/m, Wed 23 Dec, 09:30 PM MYT) - news rule",
    "near_news": false
   }
  ],
