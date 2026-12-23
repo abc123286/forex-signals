@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:00:28Z",
+ "updated": "2026-12-23T08:00:29Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -47,7 +47,7 @@
   "win_rate": 25.0,
   "total_r": -6.16,
   "avg_r": -0.513,
-  "pending": 0,
+  "pending": 1,
   "open": 0
  },
  "news_check": {
@@ -344,6 +344,19 @@
    "net_pips": -13.2,
    "r": -1.08,
    "near_news": false
+  },
+  {
+   "id": "NZDUSD-2026122304",
+   "pair": "NZD/USD",
+   "dir": "SELL",
+   "created": "2026-12-23T08:00:00Z",
+   "entry": 0.53721,
+   "sl": 0.538249,
+   "tp": 0.535131,
+   "sl_pips": 10.4,
+   "tp_pips": 20.8,
+   "valid_until": "2026-12-28T12:00:00Z",
+   "status": "pending"
   }
  ],
  "news_history": [
