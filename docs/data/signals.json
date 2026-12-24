@@ -3647,6 +3647,39 @@
       "price_at_alert": 161.535,
       "alerted_at": "2026-12-18T12:00:29Z",
       "news_note": "none in next 24h"
+    },
+    {
+      "id": "high-XAUUSD-202612241200",
+      "profile": "high",
+      "pair": "XAU/USD",
+      "direction": "SELL",
+      "entry": 3642.64,
+      "sl": 3669.22,
+      "tp": 3589.47,
+      "sl_pips": 265.8,
+      "tp_pips": 531.7,
+      "rsi": 53.2,
+      "adx": 21.6,
+      "h4_trend": "down",
+      "score": 90,
+      "pros": [
+        "Daily trend agrees",
+        "Moderate trend strength (ADX 22)",
+        "Clear room to TP before the recent low",
+        "Signal candle closed in the trade's direction",
+        "Busy market hours (good liquidity)"
+      ],
+      "cons": [],
+      "session": "London + New York",
+      "interval": 4,
+      "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
+      "created": "2026-12-24T12:00:00Z",
+      "status": "open",
+      "closed_at": null,
+      "exit_price": null,
+      "price_at_alert": 3642.64,
+      "alerted_at": "2026-12-24T12:00:28Z",
+      "news_note": "none in next 24h"
     }
   ],
   "news_warned": [
@@ -3694,7 +3727,7 @@
       "previous": "2.9%"
     }
   ],
-  "updated": "2026-12-24T11:20:22Z",
+  "updated": "2026-12-24T12:00:28Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
