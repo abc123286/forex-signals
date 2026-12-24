@@ -1,0 +1,42 @@
+{
+ "J": {
+  "trades": 476,
+  "total_pips": -645.0,
+  "avg_pips": -1.36,
+  "ordinary_day_avg": -0.81,
+  "win_pct": 46.8,
+  "halves": [
+   280.9,
+   -925.9
+  ],
+  "beats_random_pct": 25.9,
+  "PASS": false
+ },
+ "I": {
+  "trades": 7031,
+  "total_pips": -3108.9,
+  "per_pair": {
+   "EUR/USD": -1536.6,
+   "GBP/USD": -1572.3
+  },
+  "gross_before_spread": 2164.6,
+  "halves": [
+   -520.9,
+   -2588.0
+  ],
+  "beats_random_pct": 76.8,
+  "PASS": false
+ },
+ "G": {
+  "trades": 1772,
+  "total_pips": 11386.6,
+  "usd_per_001_lot": 1138.66,
+  "win_pct": 50.1,
+  "halves": [
+   -9.8,
+   11396.4
+  ],
+  "beats_random_pct": 98.0,
+  "PASS": false
+ }
+}
