@@ -3727,7 +3727,7 @@
       "previous": "2.9%"
     }
   ],
-  "updated": "2026-12-24T20:20:27Z",
+  "updated": "2026-12-24T21:10:21Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4103,8 +4103,33 @@
     "checks": {}
   },
   "signal3": {
-    "open": {},
+    "open": {
+      "EUR/JPY": {
+        "pair": "EUR/JPY",
+        "side": "BUY",
+        "entry": 173.34515,
+        "sl": 171.8711490178802,
+        "tp": 176.29315196423957,
+        "sl_pips": 147.4,
+        "signal_day": "2026-12-23T21:00:00+00:00",
+        "entry_key": 20812,
+        "alerted": "2026-12-24T21:10:21Z",
+        "status": "open",
+        "record_only": false
+      }
+    },
     "done": [],
-    "checked": {}
+    "checked": {
+      "EUR/USD": 20812,
+      "GBP/USD": 20812,
+      "USD/JPY": 20812,
+      "AUD/USD": 20812,
+      "NZD/USD": 20812,
+      "USD/CAD": 20812,
+      "USD/CHF": 20812,
+      "EUR/GBP": 20812,
+      "EUR/JPY": 20812,
+      "XAU/USD": 20812
+    }
   }
 }
