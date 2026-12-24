@@ -30,3 +30,7 @@ Live desk changes only if a variant passes AND the user approves.
 | V4 no 24h limit | 2127 | 39.4 | -101.9 | -84.2 / -17.7 | 22.8% |
 | V5 signal 2 filter | 309 | 41.7 | -16.8 | -1.7 / -15.1 | 58.2% |
 Note: V5 accidentally also let gold use gold's COT signal (signal 2 excludes gold). Without gold: 3 pairs -10.2R, all negative - still FAIL.
+
+## Extra check (24 Dec 2026): BASE rules on 2004-2019 MT5 history (same code, research/data/mt5_old)
+5,844 trades, 40.9% wins, -409.3R, halves -318.6 / -90.7, all 4 pairs negative, beat random 0.2%; lost in 14 of 16 years
+(only 2010 +11.2R and 2018 +20.2R positive) -> FAIL.
