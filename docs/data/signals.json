@@ -3686,14 +3686,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-24T03:44:00Z",
-      "currency": "JPY",
-      "impact": "High",
-      "title": "BOJ Gov Ueda Speaks",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-24T23:30:00Z",
       "currency": "JPY",
       "impact": "Medium",
@@ -3702,7 +3694,7 @@
       "previous": "2.9%"
     }
   ],
-  "updated": "2026-12-24T05:20:19Z",
+  "updated": "2026-12-24T06:00:28Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
