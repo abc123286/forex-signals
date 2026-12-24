@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 research/data/mt5_old/
+research/data/combined/
