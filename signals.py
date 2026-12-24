@@ -1007,6 +1007,13 @@ def send_fvg_telegram(text):
         _send_one(token, chat.strip(), text + "\n\nDemo test only - not financial advice.")
 
 
+def send_signal3_telegram(text):
+    """Forex signals 3 (daily Stochastic, from 24 Dec 2026) -> the signal 3 Telegram group (TELEGRAM_FVG_CHAT_ID)."""
+    token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_FVG_CHAT_ID")
+    if token and chat:
+        _send_one(token, chat.strip(), text)
+
+
 def run_demo_fvg(h1_for_demo, now, news_log=None, fetch=None):
     """Update the separate fair value gap demo tracker. It can never stop the main bot."""
     try:
@@ -1213,6 +1220,12 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
         changed = True
     if run_signal2_addon(data, h1_for_demo, now, fetch, api_key):
         changed = True
+    try:
+        import signal3_stoch
+        if signal3_stoch.run_signal3(data, h1_for_demo, now, fetch, api_key, send=send_signal3_telegram):
+            changed = True
+    except Exception as e:
+        print(f"[signal 3] skipped: {e}")
     try:
         import claude_desk
         claude_desk.run_claude_desk(data, h1_for_demo, now)
