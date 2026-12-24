@@ -1,0 +1,104 @@
+{
+ "BASE": {
+  "trades": 2396,
+  "win_pct": 41.3,
+  "total_R": -130.9,
+  "halves": [
+   -93.3,
+   -37.6
+  ],
+  "per_pair": {
+   "EUR/USD": -56.4,
+   "GBP/USD": -6.3,
+   "USD/JPY": -13.7,
+   "XAU/USD": -54.5
+  },
+  "beats_random_pct": 13.0,
+  "PASS": false
+ },
+ "V1": {
+  "trades": 2590,
+  "win_pct": 48.5,
+  "total_R": -129.4,
+  "halves": [
+   -89.6,
+   -39.8
+  ],
+  "per_pair": {
+   "EUR/USD": -39.1,
+   "GBP/USD": -14.6,
+   "USD/JPY": -28.1,
+   "XAU/USD": -47.7
+  },
+  "beats_random_pct": 15.5,
+  "PASS": false
+ },
+ "V2": {
+  "trades": 1488,
+  "win_pct": 39.9,
+  "total_R": -127.8,
+  "halves": [
+   -86.1,
+   -41.6
+  ],
+  "per_pair": {
+   "EUR/USD": -40.4,
+   "GBP/USD": -17.1,
+   "USD/JPY": -41.2,
+   "XAU/USD": -29.1
+  },
+  "beats_random_pct": 1.0,
+  "PASS": false
+ },
+ "V3": {
+  "trades": 1510,
+  "win_pct": 42.1,
+  "total_R": -68.9,
+  "halves": [
+   -56.3,
+   -12.6
+  ],
+  "per_pair": {
+   "EUR/USD": -30.9,
+   "GBP/USD": 9.1,
+   "USD/JPY": -17.7,
+   "XAU/USD": -29.3
+  },
+  "beats_random_pct": 11.8,
+  "PASS": false
+ },
+ "V4": {
+  "trades": 2127,
+  "win_pct": 39.4,
+  "total_R": -101.9,
+  "halves": [
+   -84.2,
+   -17.7
+  ],
+  "per_pair": {
+   "EUR/USD": -63.3,
+   "GBP/USD": -14.5,
+   "USD/JPY": 3.2,
+   "XAU/USD": -27.2
+  },
+  "beats_random_pct": 22.8,
+  "PASS": false
+ },
+ "V5": {
+  "trades": 309,
+  "win_pct": 41.7,
+  "total_R": -16.8,
+  "halves": [
+   -1.7,
+   -15.1
+  ],
+  "per_pair": {
+   "EUR/USD": -5.9,
+   "GBP/USD": -3.3,
+   "USD/JPY": -1.0,
+   "XAU/USD": -6.6
+  },
+  "beats_random_pct": 58.2,
+  "PASS": false
+ }
+}
