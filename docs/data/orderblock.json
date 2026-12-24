@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:30:23Z",
+ "updated": "2026-12-24T03:50:20Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -304,6 +304,11 @@
   },
   {
    "time": "2026-12-24T01:05:00Z",
+   "currency": "JPY",
+   "title": "BOJ Gov Ueda Speaks"
+  },
+  {
+   "time": "2026-12-24T04:35:00Z",
    "currency": "JPY",
    "title": "BOJ Gov Ueda Speaks"
   }
