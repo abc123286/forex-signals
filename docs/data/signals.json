@@ -3727,58 +3727,58 @@
       "previous": "2.9%"
     }
   ],
-  "updated": "2026-12-24T19:20:19Z",
+  "updated": "2026-12-24T20:20:27Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.07091,
+      "price": 1.07052,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 65.3,
-      "adx": 38.4,
-      "atr_pips": 9.4,
+      "rsi": 63.1,
+      "adx": 39.3,
+      "atr_pips": 9.2,
       "high_48h": 1.07386,
       "low_48h": 1.06632
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27979,
+      "price": 1.27936,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 62.1,
-      "adx": 28.8,
-      "atr_pips": 13.3,
+      "rsi": 59.6,
+      "adx": 29.8,
+      "atr_pips": 12.9,
       "high_48h": 1.28249,
       "low_48h": 1.27309
     },
     {
       "pair": "USD/JPY",
-      "price": 161.903,
+      "price": 161.928,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 53.2,
+      "rsi": 56.4,
       "adx": 12.9,
-      "atr_pips": 8.9,
+      "atr_pips": 8.7,
       "high_48h": 162.027,
       "low_48h": 161.519
     },
     {
       "pair": "XAU/USD",
-      "price": 3637.12,
+      "price": 3636.92,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 54.0,
-      "adx": 21.8,
-      "atr_pips": 114.6,
+      "rsi": 53.7,
+      "adx": 21.5,
+      "atr_pips": 107.9,
       "high_48h": 3663.22,
       "low_48h": 3568.75
     }
   ],
-  "snapshot_time": "2026-12-24T19:20:19Z",
+  "snapshot_time": "2026-12-24T20:20:27Z",
   "news_log": [
     {
       "time": "2026-12-04T13:30:00Z",
