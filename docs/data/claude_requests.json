@@ -1,0 +1,4 @@
+{
+  "note": "Claude writes trade requests here. The bot reads them; it never writes this file.",
+  "requests": []
+}

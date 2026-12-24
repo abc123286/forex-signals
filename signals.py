@@ -1213,6 +1213,11 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
         changed = True
     if run_signal2_addon(data, h1_for_demo, now, fetch, api_key):
         changed = True
+    try:
+        import claude_desk
+        claude_desk.run_claude_desk(data, h1_for_demo, now)
+    except Exception as e:
+        print(f"[claude desk] skipped: {e}")
     if TELEGRAM_ISSUES:
         log = data.setdefault("telegram_issues", [])
         log += [{"time": iso(now), "issue": t} for t in TELEGRAM_ISSUES]
