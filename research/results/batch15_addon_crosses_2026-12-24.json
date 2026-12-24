@@ -1,0 +1,22 @@
+{
+ "weeks_with_direction": 2764,
+ "trades": 693,
+ "win_pct": 60.6,
+ "total_R": -23.8,
+ "avg_R": -0.034,
+ "halves": [
+  -9.5,
+  -14.3
+ ],
+ "split": "2012-07-02",
+ "per_pair": {
+  "EUR/JPY": -4.33,
+  "GBP/JPY": -8.05,
+  "EUR/GBP": -15.27,
+  "AUD/JPY": -6.57,
+  "EUR/AUD": 2.3,
+  "GBP/CHF": 8.1
+ },
+ "bootstrap_mean_positive_pct": 7.1,
+ "PASS": false
+}
