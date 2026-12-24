@@ -1,0 +1,124 @@
+{
+ "G": {
+  "period": "2004-06-17..2019-12-30",
+  "trades": 3903,
+  "total_pips": -1648.0,
+  "usd_per_001_lot": -164.8,
+  "halves": [
+   -167.6,
+   -1480.4
+  ],
+  "split": "2012-05-16",
+  "beats_random_pct": 100.0,
+  "gold_total_move_pips": 11321.1,
+  "per_year": {
+   "2004": -375,
+   "2005": -99,
+   "2006": 131,
+   "2007": 275,
+   "2008": -1314,
+   "2009": 315,
+   "2010": 587,
+   "2011": 450,
+   "2012": 43,
+   "2013": -25,
+   "2014": -710,
+   "2015": 478,
+   "2016": 1222,
+   "2017": -531,
+   "2018": -1470,
+   "2019": -625
+  },
+  "PASS": false
+ },
+ "A": {
+  "trades": 423,
+  "win_pct": 63.6,
+  "total_R": 12.3,
+  "avg_R": 0.029,
+  "halves": [
+   11.4,
+   0.9
+  ],
+  "split": "2013-11-04",
+  "per_pair": {
+   "EUR/USD": -1.17,
+   "GBP/USD": -3.19,
+   "AUD/USD": 1.8,
+   "NZD/USD": -0.12,
+   "USD/JPY": 3.37,
+   "USD/CAD": 4.54,
+   "USD/CHF": 7.06
+  },
+  "bootstrap_mean_positive_pct": 82.8,
+  "PASS": false
+ },
+ "M": {
+  "low": {
+   "trades": 619,
+   "win_pct": 48.6,
+   "total_R": -17.0,
+   "halves": [
+    5.0,
+    -22.0
+   ],
+   "split": "2012-03-05",
+   "per_pair": {
+    "EUR/USD": 13.0,
+    "GBP/USD": -16.0,
+    "USD/JPY": 2.0,
+    "XAU/USD": -16.0
+   },
+   "PASS": false
+  },
+  "moderate": {
+   "trades": 1654,
+   "win_pct": 39.8,
+   "total_R": -7.8,
+   "halves": [
+    63.0,
+    -70.8
+   ],
+   "split": "2012-03-06",
+   "per_pair": {
+    "EUR/USD": 30.5,
+    "GBP/USD": -18.2,
+    "USD/JPY": 11.9,
+    "XAU/USD": -32.0
+   },
+   "PASS": false
+  },
+  "high": {
+   "trades": 3398,
+   "win_pct": 33.3,
+   "total_R": -5.0,
+   "halves": [
+    86.0,
+    -91.0
+   ],
+   "split": "2012-04-23",
+   "per_pair": {
+    "EUR/USD": 43.0,
+    "GBP/USD": -28.0,
+    "USD/JPY": 1.0,
+    "XAU/USD": -21.0
+   },
+   "PASS": false
+  },
+  "focused": {
+   "trades": 388,
+   "win_pct": 33.8,
+   "total_R": -60.5,
+   "halves": [
+    -29.0,
+    -31.5
+   ],
+   "split": "2011-08-05",
+   "per_pair": {
+    "GBP/USD": -16.0,
+    "XAU/USD": -44.5
+   },
+   "PASS": false
+  }
+ }
+}
