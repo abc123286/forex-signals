@@ -1,0 +1,902 @@
+[
+ {
+  "variant": "D1 Donchian55 exitT",
+  "find_trades": 960,
+  "find_R": 91.7,
+  "find_avgR": 0.0955,
+  "find_t": 2.16,
+  "find_markets_pos": 9,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Stoch exitT*",
+  "find_trades": 1711,
+  "find_R": 100.0,
+  "find_avgR": 0.0585,
+  "find_t": 1.84,
+  "find_markets_pos": 8,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Keltner exitT",
+  "find_trades": 5419,
+  "find_R": 168.3,
+  "find_avgR": 0.0311,
+  "find_t": 1.75,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Donchian55 exitM*",
+  "find_trades": 1352,
+  "find_R": 55.9,
+  "find_avgR": 0.0413,
+  "find_t": 1.6,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 BollBreak exitT",
+  "find_trades": 8197,
+  "find_R": 176.2,
+  "find_avgR": 0.0215,
+  "find_t": 1.49,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Keltner exitT",
+  "find_trades": 806,
+  "find_R": 56.5,
+  "find_avgR": 0.0701,
+  "find_t": 1.47,
+  "find_markets_pos": 8,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Stoch exitM",
+  "find_trades": 2165,
+  "find_R": 63.6,
+  "find_avgR": 0.0294,
+  "find_t": 1.46,
+  "find_markets_pos": 8,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Donchian20 exitT",
+  "find_trades": 1606,
+  "find_R": 68.6,
+  "find_avgR": 0.0427,
+  "find_t": 1.3,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 TSMOM20 exitM*",
+  "find_trades": 1628,
+  "find_R": 46.0,
+  "find_avgR": 0.0283,
+  "find_t": 1.23,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 EMA20/100 exitM*",
+  "find_trades": 2449,
+  "find_R": 54.7,
+  "find_avgR": 0.0223,
+  "find_t": 1.19,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 MACD+EMA200 exitT",
+  "find_trades": 6095,
+  "find_R": 121.0,
+  "find_avgR": 0.0199,
+  "find_t": 1.18,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 NR7 exitM*",
+  "find_trades": 2167,
+  "find_R": 50.4,
+  "find_avgR": 0.0233,
+  "find_t": 1.17,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 BollBreak exitM*",
+  "find_trades": 9670,
+  "find_R": 103.9,
+  "find_avgR": 0.0107,
+  "find_t": 1.15,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Keltner exitM*",
+  "find_trades": 975,
+  "find_R": 28.9,
+  "find_avgR": 0.0296,
+  "find_t": 0.99,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 BollReentry exitT*",
+  "find_trades": 1517,
+  "find_R": 49.2,
+  "find_avgR": 0.0324,
+  "find_t": 0.96,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Keltner exitM*",
+  "find_trades": 6600,
+  "find_R": 65.8,
+  "find_avgR": 0.01,
+  "find_t": 0.89,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 InsideBar exitT",
+  "find_trades": 7097,
+  "find_R": 90.4,
+  "find_avgR": 0.0127,
+  "find_t": 0.81,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 EMA50/200 exitT",
+  "find_trades": 173,
+  "find_R": 13.7,
+  "find_avgR": 0.0791,
+  "find_t": 0.77,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 MACD+EMA200 exitT",
+  "find_trades": 1040,
+  "find_R": 32.0,
+  "find_avgR": 0.0307,
+  "find_t": 0.76,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 RSI2+SMA200 exitT*",
+  "find_trades": 663,
+  "find_R": 25.3,
+  "find_avgR": 0.0381,
+  "find_t": 0.76,
+  "find_markets_pos": 8,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 MACD+EMA200 exitM*",
+  "find_trades": 1132,
+  "find_R": 21.8,
+  "find_avgR": 0.0193,
+  "find_t": 0.7,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Donchian55 exitT",
+  "find_trades": 5607,
+  "find_R": 55.7,
+  "find_avgR": 0.0099,
+  "find_t": 0.57,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 MACD+EMA200 exitM*",
+  "find_trades": 6674,
+  "find_R": 41.2,
+  "find_avgR": 0.0062,
+  "find_t": 0.55,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Supertrend exitT",
+  "find_trades": 4649,
+  "find_R": 49.2,
+  "find_avgR": 0.0106,
+  "find_t": 0.55,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 RSI2+SMA200 exitM",
+  "find_trades": 719,
+  "find_R": 13.4,
+  "find_avgR": 0.0186,
+  "find_t": 0.54,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Donchian20 exitT",
+  "find_trades": 9261,
+  "find_R": 62.0,
+  "find_avgR": 0.0067,
+  "find_t": 0.49,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Zscore2 exitT*",
+  "find_trades": 1363,
+  "find_R": 21.4,
+  "find_avgR": 0.0157,
+  "find_t": 0.45,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Donchian20 exitM*",
+  "find_trades": 2288,
+  "find_R": 19.4,
+  "find_avgR": 0.0085,
+  "find_t": 0.44,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 ADX25+DI exitM*",
+  "find_trades": 309,
+  "find_R": 6.7,
+  "find_avgR": 0.0218,
+  "find_t": 0.41,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 InsideBar exitT",
+  "find_trades": 1142,
+  "find_R": 16.1,
+  "find_avgR": 0.0141,
+  "find_t": 0.36,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 EMA50/200 exitM*",
+  "find_trades": 1156,
+  "find_R": 10.7,
+  "find_avgR": 0.0092,
+  "find_t": 0.34,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 InsideBar exitM*",
+  "find_trades": 1365,
+  "find_R": 10.8,
+  "find_avgR": 0.0079,
+  "find_t": 0.31,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 BollReentry exitM",
+  "find_trades": 1622,
+  "find_R": 10.9,
+  "find_avgR": 0.0067,
+  "find_t": 0.29,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 BollBreak exitT",
+  "find_trades": 1300,
+  "find_R": 12.6,
+  "find_avgR": 0.0097,
+  "find_t": 0.27,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 3inRow exitT*",
+  "find_trades": 2317,
+  "find_R": 17.1,
+  "find_avgR": 0.0074,
+  "find_t": 0.27,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 3,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 4inRow exitT*",
+  "find_trades": 1510,
+  "find_R": 12.4,
+  "find_avgR": 0.0082,
+  "find_t": 0.25,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 TSMOM20 exitT",
+  "find_trades": 1369,
+  "find_R": 10.4,
+  "find_avgR": 0.0076,
+  "find_t": 0.22,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 EMA20/100 exitT",
+  "find_trades": 2443,
+  "find_R": 4.6,
+  "find_avgR": 0.0019,
+  "find_t": 0.07,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "S:London7",
+  "find_trades": 30358,
+  "find_R": 12.2,
+  "find_avgR": 0.0004,
+  "find_t": 0.06,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 EMA10/50 exitM*",
+  "find_trades": 4642,
+  "find_R": 0.3,
+  "find_avgR": 0.0001,
+  "find_t": 0.0,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 EMA50/200 exitT",
+  "find_trades": 1156,
+  "find_R": -1.1,
+  "find_avgR": -0.001,
+  "find_t": -0.03,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 EMA50/200 exitM*",
+  "find_trades": 174,
+  "find_R": -0.8,
+  "find_avgR": -0.0045,
+  "find_t": -0.06,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 EMA10/50 exitT",
+  "find_trades": 4563,
+  "find_R": -11.4,
+  "find_avgR": -0.0025,
+  "find_t": -0.13,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Supertrend exitM*",
+  "find_trades": 4694,
+  "find_R": -13.2,
+  "find_avgR": -0.0028,
+  "find_t": -0.21,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 BollBreak exitM*",
+  "find_trades": 1521,
+  "find_R": -9.3,
+  "find_avgR": -0.0061,
+  "find_t": -0.26,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 4inRow exitM",
+  "find_trades": 1873,
+  "find_R": -11.3,
+  "find_avgR": -0.0061,
+  "find_t": -0.28,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 InsideBar exitM*",
+  "find_trades": 8473,
+  "find_R": -30.1,
+  "find_avgR": -0.0036,
+  "find_t": -0.35,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Zscore2 exitM",
+  "find_trades": 1521,
+  "find_R": -15.9,
+  "find_avgR": -0.0105,
+  "find_t": -0.44,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 ADX25+DI exitM*",
+  "find_trades": 2744,
+  "find_R": -28.1,
+  "find_avgR": -0.0102,
+  "find_t": -0.58,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Donchian55 exitM*",
+  "find_trades": 7741,
+  "find_R": -54.1,
+  "find_avgR": -0.007,
+  "find_t": -0.67,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Stoch exitT*",
+  "find_trades": 9941,
+  "find_R": -92.5,
+  "find_avgR": -0.0093,
+  "find_t": -0.71,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 TSMOM120 exitT",
+  "find_trades": 470,
+  "find_R": -21.7,
+  "find_avgR": -0.0462,
+  "find_t": -0.78,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 RSI14 exitT*",
+  "find_trades": 655,
+  "find_R": -26.9,
+  "find_avgR": -0.0411,
+  "find_t": -0.8,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 RSI2+SMA200 exitT*",
+  "find_trades": 4746,
+  "find_R": -73.8,
+  "find_avgR": -0.0155,
+  "find_t": -0.82,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "S:AsianBreakout",
+  "find_trades": 19543,
+  "find_R": -122.1,
+  "find_avgR": -0.0062,
+  "find_t": -0.82,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 NR7 exitT",
+  "find_trades": 1673,
+  "find_R": -46.4,
+  "find_avgR": -0.0277,
+  "find_t": -0.88,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Supertrend exitT",
+  "find_trades": 780,
+  "find_R": -33.2,
+  "find_avgR": -0.0425,
+  "find_t": -0.93,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 3inRow exitM",
+  "find_trades": 3460,
+  "find_R": -53.5,
+  "find_avgR": -0.0155,
+  "find_t": -0.98,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Donchian20 exitM*",
+  "find_trades": 12861,
+  "find_R": -106.9,
+  "find_avgR": -0.0083,
+  "find_t": -1.02,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Stoch exitM",
+  "find_trades": 12160,
+  "find_R": -105.8,
+  "find_avgR": -0.0087,
+  "find_t": -1.03,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 Supertrend exitM*",
+  "find_trades": 790,
+  "find_R": -31.8,
+  "find_avgR": -0.0402,
+  "find_t": -1.24,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 EMA20/100 exitT",
+  "find_trades": 386,
+  "find_R": -32.8,
+  "find_avgR": -0.0849,
+  "find_t": -1.32,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 RSI2+SMA200 exitM",
+  "find_trades": 5120,
+  "find_R": -89.9,
+  "find_avgR": -0.0175,
+  "find_t": -1.35,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 TSMOM120 exitM*",
+  "find_trades": 579,
+  "find_R": -30.8,
+  "find_avgR": -0.0532,
+  "find_t": -1.38,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 ADX25+DI exitT",
+  "find_trades": 2569,
+  "find_R": -92.1,
+  "find_avgR": -0.0358,
+  "find_t": -1.41,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 EMA20/100 exitM*",
+  "find_trades": 386,
+  "find_R": -26.2,
+  "find_avgR": -0.0678,
+  "find_t": -1.44,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "S:MondayGapFade",
+  "find_trades": 2856,
+  "find_R": -64.3,
+  "find_avgR": -0.0225,
+  "find_t": -1.44,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 2,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 NR7 exitT",
+  "find_trades": 9588,
+  "find_R": -189.1,
+  "find_avgR": -0.0197,
+  "find_t": -1.46,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 RSI14 exitT*",
+  "find_trades": 4816,
+  "find_R": -132.6,
+  "find_avgR": -0.0275,
+  "find_t": -1.49,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 BollReentry exitT*",
+  "find_trades": 9481,
+  "find_R": -195.5,
+  "find_avgR": -0.0206,
+  "find_t": -1.54,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 EMA10/50 exitT",
+  "find_trades": 823,
+  "find_R": -62.1,
+  "find_avgR": -0.0754,
+  "find_t": -1.73,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 EMA10/50 exitM*",
+  "find_trades": 832,
+  "find_R": -47.2,
+  "find_avgR": -0.0567,
+  "find_t": -1.78,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 ADX25+DI exitT",
+  "find_trades": 292,
+  "find_R": -38.4,
+  "find_avgR": -0.1315,
+  "find_t": -1.87,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 RSI14 exitM",
+  "find_trades": 669,
+  "find_R": -47.1,
+  "find_avgR": -0.0705,
+  "find_t": -1.91,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 TSMOM60 exitT",
+  "find_trades": 810,
+  "find_R": -69.8,
+  "find_avgR": -0.0862,
+  "find_t": -1.93,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 1,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 FadeBigBar exitM",
+  "find_trades": 735,
+  "find_R": -56.6,
+  "find_avgR": -0.0769,
+  "find_t": -2.22,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 IBS exitM",
+  "find_trades": 4600,
+  "find_R": -141.4,
+  "find_avgR": -0.0307,
+  "find_t": -2.24,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 FadeBigBar exitT*",
+  "find_trades": 663,
+  "find_R": -78.3,
+  "find_avgR": -0.1181,
+  "find_t": -2.43,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 RSI14 exitM",
+  "find_trades": 4998,
+  "find_R": -173.0,
+  "find_avgR": -0.0346,
+  "find_t": -2.67,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "S:PrevDayFade",
+  "find_trades": 23282,
+  "find_R": -393.8,
+  "find_avgR": -0.0169,
+  "find_t": -2.72,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 BollReentry exitM",
+  "find_trades": 10144,
+  "find_R": -257.5,
+  "find_avgR": -0.0254,
+  "find_t": -2.76,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Zscore2 exitT*",
+  "find_trades": 8761,
+  "find_R": -370.8,
+  "find_avgR": -0.0423,
+  "find_t": -3.06,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 NR7 exitM*",
+  "find_trades": 12209,
+  "find_R": -319.7,
+  "find_avgR": -0.0262,
+  "find_t": -3.07,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 IBS exitT*",
+  "find_trades": 2747,
+  "find_R": -205.1,
+  "find_avgR": -0.0747,
+  "find_t": -3.09,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "S:PrevDayBreak",
+  "find_trades": 23182,
+  "find_R": -542.4,
+  "find_avgR": -0.0234,
+  "find_t": -3.71,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 FadeBigBar exitT*",
+  "find_trades": 8424,
+  "find_R": -452.0,
+  "find_avgR": -0.0537,
+  "find_t": -3.82,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "D1 TSMOM60 exitM*",
+  "find_trades": 988,
+  "find_R": -121.4,
+  "find_avgR": -0.1229,
+  "find_t": -4.22,
+  "find_markets_pos": 0,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 Zscore2 exitM",
+  "find_trades": 9670,
+  "find_R": -482.7,
+  "find_avgR": -0.0499,
+  "find_t": -5.33,
+  "find_markets_pos": 0,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "H4 FadeBigBar exitM",
+  "find_trades": 10278,
+  "find_R": -602.4,
+  "find_avgR": -0.0586,
+  "find_t": -6.47,
+  "find_markets_pos": 0,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ },
+ {
+  "variant": "S:NYfade",
+  "find_trades": 30734,
+  "find_R": -1014.6,
+  "find_avgR": -0.033,
+  "find_t": -6.79,
+  "find_markets_pos": 0,
+  "find_subperiods_pos": 0,
+  "survives_find": false
+ }
+]

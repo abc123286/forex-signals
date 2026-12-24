@@ -29,3 +29,15 @@ The same search on fake random-walk prices must give (almost) no survivors, or t
 ## Confirm (2016-2026, never used in the find step) - survivors only
 average R > 0 with t >= 2.0, positive in BOTH 2016-2019 and 2020-2026, >= 6 of 10 markets positive.
 Anything that passes is reported as "survived" - still a paper-only record first; nothing live changes without the user.
+
+## Results (24 Dec 2026)
+Engine checks: matches a plain reference loop exactly; on fake random-walk prices 0 of 90 survive (best t 1.71).
+REAL: 90 variants, 40 positive in 2004-2015 before the strict bar, but **0 survive the find step** (best t 2.16 < 3.0)
+-> nothing to confirm. Result: no technique passes.
+
+Extra look (NOT part of the pass rule, just to show what the near misses did on 2016-2026):
+- D1 Donchian55 (trend exit): find +91.7R t 2.16 -> 2016-26 -58.6R (both parts negative).
+- D1 Stochastic 20/80 (with trend exit): find +100R t 1.84 -> 2016-26 +61.0R t 1.18 (2016-19 +55.1, 2020-26 +5.9,
+  8/10 markets positive); whole 2004-2026 +161R over ~3,280 trades, avg +0.05R, t 2.14. Most consistent near miss,
+  but with 90 variants tried one result around t 2 is expected by chance alone.
+- H4 Keltner, H4 Bollinger breakout, D1 Keltner, D1 Donchian55 (reversion exit): all flat or negative in 2016-26.

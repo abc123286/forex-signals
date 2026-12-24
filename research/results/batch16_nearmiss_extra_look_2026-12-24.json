@@ -1,0 +1,62 @@
+{
+ "D1 Donchian55 exitT": {
+  "conf_trades": 892,
+  "conf_R": -58.6,
+  "conf_t": -1.53,
+  "y2016_19": -19.9,
+  "y2020_26": -38.7,
+  "markets_pos": 4,
+  "all_2004_26_R": 33.1,
+  "all_t": 0.58
+ },
+ "D1 Stoch exitT*": {
+  "conf_trades": 1569,
+  "conf_R": 61.0,
+  "conf_t": 1.18,
+  "y2016_19": 55.1,
+  "y2020_26": 5.9,
+  "markets_pos": 8,
+  "all_2004_26_R": 161.0,
+  "all_t": 2.14
+ },
+ "H4 Keltner exitT": {
+  "conf_trades": 5190,
+  "conf_R": -95.9,
+  "conf_t": -1.02,
+  "y2016_19": 2.1,
+  "y2020_26": -98.0,
+  "markets_pos": 4,
+  "all_2004_26_R": 72.4,
+  "all_t": 0.54
+ },
+ "D1 Donchian55 exitM*": {
+  "conf_trades": 1247,
+  "conf_R": -44.1,
+  "conf_t": -1.34,
+  "y2016_19": -6.7,
+  "y2020_26": -37.4,
+  "markets_pos": 1,
+  "all_2004_26_R": 11.8,
+  "all_t": 0.25
+ },
+ "H4 BollBreak exitT": {
+  "conf_trades": 7656,
+  "conf_R": -36.5,
+  "conf_t": -0.32,
+  "y2016_19": 105.0,
+  "y2020_26": -141.4,
+  "markets_pos": 2,
+  "all_2004_26_R": 139.8,
+  "all_t": 0.85
+ },
+ "D1 Keltner exitT": {
+  "conf_trades": 805,
+  "conf_R": -0.5,
+  "conf_t": -0.01,
+  "y2016_19": -14.7,
+  "y2020_26": 14.2,
+  "markets_pos": 4,
+  "all_2004_26_R": 56.1,
+  "all_t": 1.05
+ }
+}
