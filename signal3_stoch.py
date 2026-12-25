@@ -11,7 +11,8 @@ the best near miss of a 90-idea search; it did not pass the strict bar). User ch
   Pairs alerted: EUR/USD GBP/USD USD/JPY AUD/USD NZD/USD USD/CAD USD/CHF EUR/GBP EUR/JPY.
   Gold (XAU/USD) is recorded only (stop ~ $35 at 0.01 lot - too large for the user's account), like signal 2.
 Checked once a day, 21:10-21:55 UTC on weekdays. Pairs the main bot downloads are reused; the other 6 cost
-1 request each per day. SL/TP results are confirmed from the daily candles, so a result message can arrive up to a day late.
+1 request each per day. TP/SL on EUR/USD, GBP/USD, USD/JPY (and gold) are checked every run from the hourly candles
+(result within ~10 min); the other pairs and the 20-day limit are confirmed once a day.
 Never raises: errors are printed and the main bot goes on.
 """
 from datetime import timedelta, timezone
@@ -117,17 +118,52 @@ def follow(tr, d, pair, send):
         elif n >= HOLD_DAYS:
             how, px = "time", x["close"]
         if how:
-            pip = S.pip_size(pair)
-            pips = (px - tr["entry"]) / pip * (1 if buy else -1) - SPREAD[pair]
-            tr.update(status="closed", how=how, exit=px, closed_day=x["time"].isoformat(), pips=round(pips, 1),
-                      r=round(pips / tr["sl_pips"], 2))
-            if send and pair not in RECORD_ONLY:
-                icon = {"tp": "✅ take profit hit", "sl": "❌ stop loss hit",
-                        "time": "⏱ 20 days up - CLOSE now"}[how]
-                send(f"{HEAD}\n{icon}: <b>{tr['side']} {pair}</b>\n"
-                     f"Entry {fmt(pair, tr['entry'])} → {fmt(pair, px)} = {pips:+.0f} pips ({tr['r']:+.2f}R)" + FOOT)
+            close_trade(tr, pair, how, px, x["time"], send)
             return True
     return False
+
+
+def close_trade(tr, pair, how, px, when, send):
+    buy = tr["side"] == "BUY"
+    pip = S.pip_size(pair)
+    pips = (px - tr["entry"]) / pip * (1 if buy else -1) - SPREAD[pair]
+    tr.update(status="closed", how=how, exit=px, closed_day=when.isoformat(), pips=round(pips, 1),
+              r=round(pips / tr["sl_pips"], 2))
+    if send and pair not in RECORD_ONLY:
+        icon = {"tp": "✅ take profit hit", "sl": "❌ stop loss hit",
+                "time": "⏱ 20 days up - CLOSE now"}[how]
+        send(f"{HEAD}\n{icon}: <b>{tr['side']} {pair}</b>\n"
+             f"Entry {fmt(pair, tr['entry'])} → {fmt(pair, px)} = {pips:+.0f} pips ({tr['r']:+.2f}R)" + FOOT)
+
+
+def follow_intraday(st, h1_by_pair, send):
+    """Every run: check open trades on pairs the main bot already downloads (no extra requests) against the
+    hourly candles since the entry day began, so TP/SL results arrive within ~10 minutes. SL first in one candle.
+    The 20-day time limit and the other pairs are still handled once a day. Returns True if anything closed."""
+    changed = False
+    for pair in list(st.get("open", {})):
+        h1 = h1_by_pair.get(pair)
+        if not h1:
+            continue
+        tr = st["open"][pair]
+        buy = tr["side"] == "BUY"
+        start = tr["entry_key"] * 86400 - 3 * 3600
+        for c in h1:
+            if c["time"].timestamp() < start:
+                continue
+            how = None
+            if (c["low"] <= tr["sl"]) if buy else (c["high"] >= tr["sl"]):
+                how, px = "sl", tr["sl"]
+            elif (c["high"] >= tr["tp"]) if buy else (c["low"] <= tr["tp"]):
+                how, px = "tp", tr["tp"]
+            if how:
+                close_trade(tr, pair, how, px, c["time"], send)
+                st["done"].append(tr)
+                del st["open"][pair]
+                print(f"[signal 3] {pair} closed intraday: {how}")
+                changed = True
+                break
+    return changed
 
 
 def get_h1(pair, h1_by_pair, fetch, api_key):
@@ -140,10 +176,11 @@ def run_signal3(data, h1_by_pair, now, fetch, api_key, send=None):
     """Returns True if data changed."""
     try:
         st = data.setdefault("signal3", {"open": {}, "done": [], "checked": {}})
+        moved = follow_intraday(st, h1_by_pair, send)
         if now.weekday() >= 5 or not (now.hour == 21 and 10 <= now.minute <= 55):
-            return False
+            return moved
         day_key = int((now.timestamp() + 3 * 3600) // 86400)          # the new day that just started
-        changed = False
+        changed = moved
         for n, pair in enumerate(PAIRS):
             if st["checked"].get(pair) == day_key:
                 continue
