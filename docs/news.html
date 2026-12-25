@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News demo - Claude's stock ideas (paper only)</title>
+<style>
+  :root { --bg:#0f1420; --card:#171e2e; --line:#26304a; --text:#e6e9f0; --muted:#8a93a8;
+          --green:#2ecc71; --red:#ff5c5c; --amber:#f5b041; --blue:#5aa9ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .wrap { max-width:980px; margin:0 auto; padding:16px; }
+  h1 { font-size:20px; margin:4px 0 2px; }
+  .sub { color:var(--muted); font-size:13px; }
+  .demo { display:inline-block; background:var(--amber); color:#1b1b1b; font-weight:700; font-size:12px;
+          padding:2px 8px; border-radius:999px; margin-left:6px; vertical-align:middle; }
+  .warn { background:#2a2414; border:1px solid #5a4a1a; color:#f3d79a; border-radius:10px; padding:10px 12px; margin:12px 0; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin:8px 0 12px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
+  .stat .k { color:var(--muted); font-size:12px; } .stat .v { font-size:19px; font-weight:700; margin-top:2px; }
+  h2 { font-size:16px; margin:20px 0 8px; } h3 { font-size:14px; margin:14px 0 4px; color:var(--muted); }
+  .cards { display:grid; gap:10px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .row { display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+  .buy { color:var(--green); font-weight:700; } .sell { color:var(--red); font-weight:700; }
+  .muted { color:var(--muted); font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; }
+  .tbl { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  .pill { font-size:12px; padding:2px 8px; border-radius:999px; background:#22304d; }
+  .win { color:var(--green); } .loss { color:var(--red); }
+  .empty { color:var(--muted); font-size:13px; padding:10px 2px; }
+  .tabs button { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:6px 12px; margin-right:6px; cursor:pointer; }
+  .tabs button.on { background:var(--blue); color:#0b1020; border-color:var(--blue); font-weight:700; }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>📰 News demo <span class="demo">PAPER ONLY</span></h1>
+  <div class="sub">Claude reads the news each weekday before the US open (8:42pm MYT) and may suggest up to 2 short-term stock trades.
+  The bot scores every idea: entry at the next US-market hourly open, SL/TP checked hour by hour, closed after 5 trading days, 0.05% cost.
+  Updated once a day after the US close (~5:20am MYT). <span id="upd"></span></div>
+  <div class="warn">⚠️ An experiment, not a strategy: past tests found news-reading AIs did no better than chance. Judge it only after 30-50 ideas. No real money - not financial advice.</div>
+  <div class="grid" id="stats"></div>
+  <h2>Open & waiting ideas</h2><div class="tbl"><table id="open"></table></div>
+  <h2>Closed ideas</h2><div class="tbl"><table id="closed"></table></div>
+  <h2>Latest stock levels (used for SL/TP sizes)</h2><div class="tbl"><table id="levels"></table></div>
+  <p class="muted">R = result measured in "risk units": +1.5R means won 1.5x what was risked; -1R means the stop loss was hit.</p>
+</div>
+<script>
+const MYT = t => t ? new Date(t).toLocaleString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}) : '-';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('data/news_demo.json?'+Date.now()).then(r=>r.json()).then(d=>{
+  document.getElementById('upd').textContent = d.updated ? 'Last update: '+MYT(d.updated)+' MYT.' : 'No update yet - first check Mon 28 Dec 8:42pm MYT.';
+  const s = d.stats || {}, tr = d.trades || [];
+  const wr = s.closed ? Math.round(100*s.wins/s.closed)+'%' : '-';
+  document.getElementById('stats').innerHTML = [['Ideas so far', tr.length],['Closed', s.closed||0],['Win rate', wr],
+    ['Total R', s.closed ? (s.total_R>0?'+':'')+s.total_R : '-'],['Open / waiting', tr.filter(t=>t.status==='open'||t.status==='pending').length]]
+    .map(([k,v])=>`<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`).join('');
+  const side = t => `<span class="${t.side==='BUY'?'buy':'sell'}">${t.side}</span>`;
+  const op = tr.filter(t=>t.status==='open'||t.status==='pending');
+  document.getElementById('open').innerHTML = op.length ? '<tr><th>Idea (MYT)</th><th>Stock</th><th>Side</th><th>Entry</th><th>SL</th><th>TP</th><th>Status</th><th>Why</th></tr>' +
+    op.map(t=>`<tr><td>${MYT(t.time)}</td><td>${esc(t.symbol)}</td><td>${side(t)}</td><td>${t.entry??'next open'}</td><td>${t.sl??('-'+t.sl_pct+'%')}</td><td>${t.tp??('+'+t.tp_pct+'%')}</td><td><span class="pill">${t.status}</span></td><td style="white-space:normal">${esc(t.why)}</td></tr>`).join('')
+    : '<tr><td class="empty">None right now.</td></tr>';
+  const cl = tr.filter(t=>t.status==='closed').reverse();
+  const how = {tp:'✅ TP', sl:'❌ SL', time:'⏱ 5 days'};
+  document.getElementById('closed').innerHTML = cl.length ? '<tr><th>Idea (MYT)</th><th>Stock</th><th>Side</th><th>Entry → Exit</th><th>How</th><th>Result</th><th>Why</th></tr>' +
+    cl.map(t=>`<tr><td>${MYT(t.time)}</td><td>${esc(t.symbol)}</td><td>${side(t)}</td><td>${t.entry} → ${t.exit}</td><td>${how[t.how]||t.how}</td><td class="${t.r>0?'win':'loss'}">${t.pct>0?'+':''}${t.pct}% (${t.r>0?'+':''}${t.r}R)</td><td style="white-space:normal">${esc(t.why)}</td></tr>`).join('')
+    : '<tr><td class="empty">No closed ideas yet.</td></tr>';
+  const lv = d.stocks || {};
+  const ks = Object.keys(lv);
+  document.getElementById('levels').innerHTML = ks.length ? '<tr><th>Stock</th><th>Close</th><th>Day</th><th>Typical daily move</th><th>20-day high / low</th><th>5-day change</th></tr>' +
+    ks.map(k=>{const x=lv[k]; return `<tr><td>${k}</td><td>${x.close}</td><td>${x.day}</td><td>${x.atr_pct}%</td><td>${x.high20} / ${x.low20}</td><td class="${x.change_5d_pct>=0?'win':'loss'}">${x.change_5d_pct>0?'+':''}${x.change_5d_pct}%</td></tr>`}).join('')
+    : '<tr><td class="empty">Filled after the first US close.</td></tr>';
+}).catch(()=>{ document.getElementById('upd').textContent='Could not load the data file.'; });
+</script>
+</body>
+</html>

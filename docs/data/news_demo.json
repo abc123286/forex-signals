@@ -1,0 +1,13 @@
+{
+ "note": "PAPER ONLY. Claude writes requests to docs/data/news_demo_requests.json, never to this file.",
+ "trades": [],
+ "handled": {},
+ "stocks": {},
+ "stats": {
+  "closed": 0,
+  "open": 0,
+  "wins": 0,
+  "total_R": 0,
+  "total_pct": 0
+ }
+}
