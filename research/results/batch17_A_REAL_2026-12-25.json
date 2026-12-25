@@ -1,0 +1,322 @@
+[
+ {
+  "variant": "A London KZ | PDH/PDL | FVG | Liq",
+  "find_trades": 611,
+  "find_R": 33.5,
+  "find_avgR": 0.0549,
+  "find_t": 1.05,
+  "find_win_pct": 45.2,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 677,
+  "conf_R": -59.3,
+  "conf_t": -1.81,
+  "conf_sub_R": [
+   -16.3,
+   -43.0
+  ],
+  "conf_markets_pos": 1,
+  "PASS": false
+ },
+ {
+  "variant": "A London KZ | PDH/PDL | OTE | Liq",
+  "find_trades": 1411,
+  "find_R": 22.0,
+  "find_avgR": 0.0156,
+  "find_t": 0.38,
+  "find_win_pct": 38.1,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 1670,
+  "conf_R": -203.8,
+  "conf_t": -3.03,
+  "conf_sub_R": [
+   -96.7,
+   -107.1
+  ],
+  "conf_markets_pos": 1,
+  "PASS": false
+ },
+ {
+  "variant": "A London KZ | PDH/PDL | FVG | 2R",
+  "find_trades": 754,
+  "find_R": 6.7,
+  "find_avgR": 0.0089,
+  "find_t": 0.22,
+  "find_win_pct": 45.2,
+  "find_markets_pos": 7,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 834,
+  "conf_R": -34.9,
+  "conf_t": -1.08,
+  "conf_sub_R": [
+   -4.8,
+   -30.0
+  ],
+  "conf_markets_pos": 4,
+  "PASS": false
+ },
+ {
+  "variant": "A NY KZ | Asian | FVG | Liq",
+  "find_trades": 504,
+  "find_R": 1.9,
+  "find_avgR": 0.0038,
+  "find_t": 0.08,
+  "find_win_pct": 45.6,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 2,
+  "survives_find": false,
+  "conf_trades": 557,
+  "conf_R": -44.8,
+  "conf_t": -1.79,
+  "conf_sub_R": [
+   -2.9,
+   -41.9
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "A NY KZ | PDH/PDL | FVG | Liq",
+  "find_trades": 473,
+  "find_R": 1.8,
+  "find_avgR": 0.0038,
+  "find_t": 0.08,
+  "find_win_pct": 47.1,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 466,
+  "conf_R": -24.0,
+  "conf_t": -1.09,
+  "conf_sub_R": [
+   -15.8,
+   -8.2
+  ],
+  "conf_markets_pos": 3,
+  "PASS": false
+ },
+ {
+  "variant": "A NY KZ | PDH/PDL | OTE | Liq",
+  "find_trades": 1138,
+  "find_R": -3.3,
+  "find_avgR": -0.0029,
+  "find_t": -0.08,
+  "find_win_pct": 44.9,
+  "find_markets_pos": 6,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 1147,
+  "conf_R": -180.1,
+  "conf_t": -4.18,
+  "conf_sub_R": [
+   -58.6,
+   -121.5
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "A NY KZ | PDH/PDL | FVG | 2R",
+  "find_trades": 563,
+  "find_R": -11.4,
+  "find_avgR": -0.0203,
+  "find_t": -0.54,
+  "find_win_pct": 46.5,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 533,
+  "conf_R": -42.1,
+  "conf_t": -2.14,
+  "conf_sub_R": [
+   -19.0,
+   -23.1
+  ],
+  "conf_markets_pos": 3,
+  "PASS": false
+ },
+ {
+  "variant": "A NY KZ | PDH/PDL | OTE | 2R",
+  "find_trades": 1162,
+  "find_R": -24.2,
+  "find_avgR": -0.0208,
+  "find_t": -0.66,
+  "find_win_pct": 45.8,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 1179,
+  "conf_R": -214.5,
+  "conf_t": -5.71,
+  "conf_sub_R": [
+   -68.9,
+   -145.6
+  ],
+  "conf_markets_pos": 1,
+  "PASS": false
+ },
+ {
+  "variant": "A NY KZ | Asian | OTE | Liq",
+  "find_trades": 1891,
+  "find_R": -64.6,
+  "find_avgR": -0.0341,
+  "find_t": -1.27,
+  "find_win_pct": 43.3,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 2014,
+  "conf_R": -355.7,
+  "conf_t": -6.7,
+  "conf_sub_R": [
+   -126.6,
+   -229.1
+  ],
+  "conf_markets_pos": 1,
+  "PASS": false
+ },
+ {
+  "variant": "A London KZ | PDH/PDL | OTE | 2R",
+  "find_trades": 1462,
+  "find_R": -76.4,
+  "find_avgR": -0.0523,
+  "find_t": -1.59,
+  "find_win_pct": 39.7,
+  "find_markets_pos": 5,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 1720,
+  "conf_R": -256.6,
+  "conf_t": -4.81,
+  "conf_sub_R": [
+   -95.4,
+   -161.2
+  ],
+  "conf_markets_pos": 0,
+  "PASS": false
+ },
+ {
+  "variant": "A London KZ | Asian | FVG | Liq",
+  "find_trades": 471,
+  "find_R": -49.2,
+  "find_avgR": -0.1044,
+  "find_t": -1.92,
+  "find_win_pct": 40.8,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 603,
+  "conf_R": -80.6,
+  "conf_t": -2.85,
+  "conf_sub_R": [
+   -25.6,
+   -54.9
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "A NY KZ | Asian | FVG | 2R",
+  "find_trades": 1051,
+  "find_R": -65.2,
+  "find_avgR": -0.062,
+  "find_t": -2.24,
+  "find_win_pct": 44.0,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 954,
+  "conf_R": -85.0,
+  "conf_t": -3.01,
+  "conf_sub_R": [
+   -18.6,
+   -66.3
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "A London KZ | Asian | FVG | 2R",
+  "find_trades": 1732,
+  "find_R": -109.7,
+  "find_avgR": -0.0634,
+  "find_t": -2.34,
+  "find_win_pct": 41.0,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 1748,
+  "conf_R": -109.2,
+  "conf_t": -2.24,
+  "conf_sub_R": [
+   -26.0,
+   -83.2
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "A NY KZ | Asian | OTE | 2R",
+  "find_trades": 2321,
+  "find_R": -125.1,
+  "find_avgR": -0.0539,
+  "find_t": -2.37,
+  "find_win_pct": 43.1,
+  "find_markets_pos": 4,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 2438,
+  "conf_R": -487.0,
+  "conf_t": -8.92,
+  "conf_sub_R": [
+   -192.8,
+   -294.1
+  ],
+  "conf_markets_pos": 1,
+  "PASS": false
+ },
+ {
+  "variant": "A London KZ | Asian | OTE | Liq",
+  "find_trades": 2856,
+  "find_R": -247.8,
+  "find_avgR": -0.0868,
+  "find_t": -3.79,
+  "find_win_pct": 39.6,
+  "find_markets_pos": 3,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 3348,
+  "conf_R": -517.4,
+  "conf_t": -7.04,
+  "conf_sub_R": [
+   -216.9,
+   -300.5
+  ],
+  "conf_markets_pos": 1,
+  "PASS": false
+ },
+ {
+  "variant": "A London KZ | Asian | OTE | 2R",
+  "find_trades": 4114,
+  "find_R": -352.1,
+  "find_avgR": -0.0856,
+  "find_t": -4.26,
+  "find_win_pct": 36.7,
+  "find_markets_pos": 2,
+  "find_subperiods_pos": 1,
+  "survives_find": false,
+  "conf_trades": 4299,
+  "conf_R": -501.7,
+  "conf_t": -5.79,
+  "conf_sub_R": [
+   -227.0,
+   -274.7
+  ],
+  "conf_markets_pos": 0,
+  "PASS": false
+ }
+]

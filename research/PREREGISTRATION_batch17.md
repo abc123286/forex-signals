@@ -31,3 +31,15 @@ Find = 2014-2019 (sub-periods 2014-15, 2016-17, 2018-19); confirm = 2020-2026 (2
 Find: average R > 0 with t >= 3.0, >= 6 of 10 markets positive, >= 2 of 3 sub-periods positive.
 Confirm (survivors only): average R > 0 with t >= 2.0, both confirm sub-periods positive, >= 6 of 10 markets positive.
 Fake random-walk prices must give (almost) no survivors. Nothing live changes without the user.
+
+## Results (25 Dec 2026) - all FAIL
+Engine checks: fake random-walk prices -> 0 survivors in both parts.
+Part A (1H, 2004-2026, 16 variants): 0 survive the find step (best t 1.05). Every one of the 16 variants LOST in 2016-2026
+(from -24R to -517R). OTE entries were the worst (up to -853R over the whole period).
+Part B (M5 Silver Bullet, 2014-2026 from MT5, 6 variants): 0 survive; all 6 lost in both 2014-19 and 2020-26
+(e.g. AM 10-11 window: -92R then -145R; win rates 28-37%).
+Cost check (spread set to zero): the AM and PM Silver Bullet still lose (AM -49R / -93R); only the London 3-4 2R window
+is about flat (+2R / +11R). Part A with zero cost: 3 of 16 variants slightly positive in both periods (+8 to +12R in
+2016-26), the rest negative. So the ICT rules lose mostly because the setups themselves don't predict direction,
+not only because of costs.
+MT5 5-minute data kept out of the repo (research/data/mt5_m5 is git-ignored).

@@ -1,0 +1,122 @@
+[
+ {
+  "variant": "B Silver Bullet AM 10-11 | Liq",
+  "find_trades": 604,
+  "find_R": -138.1,
+  "find_avgR": -0.2286,
+  "find_t": -3.21,
+  "find_win_pct": 25.8,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 718,
+  "conf_R": -125.9,
+  "conf_t": -2.68,
+  "conf_sub_R": [
+   -73.2,
+   -52.7
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "B Silver Bullet London 3-4 | Liq",
+  "find_trades": 581,
+  "find_R": -154.1,
+  "find_avgR": -0.2652,
+  "find_t": -3.77,
+  "find_win_pct": 24.3,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 653,
+  "conf_R": -87.1,
+  "conf_t": -1.81,
+  "conf_sub_R": [
+   -4.7,
+   -82.4
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "B Silver Bullet AM 10-11 | 2R",
+  "find_trades": 674,
+  "find_R": -139.7,
+  "find_avgR": -0.2073,
+  "find_t": -3.93,
+  "find_win_pct": 31.8,
+  "find_markets_pos": 0,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 786,
+  "conf_R": -120.4,
+  "conf_t": -3.07,
+  "conf_sub_R": [
+   -63.7,
+   -56.8
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "B Silver Bullet London 3-4 | 2R",
+  "find_trades": 633,
+  "find_R": -138.7,
+  "find_avgR": -0.2191,
+  "find_t": -3.98,
+  "find_win_pct": 30.6,
+  "find_markets_pos": 0,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 721,
+  "conf_R": -142.1,
+  "conf_t": -3.78,
+  "conf_sub_R": [
+   -38.7,
+   -103.4
+  ],
+  "conf_markets_pos": 2,
+  "PASS": false
+ },
+ {
+  "variant": "B Silver Bullet PM 2-3 | Liq",
+  "find_trades": 586,
+  "find_R": -160.6,
+  "find_avgR": -0.2741,
+  "find_t": -4.79,
+  "find_win_pct": 30.2,
+  "find_markets_pos": 1,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 734,
+  "conf_R": -181.4,
+  "conf_t": -4.96,
+  "conf_sub_R": [
+   -82.5,
+   -98.9
+  ],
+  "conf_markets_pos": 1,
+  "PASS": false
+ },
+ {
+  "variant": "B Silver Bullet PM 2-3 | 2R",
+  "find_trades": 652,
+  "find_R": -188.9,
+  "find_avgR": -0.2897,
+  "find_t": -6.23,
+  "find_win_pct": 32.1,
+  "find_markets_pos": 0,
+  "find_subperiods_pos": 0,
+  "survives_find": false,
+  "conf_trades": 796,
+  "conf_R": -189.0,
+  "conf_t": -5.55,
+  "conf_sub_R": [
+   -97.8,
+   -91.2
+  ],
+  "conf_markets_pos": 1,
+  "PASS": false
+ }
+]
