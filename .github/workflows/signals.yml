@@ -81,6 +81,7 @@ jobs:
           if [ -f docs/data/orderblock.json ]; then git add docs/data/orderblock.json; fi
           if [ -f docs/data/fvg.json ]; then git add docs/data/fvg.json; fi
           if [ -f docs/data/claude_desk.json ]; then git add docs/data/claude_desk.json; fi
+          if [ -f docs/data/news_demo.json ]; then git add docs/data/news_demo.json; fi
           for f in data/history/USDCAD_1h.csv data/history/NZDUSD_1h.csv data/history/EURGBP_1h.csv; do
             if [ -f "$f" ]; then git add "$f"; fi
           done

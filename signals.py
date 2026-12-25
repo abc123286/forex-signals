@@ -1227,6 +1227,11 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     except Exception as e:
         print(f"[signal 3] skipped: {e}")
     try:
+        import news_demo
+        news_demo.run_news_demo(now, api_key, fetch=None if fetch is fetch_candles else (lambda s: []))
+    except Exception as e:
+        print(f"[news demo] skipped: {e}")
+    try:
         import claude_desk
         claude_desk.run_claude_desk(data, h1_for_demo, now)
     except Exception as e:
