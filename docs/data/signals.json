@@ -3751,17 +3751,8 @@
     "USD/JPY|2026-12-24T01:05:00Z|BOJ Gov Ueda Speaks",
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
-  "news": [
-    {
-      "time": "2026-12-24T23:30:00Z",
-      "currency": "JPY",
-      "impact": "Medium",
-      "title": "Tokyo Core CPI y/y",
-      "forecast": "3.2%",
-      "previous": "2.9%"
-    }
-  ],
-  "updated": "2026-12-25T01:20:24Z",
+  "news": [],
+  "updated": "2026-12-25T01:30:26Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
