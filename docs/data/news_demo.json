@@ -2,12 +2,105 @@
  "note": "PAPER ONLY. Claude writes requests to docs/data/news_demo_requests.json, never to this file.",
  "trades": [],
  "handled": {},
- "stocks": {},
+ "stocks": {
+  "AAPL": {
+   "close": 345.74,
+   "day": "2026-12-24",
+   "atr14": 6.42,
+   "atr_pct": 1.86,
+   "high20": 359.5,
+   "low20": 323.2,
+   "change_5d_pct": 5.18
+  },
+  "MSFT": {
+   "close": 466.81,
+   "day": "2026-12-24",
+   "atr14": 13.38,
+   "atr_pct": 2.87,
+   "high20": 500.46,
+   "low20": 418.67,
+   "change_5d_pct": 6.21
+  },
+  "NVDA": {
+   "close": 141.83,
+   "day": "2026-12-24",
+   "atr14": 7.05,
+   "atr_pct": 4.97,
+   "high20": 159.98,
+   "low20": 118.25,
+   "change_5d_pct": 2.8
+  },
+  "AMZN": {
+   "close": 274.31,
+   "day": "2026-12-24",
+   "atr14": 6.05,
+   "atr_pct": 2.21,
+   "high20": 275.58,
+   "low20": 245.56,
+   "change_5d_pct": 5.67
+  },
+  "TSLA": {
+   "close": 393.37,
+   "day": "2026-12-24",
+   "atr14": 17.18,
+   "atr_pct": 4.37,
+   "high20": 430.5,
+   "low20": 343.6,
+   "change_5d_pct": 4.59
+  },
+  "META": {
+   "close": 737.74,
+   "day": "2026-12-24",
+   "atr14": 24.06,
+   "atr_pct": 3.26,
+   "high20": 744.64,
+   "low20": 620.8,
+   "change_5d_pct": 4.82
+  },
+  "GOOGL": {
+   "close": 292.99,
+   "day": "2026-12-24",
+   "atr14": 8.1,
+   "atr_pct": 2.76,
+   "high20": 301.68,
+   "low20": 259.0,
+   "change_5d_pct": 4.7
+  },
+  "NFLX": {
+   "close": 65.62,
+   "day": "2026-12-24",
+   "atr14": 1.91,
+   "atr_pct": 2.9,
+   "high20": 65.75,
+   "low20": 57.94,
+   "change_5d_pct": 8.48
+  },
+  "AMD": {
+   "close": 481.12,
+   "day": "2026-12-24",
+   "atr14": 29.79,
+   "atr_pct": 6.19,
+   "high20": 515.64,
+   "low20": 398.59,
+   "change_5d_pct": -5.16
+  },
+  "JPM": {
+   "close": 311.71,
+   "day": "2026-12-24",
+   "atr14": 6.35,
+   "atr_pct": 2.04,
+   "high20": 329.91,
+   "low20": 288.09,
+   "change_5d_pct": 3.58
+  }
+ },
  "stats": {
   "closed": 0,
   "open": 0,
   "wins": 0,
   "total_R": 0,
   "total_pct": 0
- }
+ },
+ "last_day": "2026-12-25",
+ "updated": "2026-12-25T21:20:24Z"
 }

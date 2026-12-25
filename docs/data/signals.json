@@ -3754,12 +3754,33 @@
       "interval": 4,
       "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
       "created": "2026-12-25T00:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "loss",
+      "closed_at": "2026-12-25T21:00:00Z",
+      "exit_price": 1.07258,
       "price_at_alert": 1.07052,
       "alerted_at": "2026-12-25T00:00:30Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "It was in profit first (+17.8 pips, 0.86R) before reversing. A 'move SL to break-even' or 'take partial profit' rule could have saved some of this.",
+          "Warning signs at entry: Weak / choppy trend (ADX 19); Quiet market hours (low liquidity)."
+        ],
+        "hours": 22,
+        "mfe_r": 0.86,
+        "mae_r": 1.36,
+        "mfe_pips": 17.8,
+        "mae_pips": 28.1,
+        "spread_only": false,
+        "tags": {
+          "news_during": false,
+          "quick_stop": false,
+          "in_profit_first": true,
+          "h4_agreed": true,
+          "adx_strong": false,
+          "session": "Asian",
+          "score_band": "50-69"
+        }
+      }
     }
   ],
   "news_warned": [
@@ -3798,58 +3819,58 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-25T21:10:20Z",
+  "updated": "2026-12-25T21:20:24Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.07051,
+      "price": 1.07046,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 53.6,
-      "adx": 23.3,
-      "atr_pips": 9.7,
+      "rsi": 53.3,
+      "adx": 23.2,
+      "atr_pips": 9.1,
       "high_48h": 1.07178,
       "low_48h": 1.06707
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27936,
+      "price": 1.28035,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
       "rsi": 55.6,
-      "adx": 36.6,
-      "atr_pips": 12.4,
+      "adx": 36.1,
+      "atr_pips": 11.8,
       "high_48h": 1.28249,
-      "low_48h": 1.27455
+      "low_48h": 1.27479
     },
     {
       "pair": "USD/JPY",
-      "price": 161.968,
+      "price": 161.87,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 47.3,
+      "rsi": 51.0,
       "adx": 25.5,
-      "atr_pips": 19.3,
+      "atr_pips": 19.8,
       "high_48h": 162.219,
       "low_48h": 161.714
     },
     {
       "pair": "XAU/USD",
-      "price": 3639.81,
+      "price": 3639.77,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
       "rsi": 54.9,
-      "adx": 13.3,
-      "atr_pips": 32.8,
+      "adx": 12.6,
+      "atr_pips": 31.9,
       "high_48h": 3663.22,
-      "low_48h": 3601.92
+      "low_48h": 3604.51
     }
   ],
-  "snapshot_time": "2026-12-25T20:20:36Z",
+  "snapshot_time": "2026-12-25T21:20:24Z",
   "news_log": [
     {
       "time": "2026-12-07T13:30:00Z",
