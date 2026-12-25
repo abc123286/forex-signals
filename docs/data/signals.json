@@ -3798,7 +3798,7 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-25T20:20:36Z",
+  "updated": "2026-12-25T21:10:20Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4162,20 +4162,33 @@
         "alerted": "2026-12-24T21:10:21Z",
         "status": "open",
         "record_only": false
+      },
+      "XAU/USD": {
+        "pair": "XAU/USD",
+        "side": "BUY",
+        "entry": 3639.62178,
+        "sl": 3513.478946619328,
+        "tp": 3891.907446761344,
+        "sl_pips": 1261.4,
+        "signal_day": "2026-12-24T21:00:00+00:00",
+        "entry_key": 20813,
+        "alerted": "2026-12-25T21:10:20Z",
+        "status": "open",
+        "record_only": true
       }
     },
     "done": [],
     "checked": {
-      "EUR/USD": 20812,
-      "GBP/USD": 20812,
-      "USD/JPY": 20812,
-      "AUD/USD": 20812,
-      "NZD/USD": 20812,
-      "USD/CAD": 20812,
-      "USD/CHF": 20812,
-      "EUR/GBP": 20812,
-      "EUR/JPY": 20812,
-      "XAU/USD": 20812
+      "EUR/USD": 20813,
+      "GBP/USD": 20813,
+      "USD/JPY": 20813,
+      "AUD/USD": 20813,
+      "NZD/USD": 20813,
+      "USD/CAD": 20813,
+      "USD/CHF": 20813,
+      "EUR/GBP": 20813,
+      "EUR/JPY": 20813,
+      "XAU/USD": 20813
     }
   }
 }
