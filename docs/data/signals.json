@@ -3575,12 +3575,35 @@
       "interval": 4,
       "reason": "Uptrend (EMA50 above EMA200); RSI bounced back above 35",
       "created": "2026-12-18T12:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-25T15:00:00Z",
+      "exit_price": 162.17,
       "price_at_alert": 161.535,
       "alerted_at": "2026-12-18T12:00:29Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "Reached TP in about 172h.",
+          "It moved your way fairly smoothly (worst point only -14.7 pips).",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core PCE Price Index m/m) did not stop it."
+        ],
+        "hours": 172,
+        "mfe_r": 1.02,
+        "mae_r": 0.23,
+        "mfe_pips": 64.5,
+        "mae_pips": 14.7,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": true,
+          "session": "London + New York",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "moderate-USDJPY-202612181200",
@@ -3641,12 +3664,35 @@
       "interval": 4,
       "reason": "Uptrend (EMA50 above EMA200); RSI bounced back above 45",
       "created": "2026-12-18T12:00:00Z",
-      "status": "open",
-      "closed_at": null,
-      "exit_price": null,
+      "status": "win",
+      "closed_at": "2026-12-25T15:00:00Z",
+      "exit_price": 162.17,
       "price_at_alert": 161.535,
       "alerted_at": "2026-12-18T12:00:29Z",
-      "news_note": "none in next 24h"
+      "news_note": "none in next 24h",
+      "review": {
+        "reasons": [
+          "Reached TP in about 172h.",
+          "It moved your way fairly smoothly (worst point only -14.7 pips).",
+          "The 4-hour trend supported it.",
+          "High-impact news during the trade (USD Core PCE Price Index m/m) did not stop it."
+        ],
+        "hours": 172,
+        "mfe_r": 2.03,
+        "mae_r": 0.46,
+        "mfe_pips": 64.5,
+        "mae_pips": 14.7,
+        "spread_only": false,
+        "tags": {
+          "news_during": true,
+          "quick_stop": false,
+          "in_profit_first": false,
+          "h4_agreed": true,
+          "adx_strong": true,
+          "session": "London + New York",
+          "score_band": "70+"
+        }
+      }
     },
     {
       "id": "high-XAUUSD-202612241200",
@@ -3752,7 +3798,7 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-25T15:20:19Z",
+  "updated": "2026-12-25T15:40:28Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
