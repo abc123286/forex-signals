@@ -1,0 +1,309 @@
+{
+ "1_currency_strength": {
+  "Strength rank 1m": {
+   "find": {
+    "n": 142,
+    "total": 2.5016,
+    "avg": 0.01762,
+    "t": 0.07
+   },
+   "find_subs": [
+    -7.2741,
+    9.9792,
+    -0.2035
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 132,
+    "total": -39.3877,
+    "avg": -0.29839,
+    "t": -1.86
+   },
+   "confirm_subs": [
+    -26.5877,
+    -12.8
+   ],
+   "PASS": false
+  },
+  "Strength rank 3m": {
+   "find": {
+    "n": 140,
+    "total": 31.6523,
+    "avg": 0.22609,
+    "t": 0.83
+   },
+   "find_subs": [
+    -7.9439,
+    46.8271,
+    -7.2309
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 132,
+    "total": -42.9096,
+    "avg": -0.32507,
+    "t": -1.75
+   },
+   "confirm_subs": [
+    -29.577,
+    -13.3326
+   ],
+   "PASS": false
+  },
+  "Strength rank 6m": {
+   "find": {
+    "n": 137,
+    "total": -13.3234,
+    "avg": -0.09725,
+    "t": -0.42
+   },
+   "find_subs": [
+    3.7272,
+    -4.7795,
+    -12.2711
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 132,
+    "total": -39.8523,
+    "avg": -0.30191,
+    "t": -1.82
+   },
+   "confirm_subs": [
+    -29.1642,
+    -10.6882
+   ],
+   "PASS": false
+  },
+  "Strength rank 12m": {
+   "find": {
+    "n": 131,
+    "total": -20.085,
+    "avg": -0.15332,
+    "t": -0.58
+   },
+   "find_subs": [
+    2.747,
+    -18.2286,
+    -4.6035
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 132,
+    "total": -17.8455,
+    "avg": -0.13519,
+    "t": -0.77
+   },
+   "confirm_subs": [
+    -13.7309,
+    -4.1145
+   ],
+   "PASS": false
+  }
+ },
+ "2_pairs_trading": {
+  "Pairs AUD vs NZD z>2.0": {
+   "find": {
+    "n": 60,
+    "total": 49.5121,
+    "avg": 0.8252,
+    "t": 2.9
+   },
+   "find_subs": [
+    20.3229,
+    7.2753,
+    21.9139
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 51,
+    "total": 8.664,
+    "avg": 0.16988,
+    "t": 0.8
+   },
+   "confirm_subs": [
+    8.8751,
+    -0.2111
+   ],
+   "PASS": false
+  },
+  "Pairs EUR vs GBP z>2.0": {
+   "find": {
+    "n": 53,
+    "total": -8.4988,
+    "avg": -0.16035,
+    "t": -0.54
+   },
+   "find_subs": [
+    -1.5628,
+    -7.3266,
+    0.3905
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 54,
+    "total": 9.3913,
+    "avg": 0.17391,
+    "t": 0.73
+   },
+   "confirm_subs": [
+    5.8362,
+    3.5551
+   ],
+   "PASS": false
+  },
+  "Pairs EUR vs CHF z>2.0": {
+   "find": {
+    "n": 54,
+    "total": 14.7126,
+    "avg": 0.27246,
+    "t": 0.59
+   },
+   "find_subs": [
+    3.7741,
+    -16.294,
+    27.2326
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 62,
+    "total": 11.1593,
+    "avg": 0.17999,
+    "t": 1.4
+   },
+   "confirm_subs": [
+    4.7776,
+    6.3817
+   ],
+   "PASS": false
+  },
+  "Pairs AUD vs NZD z>2.5": {
+   "find": {
+    "n": 26,
+    "total": 14.6999,
+    "avg": 0.56538,
+    "t": 1.45
+   },
+   "find_subs": [
+    8.1859,
+    -2.104,
+    8.618
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 28,
+    "total": 6.2636,
+    "avg": 0.2237,
+    "t": 0.75
+   },
+   "confirm_subs": [
+    5.9044,
+    0.3592
+   ],
+   "PASS": false
+  },
+  "Pairs EUR vs GBP z>2.5": {
+   "find": {
+    "n": 27,
+    "total": 5.8681,
+    "avg": 0.21734,
+    "t": 0.46
+   },
+   "find_subs": [
+    -1.185,
+    1.4023,
+    5.6508
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 28,
+    "total": 6.7696,
+    "avg": 0.24177,
+    "t": 0.53
+   },
+   "confirm_subs": [
+    0.6428,
+    6.1269
+   ],
+   "PASS": false
+  },
+  "Pairs EUR vs CHF z>2.5": {
+   "find": {
+    "n": 29,
+    "total": -1.092,
+    "avg": -0.03765,
+    "t": -0.12
+   },
+   "find_subs": [
+    2.3654,
+    -9.3316,
+    5.8743
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 34,
+    "total": 3.4995,
+    "avg": 0.10293,
+    "t": 0.62
+   },
+   "confirm_subs": [
+    1.6943,
+    1.8052
+   ],
+   "PASS": false
+  }
+ },
+ "3_calendar": {
+  "cells_scanned": 170,
+  "selected": [],
+  "confirm": null,
+  "confirm_subs": null,
+  "PASS": false
+ },
+ "4_machine_learning": {
+  "ML 1-day": {
+   "find_2011_15": {
+    "n": 607,
+    "total": 12.31,
+    "avg": 0.02028,
+    "t": 0.71,
+    "markets_pos": 6
+   },
+   "survives_find": false,
+   "walk_forward_2016_26": {
+    "n": 505,
+    "total": -10.9118,
+    "avg": -0.02161,
+    "t": -0.63
+   },
+   "confirm_subs": [
+    -2.5603,
+    -8.3516
+   ],
+   "confirm_markets_pos": 3,
+   "PASS": false
+  },
+  "ML 5-day": {
+   "find_2011_15": {
+    "n": 1514,
+    "total": 57.33,
+    "avg": 0.03786,
+    "t": 0.93,
+    "markets_pos": 5
+   },
+   "survives_find": false,
+   "walk_forward_2016_26": {
+    "n": 1780,
+    "total": -4.697,
+    "avg": -0.00264,
+    "t": -0.08
+   },
+   "confirm_subs": [
+    -1.8442,
+    -2.8528
+   ],
+   "confirm_markets_pos": 4,
+   "PASS": false
+  }
+ }
+}

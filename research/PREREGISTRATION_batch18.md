@@ -37,3 +37,14 @@ Confirm: walk-forward - for each year 2016..2026 retrain on all years before it,
 t >= 2.0, both 2016-19 and 2020-26 positive, >= 6 of 10 markets positive.
 
 Nothing live changes without the user.
+
+## Results (26 Dec 2026) - all FAIL
+Engine check: fake random-walk prices -> nothing passes (1 calendar cell selected by chance, failed confirm).
+1. Currency strength ranking: no variant survives find (best 3m: +31.7% over 2004-15, t 0.83). All 4 LOST in 2016-26
+   (-18% to -43% total; both confirm parts negative for every variant).
+2. Pairs trading: none survives find. Closest: AUD vs NZD z>2.0 - 2004-15 +49.5% over 60 trades, t 2.90 (bar 3.0),
+   all 3 sub-periods positive; 2016-26 +8.7% over 51 trades, t 0.80 (2016-19 +8.9, 2020-26 -0.2). All 6 variants were
+   slightly positive in 2016-26 (+3.5% to +11.2%, t 0.5-1.4) - small and not reliable; about 5 trades a year.
+3. Calendar: 170 cells scanned, none reached t 3.5 in 2004-15 -> nothing to trade.
+4. Machine learning: 1-day model 2011-15 +12.3% (t 0.71) -> walk-forward 2016-26 -10.9%; 5-day model +57.3% (t 0.93)
+   -> 2016-26 -4.7%. No signal beyond chance.

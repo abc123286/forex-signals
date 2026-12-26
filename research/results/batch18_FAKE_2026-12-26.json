@@ -1,0 +1,326 @@
+{
+ "1_currency_strength": {
+  "Strength rank 1m": {
+   "find": {
+    "n": 142,
+    "total": -13.7945,
+    "avg": -0.09714,
+    "t": -0.39
+   },
+   "find_subs": [
+    -3.4796,
+    -9.3086,
+    -1.0062
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 132,
+    "total": -47.5818,
+    "avg": -0.36047,
+    "t": -1.49
+   },
+   "confirm_subs": [
+    -43.7585,
+    -3.8233
+   ],
+   "PASS": false
+  },
+  "Strength rank 3m": {
+   "find": {
+    "n": 140,
+    "total": 21.8413,
+    "avg": 0.15601,
+    "t": 0.68
+   },
+   "find_subs": [
+    9.5374,
+    8.9626,
+    3.3413
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 132,
+    "total": 9.2971,
+    "avg": 0.07043,
+    "t": 0.27
+   },
+   "confirm_subs": [
+    -5.5879,
+    14.885
+   ],
+   "PASS": false
+  },
+  "Strength rank 6m": {
+   "find": {
+    "n": 137,
+    "total": -40.953,
+    "avg": -0.29893,
+    "t": -1.1
+   },
+   "find_subs": [
+    -25.9217,
+    -4.55,
+    -10.4814
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 132,
+    "total": 26.4983,
+    "avg": 0.20074,
+    "t": 0.8
+   },
+   "confirm_subs": [
+    -10.4263,
+    36.9246
+   ],
+   "PASS": false
+  },
+  "Strength rank 12m": {
+   "find": {
+    "n": 131,
+    "total": -28.6061,
+    "avg": -0.21837,
+    "t": -0.83
+   },
+   "find_subs": [
+    12.0729,
+    -29.47,
+    -11.209
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 132,
+    "total": 36.9598,
+    "avg": 0.28,
+    "t": 1.02
+   },
+   "confirm_subs": [
+    38.5199,
+    -1.56
+   ],
+   "PASS": false
+  }
+ },
+ "2_pairs_trading": {
+  "Pairs AUD vs NZD z>2.0": {
+   "find": {
+    "n": 54,
+    "total": -35.8629,
+    "avg": -0.66413,
+    "t": -0.99
+   },
+   "find_subs": [
+    -21.6038,
+    -0.4733,
+    -13.7858
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 66,
+    "total": 1.7182,
+    "avg": 0.02603,
+    "t": 0.05
+   },
+   "confirm_subs": [
+    33.684,
+    -31.9658
+   ],
+   "PASS": false
+  },
+  "Pairs EUR vs GBP z>2.0": {
+   "find": {
+    "n": 56,
+    "total": 0.4585,
+    "avg": 0.00819,
+    "t": 0.02
+   },
+   "find_subs": [
+    8.9909,
+    -15.4581,
+    6.9257
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 56,
+    "total": 2.985,
+    "avg": 0.0533,
+    "t": 0.13
+   },
+   "confirm_subs": [
+    4.6141,
+    -1.6291
+   ],
+   "PASS": false
+  },
+  "Pairs EUR vs CHF z>2.0": {
+   "find": {
+    "n": 60,
+    "total": 14.0545,
+    "avg": 0.23424,
+    "t": 0.52
+   },
+   "find_subs": [
+    28.0941,
+    -28.8427,
+    14.8031
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 59,
+    "total": 37.0783,
+    "avg": 0.62845,
+    "t": 1.23
+   },
+   "confirm_subs": [
+    26.6091,
+    10.4692
+   ],
+   "PASS": false
+  },
+  "Pairs AUD vs NZD z>2.5": {
+   "find": {
+    "n": 32,
+    "total": 3.6184,
+    "avg": 0.11308,
+    "t": 0.14
+   },
+   "find_subs": [
+    11.0508,
+    0.5736,
+    -8.006
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 40,
+    "total": 17.7543,
+    "avg": 0.44386,
+    "t": 0.7
+   },
+   "confirm_subs": [
+    32.0116,
+    -14.2574
+   ],
+   "PASS": false
+  },
+  "Pairs EUR vs GBP z>2.5": {
+   "find": {
+    "n": 41,
+    "total": 1.7265,
+    "avg": 0.04211,
+    "t": 0.09
+   },
+   "find_subs": [
+    14.0755,
+    -13.8687,
+    1.5196
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 35,
+    "total": -6.5,
+    "avg": -0.18572,
+    "t": -0.45
+   },
+   "confirm_subs": [
+    -8.7946,
+    2.2946
+   ],
+   "PASS": false
+  },
+  "Pairs EUR vs CHF z>2.5": {
+   "find": {
+    "n": 32,
+    "total": 11.4451,
+    "avg": 0.35766,
+    "t": 0.56
+   },
+   "find_subs": [
+    27.4139,
+    -19.7057,
+    3.7369
+   ],
+   "survives_find": false,
+   "confirm": {
+    "n": 26,
+    "total": 19.8856,
+    "avg": 0.76483,
+    "t": 0.96
+   },
+   "confirm_subs": [
+    27.7005,
+    -7.8149
+   ],
+   "PASS": false
+  }
+ },
+ "3_calendar": {
+  "cells_scanned": 170,
+  "selected": [
+   {
+    "market": "XAU/USD",
+    "kind": "month",
+    "key": 1,
+    "find_t": -5.92,
+    "direction": "SELL",
+    "conf_total": -0.32
+   }
+  ],
+  "confirm": {
+   "n": 11,
+   "total": -0.3244,
+   "avg": -0.02949,
+   "t": -0.02
+  },
+  "confirm_subs": [
+   -0.9672,
+   0.6428
+  ],
+  "PASS": false
+ },
+ "4_machine_learning": {
+  "ML 1-day": {
+   "find_2011_15": {
+    "n": 36,
+    "total": -4.53,
+    "avg": -0.1259,
+    "t": -0.73,
+    "markets_pos": 4
+   },
+   "survives_find": false,
+   "walk_forward_2016_26": {
+    "n": 68,
+    "total": -0.4579,
+    "avg": -0.00673,
+    "t": -0.07
+   },
+   "confirm_subs": [
+    -0.7928,
+    0.3349
+   ],
+   "confirm_markets_pos": 2,
+   "PASS": false
+  },
+  "ML 5-day": {
+   "find_2011_15": {
+    "n": 909,
+    "total": 81.95,
+    "avg": 0.09015,
+    "t": 1.67,
+    "markets_pos": 9
+   },
+   "survives_find": false,
+   "walk_forward_2016_26": {
+    "n": 1168,
+    "total": -114.0286,
+    "avg": -0.09763,
+    "t": -2.09
+   },
+   "confirm_subs": [
+    -36.834,
+    -77.1946
+   ],
+   "confirm_markets_pos": 3,
+   "PASS": false
+  }
+ }
+}
