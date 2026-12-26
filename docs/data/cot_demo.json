@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:17:36Z",
+ "generated": "2026-12-26T11:15:44Z",
  "note": "",
  "live_start": "2026-12-14T00:00:00Z",
  "rules": {
@@ -40,25 +40,25 @@
      "entry": 0.86271,
      "sl": 0.85348,
      "tp": 0.88117,
-     "status": "open",
+     "status": "closed",
      "close_by": "Mon 21 Dec 08:00 MYT",
-     "exit": 0.8693,
-     "exit_time": "Sat 19 Dec 05:00 MYT",
-     "how": "",
-     "r": 0.7,
-     "pips": 64.9
+     "exit": 0.86849,
+     "exit_time": "Mon 21 Dec 08:00 MYT",
+     "how": "time",
+     "r": 0.62,
+     "pips": 56.8
     }
    ],
    "stats": {
-    "closed": 0,
-    "open": 1,
-    "wins": 0,
+    "closed": 1,
+    "open": 0,
+    "wins": 1,
     "losses": 0,
-    "win_%": null,
-    "total_R": 0,
+    "win_%": 100.0,
+    "total_R": 0.62,
     "hit_TP": 0,
     "hit_SL": 0,
-    "time_close": 0
+    "time_close": 1
    }
   },
   "friday": {

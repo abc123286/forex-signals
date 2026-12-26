@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:17:41Z",
+ "generated": "2026-12-26T11:15:48Z",
  "live_start": "2026-12-14T00:00:00Z",
  "backtest": {
   "trades": 382,
@@ -202,6 +202,31 @@
    "time": "2026-12-18T06:30:00Z",
    "currency": "JPY",
    "title": "BOJ Press Conference"
+  },
+  {
+   "time": "2026-12-23T13:30:00Z",
+   "currency": "CAD",
+   "title": "GDP m/m"
+  },
+  {
+   "time": "2026-12-23T13:30:00Z",
+   "currency": "USD",
+   "title": "Final GDP q/q"
+  },
+  {
+   "time": "2026-12-24T01:05:00Z",
+   "currency": "JPY",
+   "title": "BOJ Gov Ueda Speaks"
+  },
+  {
+   "time": "2026-12-24T03:44:00Z",
+   "currency": "JPY",
+   "title": "BOJ Gov Ueda Speaks"
+  },
+  {
+   "time": "2026-12-24T04:35:00Z",
+   "currency": "JPY",
+   "title": "BOJ Gov Ueda Speaks"
   }
  ]
 }
