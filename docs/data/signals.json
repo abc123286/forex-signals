@@ -3819,7 +3819,7 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-25T23:20:22Z",
+  "updated": "2026-12-26T11:20:20Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4157,7 +4157,8 @@
     "entry|2026-12-14|USD/CHF",
     "close|2026-12-14",
     "result|2026-12-14",
-    "plan|2026-12-21"
+    "plan|2026-12-21",
+    "plan|2026-12-28"
   ],
   "cot_addon": {
     "open": {},
