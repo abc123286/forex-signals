@@ -1,0 +1,353 @@
+{
+ "V VWAP reversion k=4": {
+  "find": {
+   "n": 35945,
+   "total": -1809.2,
+   "avg": -0.0503,
+   "t": -12.29,
+   "subs": [
+    -660.7,
+    -386.6,
+    -761.9
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 42307,
+   "total": -1814.1,
+   "avg": -0.0429,
+   "t": -11.23,
+   "subs": [
+    -786.4,
+    -1027.7
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "V VWAP reversion k=6": {
+  "find": {
+   "n": 16612,
+   "total": -599.1,
+   "avg": -0.0361,
+   "t": -7.14,
+   "subs": [
+    -188.9,
+    -127.0,
+    -283.2
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 20040,
+   "total": -786.7,
+   "avg": -0.0393,
+   "t": -8.32,
+   "subs": [
+    -348.8,
+    -437.9
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "V VWAP reversion k=8": {
+  "find": {
+   "n": 6568,
+   "total": -156.7,
+   "avg": -0.0239,
+   "t": -3.63,
+   "subs": [
+    -15.3,
+    -70.0,
+    -71.5
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 8330,
+   "total": -251.1,
+   "avg": -0.0301,
+   "t": -4.92,
+   "subs": [
+    -125.0,
+    -126.1
+   ],
+   "markets_pos": 1
+  },
+  "PASS": false
+ },
+ "V Volume spike reversal m=3": {
+  "find": {
+   "n": 4569,
+   "total": -653.1,
+   "avg": -0.143,
+   "t": -8.39,
+   "subs": [
+    -117.3,
+    -144.0,
+    -391.8
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 4753,
+   "total": -1066.1,
+   "avg": -0.2243,
+   "t": -13.62,
+   "subs": [
+    -594.4,
+    -471.7
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "V Volume spike reversal m=4": {
+  "find": {
+   "n": 1563,
+   "total": -225.1,
+   "avg": -0.144,
+   "t": -5.14,
+   "subs": [
+    -48.2,
+    -58.0,
+    -118.8
+   ],
+   "markets_pos": 1
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 1702,
+   "total": -284.1,
+   "avg": -0.1669,
+   "t": -6.33,
+   "subs": [
+    -151.4,
+    -132.7
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "S Squeeze breakout 5-min": {
+  "find": {
+   "n": 9334,
+   "total": -1580.7,
+   "avg": -0.1693,
+   "t": -11.84,
+   "subs": [
+    -417.4,
+    -475.8,
+    -687.4
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 10794,
+   "total": -1876.8,
+   "avg": -0.1739,
+   "t": -12.95,
+   "subs": [
+    -583.9,
+    -1292.9
+   ],
+   "markets_pos": 1
+  },
+  "PASS": false
+ },
+ "S Squeeze breakout 1-hour": {
+  "find": {
+   "n": 5369,
+   "total": -100.6,
+   "avg": -0.0187,
+   "t": -1.0,
+   "subs": [
+    27.4,
+    -46.7,
+    -81.3
+   ],
+   "markets_pos": 4
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 6262,
+   "total": -486.7,
+   "avg": -0.0777,
+   "t": -4.6,
+   "subs": [
+    -182.9,
+    -303.8
+   ],
+   "markets_pos": 3
+  },
+  "PASS": false
+ },
+ "P AUD/NZD pairs 1-hour": {
+  "find": {
+   "n": 151,
+   "total": 3.7,
+   "avg": 0.0246,
+   "t": 0.49,
+   "subs": [
+    0.5,
+    1.0,
+    2.2
+   ],
+   "markets_pos": 1
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 154,
+   "total": -9.6,
+   "avg": -0.0621,
+   "t": -1.7,
+   "subs": [
+    -6.4,
+    -3.2
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "P AUD/NZD pairs 5-min": {
+  "find": {
+   "n": 516,
+   "total": -0.9,
+   "avg": -0.0018,
+   "t": -0.09,
+   "subs": [
+    -4.8,
+    -2.1,
+    6.0
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 530,
+   "total": -7.2,
+   "avg": -0.0135,
+   "t": -0.9,
+   "subs": [
+    -0.4,
+    -6.7
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "L Lead-lag EUR/USD -> GBP/USD": {
+  "find": {
+   "n": 5986,
+   "total": -372.3,
+   "avg": -0.0622,
+   "t": -4.51,
+   "subs": [
+    -135.9,
+    -142.7,
+    -93.7
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 4917,
+   "total": -389.3,
+   "avg": -0.0792,
+   "t": -5.19,
+   "subs": [
+    -236.1,
+    -153.2
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "L Lead-lag GBP/USD -> EUR/USD": {
+  "find": {
+   "n": 6615,
+   "total": -632.2,
+   "avg": -0.0956,
+   "t": -7.2,
+   "subs": [
+    -123.7,
+    -250.0,
+    -258.4
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 5179,
+   "total": -503.5,
+   "avg": -0.0972,
+   "t": -6.5,
+   "subs": [
+    -229.2,
+    -274.4
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "L Lead-lag XAU/USD -> AUD/USD": {
+  "find": {
+   "n": 5885,
+   "total": -519.0,
+   "avg": -0.0882,
+   "t": -6.26,
+   "subs": [
+    -63.7,
+    -136.1,
+    -319.2
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 6472,
+   "total": -507.6,
+   "avg": -0.0784,
+   "t": -5.49,
+   "subs": [
+    -216.3,
+    -291.3
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ },
+ "L Lead-lag AUD/USD -> NZD/USD": {
+  "find": {
+   "n": 1913,
+   "total": -325.0,
+   "avg": -0.1699,
+   "t": -7.18,
+   "subs": [
+    -58.2,
+    -134.3,
+    -132.5
+   ],
+   "markets_pos": 0
+  },
+  "survives_find": false,
+  "confirm": {
+   "n": 1005,
+   "total": -193.3,
+   "avg": -0.1923,
+   "t": -5.81,
+   "subs": [
+    -76.8,
+    -116.4
+   ],
+   "markets_pos": 0
+  },
+  "PASS": false
+ }
+}

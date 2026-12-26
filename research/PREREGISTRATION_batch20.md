@@ -34,3 +34,10 @@ single-market rules >= 6 of 10 markets positive. Confirm: t >= 2.0, both confirm
 - AUD/NZD pairs: 1-hour +3.7% then -9.6%; 5-min -0.9% then -7.2%.
 - Lead-lag (EUR->GBP, GBP->EUR, XAU->AUD, AUD->NZD): every one lost in every sub-period (-193R to -632R).
 Volume ideas (V1-V5): waiting for the volume re-export from MT5.
+
+## Results part 2 (26 Dec 2026) - volume ideas: all FAIL (re-exported 5-min data with tick volume)
+Fake prices: 0 survivors. Real:
+- VWAP reversion k=4 / 6 / 8: 2014-19 -1,809 / -599 / -157R; 2020-26 -1,814 / -787 / -251R (losses in every sub-period).
+- Volume spike reversal m=3 / 4: 2014-19 -653 / -225R; 2020-26 -1,066 / -284R.
+Real results are about as bad as on random prices: the rules add nothing beyond the cost of trading.
+All 13 batch-20 variants FAIL.
