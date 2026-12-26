@@ -27,3 +27,10 @@ S1 (5-min), S2 (1-hour): Bollinger(20,2) width in its lowest 10% of the last 500
 Pass bars (13 variants): Find: average R (or %) > 0 with t >= 3.0, >= 2 of 3 sub-periods positive, and for
 single-market rules >= 6 of 10 markets positive. Confirm: t >= 2.0, both confirm parts positive, >= 6 of 10 markets
 (single-market rules). Fake random-walk prices (with random volume) must give (almost) no survivors.
+
+## Results part 1 (26 Dec 2026) - the 8 variants that do not need volume: all FAIL
+(run on the same 5-min MT5 data without the volume column; fake prices: 0 survivors)
+- Squeeze breakout 5-min: 2014-19 -1,581R (t -11.8), 2020-26 -1,877R. 1-hour: -101R then -487R.
+- AUD/NZD pairs: 1-hour +3.7% then -9.6%; 5-min -0.9% then -7.2%.
+- Lead-lag (EUR->GBP, GBP->EUR, XAU->AUD, AUD->NZD): every one lost in every sub-period (-193R to -632R).
+Volume ideas (V1-V5): waiting for the volume re-export from MT5.
