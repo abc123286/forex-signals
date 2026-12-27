@@ -3755,8 +3755,17 @@
     "USD/JPY|2026-12-24T01:05:00Z|BOJ Gov Ueda Speaks",
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
-  "news": [],
-  "updated": "2026-12-27T02:50:21Z",
+  "news": [
+    {
+      "time": "2026-12-30T19:00:00Z",
+      "currency": "USD",
+      "impact": "High",
+      "title": "FOMC Meeting Minutes",
+      "forecast": "",
+      "previous": ""
+    }
+  ],
+  "updated": "2026-12-27T05:50:25Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4068,6 +4077,11 @@
       "time": "2026-12-24T04:35:00Z",
       "currency": "JPY",
       "title": "BOJ Gov Ueda Speaks"
+    },
+    {
+      "time": "2026-12-30T19:00:00Z",
+      "currency": "USD",
+      "title": "FOMC Meeting Minutes"
     }
   ],
   "skipped_setups": {
