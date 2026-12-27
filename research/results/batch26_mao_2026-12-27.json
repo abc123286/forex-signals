@@ -1,0 +1,36 @@
+{
+ "supermao": [
+  {
+   "variant": "SuperMao 1H",
+   "find_trades": 11725,
+   "find_R": -37.9,
+   "find_avgR": -0.0032,
+   "find_t": -0.99,
+   "find_markets_pos": 3,
+   "find_subperiods_pos": 1,
+   "survives_find": false,
+   "win_pct": 84.0,
+   "total_R_2004_2026": -100.9,
+   "avg_win_R": 0.11,
+   "avg_loss_R": -0.608,
+   "last3_R": -31.0,
+   "last3_win": 81.6
+  },
+  {
+   "variant": "SuperMao 4H",
+   "find_trades": 3512,
+   "find_R": -37.0,
+   "find_avgR": -0.0105,
+   "find_t": -1.72,
+   "find_markets_pos": 3,
+   "find_subperiods_pos": 0,
+   "survives_find": false,
+   "win_pct": 86.7,
+   "total_R_2004_2026": -39.9,
+   "avg_win_R": 0.106,
+   "avg_loss_R": -0.737,
+   "last3_R": -13.4,
+   "last3_win": 86.2
+  }
+ ]
+}
