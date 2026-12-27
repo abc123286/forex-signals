@@ -22,7 +22,7 @@ import time
 import signals as S
 
 PAIRS = ["EUR/USD", "GBP/USD", "USD/JPY", "AUD/USD", "NZD/USD", "USD/CAD", "USD/CHF", "EUR/GBP", "EUR/JPY", "XAU/USD"]
-RECORD_ONLY = {"XAU/USD"}
+RECORD_ONLY = set()  # gold alerts switched on 27 Dec 2026 at the user's request
 SPREAD = {"EUR/USD": .7, "GBP/USD": .8, "USD/JPY": .8, "XAU/USD": 1.8, "AUD/USD": .6, "NZD/USD": 1.0,
           "USD/CAD": 1.0, "USD/CHF": 1.0, "EUR/GBP": 1.0, "EUR/JPY": 1.2}
 SL_ATR, TP_ATR, HOLD_DAYS = 1.5, 3.0, 20
@@ -129,7 +129,7 @@ def close_trade(tr, pair, how, px, when, send):
     pips = (px - tr["entry"]) / pip * (1 if buy else -1) - SPREAD[pair]
     tr.update(status="closed", how=how, exit=px, closed_day=when.isoformat(), pips=round(pips, 1),
               r=round(pips / tr["sl_pips"], 2))
-    if send and pair not in RECORD_ONLY:
+    if send and not tr.get("record_only") and pair not in RECORD_ONLY:
         icon = {"tp": "✅ take profit hit", "sl": "❌ stop loss hit",
                 "time": "⏱ 20 days up - CLOSE now"}[how]
         send(f"{HEAD}\n{icon}: <b>{tr['side']} {pair}</b>\n"
