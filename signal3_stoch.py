@@ -15,7 +15,7 @@ Checked once a day, 21:10-21:55 UTC on weekdays. Pairs the main bot downloads ar
 (result within ~10 min); the other pairs and the 20-day limit are confirmed once a day.
 Never raises: errors are printed and the main bot goes on.
 """
-from datetime import timedelta, timezone
+from datetime import datetime, timedelta, timezone
 import os
 import time
 
@@ -176,6 +176,16 @@ def run_signal3(data, h1_by_pair, now, fetch, api_key, send=None):
     """Returns True if data changed."""
     try:
         st = data.setdefault("signal3", {"open": {}, "done": [], "checked": {}})
+        if not st.get("holiday_fix_v1"):                              # one-time (27 Dec 2026)
+            for pair in list(st["open"]):
+                tr = st["open"][pair]
+                sd = datetime.fromisoformat(tr["signal_day"])          # start of the signal day (21:00 UTC)
+                if S.holiday_closed((sd + timedelta(hours=12)).astimezone(S.NY)):
+                    tr.update(status="void", void_reason="Signal day was Christmas Day (brokers closed). Not counted.")
+                    st["done"].append(tr)
+                    del st["open"][pair]
+                    print(f"[signal 3] {pair}: voided (signal day was a market holiday)")
+            st["holiday_fix_v1"] = S.iso(now)
         moved = follow_intraday(st, h1_by_pair, send)
         if now.weekday() >= 5 or not (now.hour == 21 and 10 <= now.minute <= 55):
             return moved

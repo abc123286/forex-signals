@@ -246,7 +246,21 @@ def market_closed(t, pair):
     gold = pair.startswith("XAU")
     if wd == 5 or (wd == 4 and h >= 17) or (wd == 6 and h < (18 if gold else 17)):
         return True
+    if holiday_closed(n):
+        return True
     return gold and wd < 4 and h == 17
+
+
+# Days when brokers don't trade forex or gold at all (added 27 Dec 2026 at the user's request: "based on the real
+# market"). The trading day runs 5pm to 5pm New York time, so Christmas Day = 24 Dec 5pm to 25 Dec 5pm NY
+# (22:00 UTC), and the same for New Year's Day. The price feed still sends thin quotes then; they are ignored.
+HOLIDAYS = {(12, 25), (1, 1)}
+
+
+def holiday_closed(n):
+    """n = time in New York. True inside a full-day market holiday."""
+    day = (n + timedelta(hours=7)).date()                             # 5pm NY starts the next trading day
+    return (day.month, day.day) in HOLIDAYS
 
 
 def nothing_new(pair, now):
@@ -949,6 +963,32 @@ def accuracy_text(signals):
 # ----------------------------------------------------------------------------
 # Main
 # ----------------------------------------------------------------------------
+def holiday_recheck(data, now):
+    """One-time fix (27 Dec 2026): Christmas Day quotes were treated as real (the market was shut at brokers).
+    Signals made from them are voided; trades 'closed' by them are re-opened and re-checked on real prices."""
+    if data.get("holiday_fix_v1"):
+        return False
+    notes = []
+    for s in data["signals"]:
+        last_hour = from_iso(s["created"]) - timedelta(hours=1)
+        if s["status"] != "void" and holiday_closed(last_hour.astimezone(NY)):
+            s.update(status_before_void=s["status"], status="void",
+                     void_reason="Made from Christmas Day price data while brokers were closed. Not counted.")
+            s.pop("review", None)
+            notes.append(f"{s['id']}: voided (created on a market holiday)")
+        elif s["status"] in ("win", "loss", "expired") and s.get("closed_at") \
+                and holiday_closed(from_iso(s["closed_at"]).astimezone(NY)):
+            notes.append(f"{s['id']}: re-opened to re-check ({s['status']} at {s['closed_at']} was on a market holiday)")
+            # no quiet_close: the real result is alerted when real prices reach TP or SL
+            s.update(status_before_recheck=s["status"], status="open", closed_at=None, exit_price=None)
+            s.pop("review", None)
+    data["holiday_fix_v1"] = iso(now)
+    data.setdefault("corrections", []).extend({"time": iso(now), "note": n} for n in notes)
+    for n in notes:
+        print("Holiday fix:", n)
+    return True
+
+
 def weekend_recheck(data, now):
     """One-time fix (30 Nov 2026): the price feed sends fake quotes while the market is
     closed, and the bot used to treat them as real. Signals made from those quotes are
@@ -1064,6 +1104,7 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     changed = data.get("strategy") != info
     data["strategy"] = info
     changed = weekend_recheck(data, now) or changed
+    changed = holiday_recheck(data, now) or changed
     signals = data["signals"]
     warned = data.setdefault("news_warned", [])
     skipped = data.setdefault("skipped_setups", {})      # setup id -> why it was cancelled
