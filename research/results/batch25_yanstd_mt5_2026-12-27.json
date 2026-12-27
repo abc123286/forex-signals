@@ -1,0 +1,10 @@
+{"ea": "yanstd888/institutional-smc-scalper-mt5 v4.52 (author's code and presets, unchanged)",
+ "tester": "MT5 Strategy Tester, MetaQuotes-Demo XAUUSD M3, 1-minute OHLC model, $10,000, 0.10 fixed lot",
+ "author_claim_2020_2026_08": {"G27B": {"PF": 1.34, "net": 9196.81}, "L5": {"PF": 1.42, "net": 11962.86}},
+ "G27B_CHAMPION": {"2016_2019_out_of_sample": {"net": -2734.65, "PF": 0.64, "max_equity_dd_pct": 28.49, "trades": 648, "win_pct": 46.6},
+                   "2020_2026": {"net": 4750.95, "PF": 1.15, "max_equity_dd_pct": 14.73, "trades": 1258, "win_pct": 59.78},
+                   "by_year": {"2020": 373, "2021": 493, "2022": -844, "2023": 423, "2024": -521, "2025": 2211, "2026_jan_aug": 2896, "2026_sep_dec_after_publication": -282}},
+ "L5_SCALPING": {"2016_2019_out_of_sample": {"net": -3021.26, "PF": 0.62, "max_equity_dd_pct": 31.39, "trades": 663, "win_pct": 45.85},
+                 "2020_2026": {"net": 5478.06, "PF": 1.17, "max_equity_dd_pct": 14.01, "trades": 1293, "win_pct": 59.71},
+                 "by_year": {"2020": -71, "2021": 590, "2022": -325, "2023": 428, "2024": -618, "2025": 2647, "2026_jan_aug": 3225, "2026_sep_dec_after_publication": -397}},
+ "verdict": "FAIL - profitable only inside the author's tuning window (mostly 2025-Aug 2026); loses before it and after publication"}
