@@ -12,3 +12,12 @@ B) tanvird3/TradingRobot "SuperMao" (MQL4, 44 stars; README claims >90% success)
    Same find/confirm bars as batch 16 (find 2004-2015 t>=3, >=6/10; confirm 2016-2026 t>=2, >=6/10).
 C) noootown/Forex-DQN (deep reinforcement learning on two weeks of 2017 EUR/USD candles) and the other ML notebooks:
    no fixed rules to re-run fairly; machine-learning prediction was already tested in batch 18 (failed).
+
+## Batch 27 - GitHub topic "forex-signals" (added 27 Dec 2026, BEFORE running)
+Only saimtec/Forex-Signal has a testable method: its 13 indicator modules each vote UP/DOWN/NEUTRAL on the last
+50 candles and the majority is the signal (its "confidence" numbers are hard-coded, marked "dummy" in the code).
+Test: the repo's own modules, unchanged, 4-hour bars 2016-2026, 10 markets, always follow the majority (flat on
+NEUTRAL), act at the next bar open, batch 16 spreads. News vote left out (no news history). Pass: positive in both
+2016-2020 and 2021-2026 on >= 6/10 markets with pooled t >= 2.
+Top repos peridotfoundation, thunderstrike668, lightningfast66 (and zhic1173 copy) show lure signs (fake hourly
+commit bot; README-only with shortened download links): not run.
