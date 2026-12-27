@@ -12,3 +12,9 @@ the range. Target 2R or 3R. If the stop is touched in the entry bar = loss. Exit
 Cost = batch 16 spread per market. 4 variants.
 Bars (scaled for 13 years): find 2014-2019 t >= 3.0, >= 6/10 markets positive; confirm 2020-2026 t >= 2.0,
 >= 6/10 markets positive, both 2020-22 and 2023-26 positive. Fake random-walk check must show nothing.
+
+## Part B - QQQ / SPY (added 27 Dec 2026, BEFORE running Part B)
+MT5 demo has no NAS100 index, but it has QQQ (Nasdaq-100 ETF, moves with NAS100) and SPY (S&P 500 ETF), 5-minute
+bars 2025-01-02 to 2026-12-23 (server time = New York + 7h). Same rules and 4 variants as Part A.
+Cost per trade: $0.03 per share (about a typical NAS100/US500 CFD spread in % terms); also reported at zero cost.
+Only 2 years exist, so the bar is: 2025 and 2026 both positive, t >= 2.0 overall, on both QQQ and SPY.

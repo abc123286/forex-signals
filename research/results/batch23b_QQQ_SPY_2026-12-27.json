@@ -1,0 +1,90 @@
+[
+ {
+  "symbol": "QQQ",
+  "variant": "stop far, target 2R",
+  "trades": 409,
+  "win": 42.5,
+  "total_R": -3.9,
+  "y2025": 0.4,
+  "y2026": -4.3,
+  "t": -0.17,
+  "passes": false
+ },
+ {
+  "symbol": "QQQ",
+  "variant": "stop far, target 3R",
+  "trades": 409,
+  "win": 40.6,
+  "total_R": -16.5,
+  "y2025": -9.8,
+  "y2026": -6.6,
+  "t": -0.67,
+  "passes": false
+ },
+ {
+  "symbol": "QQQ",
+  "variant": "stop mid, target 2R",
+  "trades": 409,
+  "win": 35.5,
+  "total_R": -1.4,
+  "y2025": 3.4,
+  "y2026": -4.8,
+  "t": -0.05,
+  "passes": false
+ },
+ {
+  "symbol": "QQQ",
+  "variant": "stop mid, target 3R",
+  "trades": 409,
+  "win": 30.6,
+  "total_R": -3.3,
+  "y2025": -7.3,
+  "y2026": 3.9,
+  "t": -0.1,
+  "passes": false
+ },
+ {
+  "symbol": "SPY",
+  "variant": "stop far, target 2R",
+  "trades": 396,
+  "win": 37.9,
+  "total_R": -2.3,
+  "y2025": 0.8,
+  "y2026": -3.0,
+  "t": -0.08,
+  "passes": false
+ },
+ {
+  "symbol": "SPY",
+  "variant": "stop far, target 3R",
+  "trades": 396,
+  "win": 35.1,
+  "total_R": -18.4,
+  "y2025": -1.1,
+  "y2026": -17.4,
+  "t": -0.64,
+  "passes": false
+ },
+ {
+  "symbol": "SPY",
+  "variant": "stop mid, target 2R",
+  "trades": 395,
+  "win": 31.6,
+  "total_R": -41.3,
+  "y2025": -37.7,
+  "y2026": -3.7,
+  "t": -1.5,
+  "passes": false
+ },
+ {
+  "symbol": "SPY",
+  "variant": "stop mid, target 3R",
+  "trades": 395,
+  "win": 25.8,
+  "total_R": -41.6,
+  "y2025": -33.5,
+  "y2026": -8.1,
+  "t": -1.28,
+  "passes": false
+ }
+]
