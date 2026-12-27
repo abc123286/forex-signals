@@ -1,0 +1,80 @@
+[
+ {
+  "strategy": "core",
+  "find_n": 504,
+  "find_R": -51.5,
+  "find_t": -2.56,
+  "find_mk": 4,
+  "find_win": 26.2,
+  "conf_n": 529,
+  "conf_R": -22.5,
+  "conf_t": -1.1,
+  "conf_mk": 4,
+  "conf_win": 26.1,
+  "last3_R": 8.3,
+  "PASS": false,
+  "per_market_2014_2026": {
+   "EUR/USD": -8.8,
+   "GBP/USD": -10.3,
+   "USD/JPY": -4.9,
+   "XAU/USD": 14.4,
+   "AUD/USD": -1.6,
+   "NZD/USD": 2.7,
+   "USD/CAD": -18.3,
+   "USD/CHF": -19.4,
+   "EUR/GBP": -36.9,
+   "EUR/JPY": 9.3
+  },
+  "stocks_2025_2026": {
+   "QQQ": {
+    "trades": 11,
+    "R": -3.1,
+    "win": 18.2
+   },
+   "SPY": {
+    "trades": 8,
+    "R": 0.6,
+    "win": 12.5
+   }
+  }
+ },
+ {
+  "strategy": "fusion",
+  "find_n": 381,
+  "find_R": -40.0,
+  "find_t": -2.38,
+  "find_mk": 3,
+  "find_win": 32.5,
+  "conf_n": 401,
+  "conf_R": -30.7,
+  "conf_t": -1.77,
+  "conf_mk": 3,
+  "conf_win": 31.4,
+  "last3_R": -0.5,
+  "PASS": false,
+  "per_market_2014_2026": {
+   "EUR/USD": -5.6,
+   "GBP/USD": -2.4,
+   "USD/JPY": -6.9,
+   "XAU/USD": 4.5,
+   "AUD/USD": -6.6,
+   "NZD/USD": -3.7,
+   "USD/CAD": -11.4,
+   "USD/CHF": -17.2,
+   "EUR/GBP": -28.0,
+   "EUR/JPY": 6.4
+  },
+  "stocks_2025_2026": {
+   "QQQ": {
+    "trades": 6,
+    "R": -1.4,
+    "win": 33.3
+   },
+   "SPY": {
+    "trades": 5,
+    "R": -2.5,
+    "win": 20.0
+   }
+  }
+ }
+]
