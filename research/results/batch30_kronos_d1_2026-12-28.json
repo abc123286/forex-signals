@@ -1,0 +1,66 @@
+{
+ "XAU/USD": {
+  "2024-01..2025-06 (may overlap training)": {
+   "n": 386,
+   "hit_pct": 44.56,
+   "pips": -9288.3,
+   "t": -1.62,
+   "pct_long": 11.9
+  },
+  "2025-07..2026-12 (out of sample)": {
+   "n": 383,
+   "hit_pct": 48.56,
+   "pips": 10692.3,
+   "t": 0.74,
+   "pct_long": 21.7
+  }
+ },
+ "EUR/USD": {
+  "2024-01..2025-06 (may overlap training)": {
+   "n": 389,
+   "hit_pct": 49.36,
+   "pips": -184.3,
+   "t": -0.19,
+   "pct_long": 49.6
+  },
+  "2025-07..2026-12 (out of sample)": {
+   "n": 384,
+   "hit_pct": 52.6,
+   "pips": 178.4,
+   "t": 0.21,
+   "pct_long": 54.4
+  }
+ },
+ "GBP/USD": {
+  "2024-01..2025-06 (may overlap training)": {
+   "n": 389,
+   "hit_pct": 51.67,
+   "pips": -59.7,
+   "t": -0.05,
+   "pct_long": 47.3
+  },
+  "2025-07..2026-12 (out of sample)": {
+   "n": 384,
+   "hit_pct": 52.34,
+   "pips": 811.1,
+   "t": 0.79,
+   "pct_long": 51.6
+  }
+ },
+ "USD/JPY": {
+  "2024-01..2025-06 (may overlap training)": {
+   "n": 390,
+   "hit_pct": 50.0,
+   "pips": 450.7,
+   "t": 0.23,
+   "pct_long": 54.1
+  },
+  "2025-07..2026-12 (out of sample)": {
+   "n": 384,
+   "hit_pct": 50.26,
+   "pips": 2232.7,
+   "t": 1.47,
+   "pct_long": 43.8
+  }
+ }
+}
