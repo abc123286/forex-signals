@@ -3717,7 +3717,8 @@
       "alerted_at": "2026-12-25T00:00:30Z",
       "news_note": "none in next 24h",
       "status_before_void": "loss",
-      "void_reason": "Made from Christmas Day price data while brokers were closed. Not counted."
+      "void_reason": "Made from Christmas Day price data while brokers were closed. Not counted.",
+      "review": null
     }
   ],
   "news_warned": [
@@ -3765,58 +3766,46 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-27T05:50:25Z",
+  "updated": "2026-12-27T23:00:29Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.0714,
+      "price": 1.06994,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 68.7,
-      "adx": 24.4,
-      "atr_pips": 11.3,
-      "high_48h": 1.07342,
-      "low_48h": 1.06707
+      "rsi": 54.3,
+      "adx": 38.4,
+      "atr_pips": 9.0,
+      "high_48h": 1.07178,
+      "low_48h": 1.06632
     },
     {
       "pair": "GBP/USD",
-      "price": 1.2788,
+      "price": 1.27976,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 49.1,
-      "adx": 37.6,
-      "atr_pips": 14.0,
+      "rsi": 60.2,
+      "adx": 31.8,
+      "atr_pips": 12.0,
       "high_48h": 1.28249,
-      "low_48h": 1.27479
+      "low_48h": 1.27309
     },
     {
       "pair": "USD/JPY",
-      "price": 161.897,
+      "price": 161.879,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 47.3,
-      "adx": 26.8,
-      "atr_pips": 21.7,
-      "high_48h": 162.219,
-      "low_48h": 161.693
-    },
-    {
-      "pair": "XAU/USD",
-      "price": 3639.78,
-      "trend_1h": "down",
-      "trend_4h": "down",
-      "trend_daily": "down",
-      "rsi": 55.4,
-      "adx": 12.0,
-      "atr_pips": 31.0,
-      "high_48h": 3663.22,
-      "low_48h": 3605.07
+      "rsi": 49.7,
+      "adx": 13.0,
+      "atr_pips": 8.4,
+      "high_48h": 162.027,
+      "low_48h": 161.519
     }
   ],
-  "snapshot_time": "2026-12-25T23:20:22Z",
+  "snapshot_time": "2026-12-27T23:00:29Z",
   "news_log": [
     {
       "time": "2026-12-07T13:30:00Z",

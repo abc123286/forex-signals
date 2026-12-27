@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:30:43Z",
+ "updated": "2026-12-27T23:00:29Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -316,7 +316,7 @@
    "tp": 1.283062,
    "sl_pips": 23.5,
    "tp_pips": 46.9,
-   "valid_until": "2026-12-26T00:00:00Z",
+   "valid_until": "2026-12-28T20:00:00Z",
    "status": "loss",
    "filled_at": "2026-12-22T16:00:00Z",
    "fill_price": 1.27837,
