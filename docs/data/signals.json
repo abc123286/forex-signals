@@ -3857,7 +3857,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-28T21:00:28Z",
+  "updated": "2026-12-28T21:10:38Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4253,16 +4253,16 @@
       }
     ],
     "checked": {
-      "EUR/USD": 20813,
-      "GBP/USD": 20813,
-      "USD/JPY": 20813,
-      "AUD/USD": 20813,
-      "NZD/USD": 20813,
-      "USD/CAD": 20813,
-      "USD/CHF": 20813,
-      "EUR/GBP": 20813,
-      "EUR/JPY": 20813,
-      "XAU/USD": 20813
+      "EUR/USD": 20816,
+      "GBP/USD": 20816,
+      "USD/JPY": 20816,
+      "AUD/USD": 20816,
+      "NZD/USD": 20816,
+      "USD/CAD": 20816,
+      "USD/CHF": 20816,
+      "EUR/GBP": 20816,
+      "EUR/JPY": 20816,
+      "XAU/USD": 20816
     },
     "holiday_fix_v1": "2026-12-27T02:50:21Z"
   },
