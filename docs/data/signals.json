@@ -3849,14 +3849,6 @@
   ],
   "news": [
     {
-      "time": "2026-12-28T14:30:00Z",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "President Trump Speaks",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "time": "2026-12-30T19:00:00Z",
       "currency": "USD",
       "impact": "High",
@@ -3865,7 +3857,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-28T16:00:26Z",
+  "updated": "2026-12-28T16:30:24Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
