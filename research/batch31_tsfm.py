@@ -24,6 +24,15 @@ elif MODEL == "timesfm":
     def fc(batch):
         point, _ = m.forecast(horizon=H, inputs=[np.asarray(x, float) for x in batch])
         return np.asarray(point)[:, H - 1]
+elif MODEL == "ttm":
+    from tsfm_public import TinyTimeMixerForPrediction
+    LB = 512                                                          # TTM-r2 main branch needs exactly 512 points
+    mdl = TinyTimeMixerForPrediction.from_pretrained(MD).eval()
+    def fc(batch):
+        x = torch.tensor(np.stack(batch), dtype=torch.float32).unsqueeze(-1)
+        with torch.no_grad():
+            out = mdl(past_values=x)
+        return out.prediction_outputs[:, H - 1, 0].numpy()
 else:
     from uni2ts.model.moirai import MoiraiForecast, MoiraiModule
     mod = MoiraiForecast(module=MoiraiModule.from_pretrained(MD), prediction_length=H, context_length=LB, patch_size=32,
@@ -47,7 +56,8 @@ for p in MKTS:
     pc = b.close.shift(); tr = np.maximum(b.high, pc.fillna(b.close)) - np.minimum(b.low, pc.fillna(b.close))
     atr = tr.ewm(alpha=1 / 14, adjust=False).mean().values * (2 if MODE == "h1" else 1)
     C = b.close.values
-    idx = [i for i in range(LB, len(b) - H, STEP) if b.index[i] >= pd.Timestamp("2024-01-01", tz="UTC")]
+    START = os.environ.get("START", "2024-01-01")
+    idx = [i for i in range(LB, len(b) - H, STEP) if b.index[i] >= pd.Timestamp(START, tz="UTC")]
     cost = B.SPREAD[p] * B.pip(p); rows = []; t0 = time.time()
     for k in range(0, len(idx), 32):
         ch = idx[k:k + 32]
@@ -62,6 +72,8 @@ for p in MKTS:
         return dict(n=len(x), hit_pct=round(100 * ((x.dir * x.move) > 0).mean(), 2), R=round(r.sum(), 1),
                     t=round(r.mean() / r.std(ddof=1) * math.sqrt(len(r)), 2), pct_long=round(100 * (x.dir > 0).mean(), 1))
     cut = pd.Timestamp("2025-07-01", tz="UTC")
-    out[p] = {"2024-01..2025-06": summ(R[R.t < cut]), "2025-07..2026-12 (unseen)": summ(R[R.t >= cut])}
+    out[p] = {"2024-01..2025-06": summ(R[(R.t < cut) & (R.t >= pd.Timestamp("2024-01-01", tz="UTC"))]) if (R.t >= pd.Timestamp("2024-01-01", tz="UTC")).any() else None,
+              "2025-07..2026-12 (unseen)": summ(R[R.t >= cut]) if (R.t >= cut).any() else None}
+    if START < "2024": out[p]["by_year"] = {int(y): summ(g) for y, g in R.groupby(R.t.dt.year)}; out[p]["all"] = summ(R)
     print(MODEL, p, json.dumps(out[p]), flush=True)
-json.dump(out, open(os.path.join(ROOT, f"research/results/batch31_{MODEL}_{MODE}_2026-12-28.json"), "w"), indent=1)
+json.dump(out, open(os.path.join(ROOT, f"research/results/batch31_{MODEL}_{MODE}{'_from'+START[:4] if START < '2024' else ''}_2026-12-28.json"), "w"), indent=1)
