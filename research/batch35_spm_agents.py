@@ -108,19 +108,24 @@ def es_run(seed):
         rt = es_rollout(w, model, Xte, Cte)
         rows = [(ix[i], (Cte[j] - Cte[i] - cost) / Ate[i]) for i, j in rt]
         agentR = float(sum(r for _, r in rows))
-        # control (added after the first results, see PREREGISTRATION addendum): the agent's own test-period actions,
-        # shuffled in time 200 times -> same number of buys/sells/holds, random timing
-        model.weights = w; acts = np.argmax(model.predict(Xte), axis=1); prng = np.random.default_rng(1000 + seed); ctrl = []
-        for _ in range(200):
-            a = prng.permutation(acts); inv, tot = [], 0.0
+        def score_acts(a):
+            inv, tot = [], 0.0
             for t, x in enumerate(a):
                 if x == 1: inv.append(t)
                 elif x == 2 and inv: i = inv.pop(0); tot += (Cte[t] - Cte[i] - cost) / Ate[i]
-            ctrl.append(tot)
-        ctrl = np.array(ctrl)
-        out[p] = {"train_reward_pct": round(reward(w), 1), "test_2015_2026": summ(rows),
-                  "random_timing_median_R": round(float(np.median(ctrl)), 1),
-                  "share_of_random_agents_beaten_pct": round(float((ctrl < agentR).mean() * 100), 1),
+            return tot
+        model.weights = w; acts = np.argmax(model.predict(Xte), axis=1); prng = np.random.default_rng(1000 + seed)
+        shuf = np.array([score_acts(prng.permutation(acts)) for _ in range(200)])
+        n = len(acts); shifts = prng.integers(60, n - 60, 200)
+        circ = np.array([score_acts(np.roll(acts, int(k))) for k in shifts])
+        unt = []
+        for _ in range(50):
+            m2 = Model(30, 500, 3, prng); unt.append(score_acts(np.argmax(m2.predict(Xte), axis=1)))
+        unt = np.array(unt)
+        out[p] = {"train_reward_pct": round(reward(w), 1), "test_2015_2026": summ(rows), "agent_R": round(agentR, 1),
+                  "beats_shuffled_pct": round(float((shuf < agentR).mean() * 100), 1),
+                  "beats_time_shifted_pct": round(float((circ < agentR).mean() * 100), 1), "time_shifted_median_R": round(float(np.median(circ)), 1),
+                  "beats_untrained_pct": round(float((unt < agentR).mean() * 100), 1), "untrained_median_R": round(float(np.median(unt)), 1),
                   "actions_buy_sell_hold": [int((acts == 1).sum()), int((acts == 2).sum()), int((acts == 0).sum())]}
         print(p, json.dumps(out[p]), flush=True)
     return out
@@ -144,4 +149,4 @@ if __name__ == "__main__":
         json.dump(res, open(os.path.join(ROOT, "research/results/batch35_spm_rules_2026-12-28.json"), "w"), indent=1)
     else:
         seed = int(sys.argv[2]); res = es_run(seed)
-        json.dump(res, open(os.path.join(ROOT, f"research/results/batch35_spm_es_seed{seed}_2026-12-28.json"), "w"), indent=1)
+        json.dump(res, open(os.path.join(ROOT, f"research/results/batch35_spm_es_strict_seed{seed}_2026-12-28.json"), "w"), indent=1)

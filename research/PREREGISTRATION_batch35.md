@@ -25,3 +25,12 @@ Fair control added: shuffle the agent's own test-period actions in time 200 time
 holds, random timing). The agent only counts on a market if it beats >= 95% of these random-timing agents.
 Pass: that on >= 6 of 10 markets, for >= 2 of 3 seeds. (The pooled t rule is dropped for this agent because its
 trades overlap.)
+
+## Stricter check (written 28 Dec 2026 23:59, BEFORE running)
+The shuffle control can be too easy: the agent's actions come in runs (its inputs change slowly), and shuffling
+breaks those runs, which by itself changes how long positions are held. Two tougher controls, per market:
+ (a) TIME-SHIFTED agent: the agent's own action sequence slid in time (circular shift by 60..len-60 days,
+     200 shifts) - keeps its exact pattern of runs and holding times, only the timing vs prices is wrong.
+ (b) UNTRAINED agents: 50 networks of the same shape with random (untrained) weights, same rules.
+The agent counts on a market only if it beats >= 95% of BOTH controls. Pass: >= 6 of 10 markets, >= 2 of 3 seeds.
+Same training (2004-2014), same test (2015-2026), same seeds 0/1/2 as before.
