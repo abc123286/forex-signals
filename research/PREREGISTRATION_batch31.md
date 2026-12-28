@@ -1,5 +1,5 @@
 # Batch 31 - big-lab time-series AI models (written 28 Dec 2026, BEFORE running)
-Models (zero-shot, univariate on closing prices, as their authors intend; the median forecast is used):
+Models (zero-shot; TimesFM file fetched in 19 parts and verified against Google's SHA-256, univariate on closing prices, as their authors intend; the median forecast is used):
  - Amazon Chronos-Bolt-small (amazon-science/chronos-forecasting)
  - Google TimesFM 2.5 200M (google-research/timesfm)
  - Salesforce Moirai 1.1-R small (SalesforceAIResearch/uni2ts)
