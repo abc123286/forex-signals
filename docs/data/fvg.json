@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:50:22Z",
+ "updated": "2026-12-28T08:00:29Z",
  "started": "2026-12-05T04:00:00Z",
  "pairs": [
   "GBP/USD",
@@ -48,7 +48,7 @@
   "win_rate": 23.1,
   "total_r": -6.24,
   "avg_r": -0.48,
-  "pending": 0,
+  "pending": 1,
   "open": 0
  },
  "news_check": {
@@ -366,6 +366,19 @@
    "r": -0.08,
    "note": "closed before red news (USD Core PCE Price Index m/m, Wed 23 Dec, 09:30 PM MYT) - news rule",
    "near_news": false
+  },
+  {
+   "id": "NZDUSD-2026122804",
+   "pair": "NZD/USD",
+   "dir": "SELL",
+   "created": "2026-12-28T08:00:00Z",
+   "entry": 0.53808,
+   "sl": 0.538985,
+   "tp": 0.536269,
+   "sl_pips": 9.1,
+   "tp_pips": 18.1,
+   "valid_until": "2026-12-31T16:00:00Z",
+   "status": "pending"
   }
  ],
  "news_history": [
