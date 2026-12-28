@@ -1,0 +1,162 @@
+{
+ "XAU/USD": {
+  "train_reward_pct": 140055.4,
+  "test_2015_2026": {
+   "n": 1208,
+   "R": 47139.1,
+   "t": 36.16,
+   "win_pct": 89.4
+  },
+  "random_timing_median_R": 30994.4,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   1819,
+   1210,
+   62
+  ]
+ },
+ "EUR/USD": {
+  "train_reward_pct": 4959.2,
+  "test_2015_2026": {
+   "n": 1023,
+   "R": -304.6,
+   "t": -1.22,
+   "win_pct": 45.4
+  },
+  "random_timing_median_R": -1992.3,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   1957,
+   1023,
+   131
+  ]
+ },
+ "GBP/USD": {
+  "train_reward_pct": 2598.6,
+  "test_2015_2026": {
+   "n": 1280,
+   "R": 1304.1,
+   "t": 3.67,
+   "win_pct": 55.2
+  },
+  "random_timing_median_R": -386.1,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   1657,
+   1280,
+   176
+  ]
+ },
+ "USD/JPY": {
+  "train_reward_pct": 6273.5,
+  "test_2015_2026": {
+   "n": 1348,
+   "R": 20053.3,
+   "t": 21.81,
+   "win_pct": 72.8
+  },
+  "random_timing_median_R": 2213.5,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   1393,
+   1357,
+   362
+  ]
+ },
+ "AUD/USD": {
+  "train_reward_pct": 15810.0,
+  "test_2015_2026": {
+   "n": 770,
+   "R": -3844.5,
+   "t": -16.07,
+   "win_pct": 29.6
+  },
+  "random_timing_median_R": -5324.2,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   2342,
+   770,
+   0
+  ]
+ },
+ "NZD/USD": {
+  "train_reward_pct": 11532.0,
+  "test_2015_2026": {
+   "n": 899,
+   "R": -4199.0,
+   "t": -18.8,
+   "win_pct": 27.7
+  },
+  "random_timing_median_R": -6126.0,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   2196,
+   900,
+   17
+  ]
+ },
+ "USD/CAD": {
+  "train_reward_pct": 2144.5,
+  "test_2015_2026": {
+   "n": 1212,
+   "R": 1628.0,
+   "t": 9.21,
+   "win_pct": 62.2
+  },
+  "random_timing_median_R": 658.8,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   1242,
+   1257,
+   613
+  ]
+ },
+ "USD/CHF": {
+  "train_reward_pct": 1308.6,
+  "test_2015_2026": {
+   "n": 1354,
+   "R": 1017.4,
+   "t": 5.28,
+   "win_pct": 60.6
+  },
+  "random_timing_median_R": -254.6,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   1363,
+   1442,
+   306
+  ]
+ },
+ "EUR/GBP": {
+  "train_reward_pct": 15557.4,
+  "test_2015_2026": {
+   "n": 903,
+   "R": 1949.3,
+   "t": 8.31,
+   "win_pct": 59.8
+  },
+  "random_timing_median_R": 1449.8,
+  "share_of_random_agents_beaten_pct": 94.5,
+  "actions_buy_sell_hold": [
+   2200,
+   903,
+   10
+  ]
+ },
+ "EUR/JPY": {
+  "train_reward_pct": 6349.7,
+  "test_2015_2026": {
+   "n": 1207,
+   "R": 24259.2,
+   "t": 28.37,
+   "win_pct": 74.2
+  },
+  "random_timing_median_R": 14190.3,
+  "share_of_random_agents_beaten_pct": 100.0,
+  "actions_buy_sell_hold": [
+   1677,
+   1207,
+   229
+  ]
+ }
+}

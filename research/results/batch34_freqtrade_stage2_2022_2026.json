@@ -1,0 +1,48 @@
+[
+ {
+  "strategy": "AverageStrategy",
+  "tf": "4h",
+  "trades": 2082,
+  "total_return_pct": 13.0,
+  "win_pct": 31.2,
+  "t": 0.26,
+  "markets_positive": 3,
+  "markets_run": 10,
+  "passes": false,
+  "per_market_return_pct": {
+   "XAU/USD": 70.48,
+   "EUR/USD": -5.69,
+   "GBP/USD": -8.54,
+   "USD/JPY": 15.66,
+   "AUD/USD": -33.47,
+   "NZD/USD": -26.38,
+   "USD/CAD": -2.05,
+   "USD/CHF": -6.73,
+   "EUR/GBP": -10.24,
+   "EUR/JPY": 19.91
+  }
+ },
+ {
+  "strategy": "Diamond",
+  "tf": "5m",
+  "trades": 2673,
+  "total_return_pct": 24.1,
+  "win_pct": 63.5,
+  "t": 0.62,
+  "markets_positive": 6,
+  "markets_run": 10,
+  "passes": false,
+  "per_market_return_pct": {
+   "XAU/USD": -23.83,
+   "EUR/USD": -4.63,
+   "GBP/USD": 3.15,
+   "USD/JPY": 24.42,
+   "AUD/USD": -2.56,
+   "NZD/USD": 2.87,
+   "USD/CAD": 3.57,
+   "USD/CHF": -5.08,
+   "EUR/GBP": 2.85,
+   "EUR/JPY": 23.32
+  }
+ }
+]
