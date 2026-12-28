@@ -1,0 +1,62 @@
+{
+ "EUR/USD": {
+  "test_R": 3.8,
+  "t": 0.14,
+  "days_in_market_pct": 91.5,
+  "R_2024_2026": -23.9
+ },
+ "GBP/USD": {
+  "test_R": -8.2,
+  "t": -0.29,
+  "days_in_market_pct": 90.9,
+  "R_2024_2026": -8.9
+ },
+ "USD/JPY": {
+  "test_R": -15.9,
+  "t": -0.55,
+  "days_in_market_pct": 87.7,
+  "R_2024_2026": 10.6
+ },
+ "XAU/USD": {
+  "test_R": 4.2,
+  "t": 0.14,
+  "days_in_market_pct": 96.4,
+  "R_2024_2026": -13.9
+ },
+ "AUD/USD": {
+  "test_R": -33.6,
+  "t": -1.24,
+  "days_in_market_pct": 95.3,
+  "R_2024_2026": -28.2
+ },
+ "NZD/USD": {
+  "test_R": -28.3,
+  "t": -1.06,
+  "days_in_market_pct": 95.6,
+  "R_2024_2026": -20.8
+ },
+ "USD/CAD": {
+  "test_R": -20.6,
+  "t": -0.75,
+  "days_in_market_pct": 92.8,
+  "R_2024_2026": -8.9
+ },
+ "USD/CHF": {
+  "test_R": -15.8,
+  "t": -0.54,
+  "days_in_market_pct": 97.8,
+  "R_2024_2026": -2.6
+ },
+ "EUR/GBP": {
+  "test_R": 9.9,
+  "t": 0.37,
+  "days_in_market_pct": 94.1,
+  "R_2024_2026": -0.0
+ },
+ "EUR/JPY": {
+  "test_R": 28.8,
+  "t": 0.98,
+  "days_in_market_pct": 96.4,
+  "R_2024_2026": 15.1
+ }
+}
