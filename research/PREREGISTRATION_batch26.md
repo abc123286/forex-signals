@@ -21,3 +21,11 @@ NEUTRAL), act at the next bar open, batch 16 spreads. News vote left out (no new
 2016-2020 and 2021-2026 on >= 6/10 markets with pooled t >= 2.
 Top repos peridotfoundation, thunderstrike668, lightningfast66 (and zhic1173 copy) show lure signs (fake hourly
 commit bot; README-only with shortened download links): not run.
+
+## Batch 26b - SuperMao entries with equal stop and target (added 28 Dec 2026, BEFORE running)
+User question: what if SL and TP are the same distance (1:1)? Same SuperMao entries (Bollinger 50 at 1/2/6 std +
+MACD 24/52/18), same data and costs as batch 26 B, 1H and 4H. Three 1:1 versions:
+ a) target as the robot sets it (upper/lower 1-std band), stop the same distance on the other side;
+ b) stop as the robot sets it (6-std band), target the same distance on the other side;
+ c) stop and target both 1.5 x ATR(14).
+Same bars as batch 26 B. Break-even win rate for 1:1 is 50% plus costs.
