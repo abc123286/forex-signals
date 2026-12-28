@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:00:29Z",
+ "updated": "2026-12-28T04:00:26Z",
  "started": "2026-12-04T12:00:00Z",
  "pairs": [
   "EUR/USD",
@@ -47,7 +47,7 @@
   "win_rate": 100.0,
   "total_r": 1.98,
   "avg_r": 1.98,
-  "pending": 0,
+  "pending": 1,
   "open": 0
  },
  "news_check": {
@@ -139,6 +139,19 @@
    "valid_until": "2026-12-21T12:00:00Z",
    "status": "expired",
    "closed_at": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "USDJPY-2026122800",
+   "pair": "USD/JPY",
+   "dir": "BUY",
+   "created": "2026-12-28T04:00:00Z",
+   "entry": 161.99643,
+   "sl": 161.86248,
+   "tp": 162.264329,
+   "sl_pips": 13.4,
+   "tp_pips": 26.8,
+   "valid_until": "2026-12-31T12:00:00Z",
+   "status": "pending"
   }
  ],
  "news_history": [
