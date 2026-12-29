@@ -1268,6 +1268,13 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     except Exception as e:
         print(f"[signal 3] skipped: {e}")
     try:
+        import dshape_test                      # D-shape forward test (from 30 Dec 2026): TEST info alerts, signal 3 group
+        if dshape_test.run_dshape(data, now, api_key, fetch=None if fetch is fetch_candles else (lambda *a, **k: []),
+                                  send=send_signal3_telegram):
+            changed = True
+    except Exception as e:
+        print(f"[d-shape] skipped: {e}")
+    try:
         import news_demo
         news_demo.run_news_demo(now, api_key, fetch=None if fetch is fetch_candles else (lambda s: []))
     except Exception as e:

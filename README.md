@@ -114,6 +114,14 @@ After 1–2 minutes your dashboard is at: `https://YOUR-USERNAME.github.io/forex
 
 ---
 
+## D-shape forward test (from 30 Dec 2026)
+
+`dshape_test.py` forward-tests the "D-shape volume profile" rule from research batch 48 (it failed the backtest rule:
+2014-2019 −57R, 2020-2026 +135R). Each forex day (~6:10am MYT in winter) it sends a **TEST** info message to the
+signal 3 Telegram group with the day's SELL-at-VAH / BUY-at-VAL levels, and scores the results the next day.
+Page: `docs/dshape.html`. The live version is price-only (Twelve Data has no forex volume); the exact volume version
+is scored from an MT5 5-minute export with `python research/dshape_mt5_score.py <folder>`. ~10 extra requests a day.
+
 ## Good to know
 - **Not every 15 minutes exactly.** GitHub sometimes starts scheduled runs a few minutes late. That's fine for a 1-hour strategy.
 - **Signals are not frequent.** Expect a few per week across all pairs. "No setup" is normal.

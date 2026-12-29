@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D-shape Forward Test</title>
+<style>
+  :root { --bg:#0f1420; --card:#171e2e; --line:#26304a; --text:#e6e9f0; --muted:#8a93a8;
+          --green:#2ecc71; --red:#ff5c5c; --amber:#f5b041; --blue:#5aa9ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif; }
+  .wrap { max-width:980px; margin:0 auto; padding:16px; }
+  h1 { font-size:20px; margin:4px 0 2px; }
+  .sub { color:var(--muted); font-size:13px; }
+  .demo { display:inline-block; background:var(--amber); color:#1b1b1b; font-weight:700; font-size:12px;
+          padding:2px 8px; border-radius:999px; margin-left:6px; vertical-align:middle; }
+  .warn { background:#2a2414; border:1px solid #5a4a1a; color:#f3d79a; border-radius:10px; padding:10px 12px; margin:12px 0; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin:12px 0; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
+  .stat .k { color:var(--muted); font-size:12px; } .stat .v { font-size:20px; font-weight:700; margin-top:2px; }
+  h2 { font-size:16px; margin:20px 0 8px; }
+  .cards { display:grid; gap:10px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .row { display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+  .buy { color:var(--green); font-weight:700; } .sell { color:var(--red); font-weight:700; }
+  .muted { color:var(--muted); font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; }
+  .tbl { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  .pill { font-size:12px; padding:2px 8px; border-radius:999px; background:#22304d; }
+  .win { color:var(--green); } .loss { color:var(--red); } .exp { color:var(--muted); }
+  .empty { color:var(--muted); font-size:13px; padding:10px 2px; }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🧪 D-shape volume profile <span class="demo">TEST ONLY</span></h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div class="warn">Forward test from 30 Dec 2026. This rule <b>failed</b> our backtest rule (2014-2019 −57R, 2020-2026 +135R).
+    We are watching whether it keeps working on new days. Not a proven edge, not financial advice.</div>
+  <h2>Price-only version (live on the bot)</h2>
+  <div class="grid" id="stats"></div>
+  <div class="tbl"><table><thead><tr><th>Day</th><th>Market</th><th>Trade</th><th>Entry</th><th>Result</th><th>R</th></tr></thead>
+    <tbody id="rows"></tbody></table></div>
+  <h2>Volume version (scored from MT5 history)</h2>
+  <div class="card muted" id="vol">Not scored yet - it is checked from MT5's saved 5-minute history at review time.</div>
+  <h2>📐 Rules</h2>
+  <div class="card muted">Each forex day (5pm New York to 5pm New York = 6am to 6am MYT in winter): build yesterday's profile from
+    5-minute bars. If the busiest price (POC) sits in the middle 40% of the day's range (a "D", balanced day) and today opens inside the
+    value area, then SELL at the top of the value area (VAH) or BUY at the bottom (VAL) - only the first one touched counts.
+    Stop = half of yesterday's range beyond the level, target = POC, close at the day's end. Scored in R after spread.
+    The live version uses price only (time at each price), because the free data has no forex volume.</div>
+  <p class="muted"><a href="./">← Main dashboard</a></p>
+</div>
+<script>
+const RAW = "https://raw.githubusercontent.com/abc123286/forex-signals/main/docs/data/";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const myt = s => s ? new Date(s).toLocaleString("en-GB", {timeZone:"Asia/Kuala_Lumpur", weekday:"short", day:"2-digit", month:"short", hour:"2-digit", minute:"2-digit"}) + " MYT" : "–";
+const px = (pair, x) => x == null ? "–" : Number(x).toFixed(pair.includes("JPY") ? 3 : pair.includes("XAU") ? 2 : 5);
+async function load(f) {
+  for (const url of [RAW + f + "?t=" + Date.now(), "data/" + f + "?t=" + Date.now()]) {
+    try { const r = await fetch(url, {cache:"no-store"}); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  return null;
+}
+const stat = (k, v, cls) => `<div class="stat"><div class="k">${k}</div><div class="v ${cls || ""}">${v}</div></div>`;
+(async () => {
+  const d = await load("signals.json"), st = d && d.dshape;
+  if (!st) { document.getElementById("sub").textContent = "No data yet - the first trade day is 30 Dec 2026 (alerts about 6:10am MYT)."; }
+  else {
+    const s = st.summary || {}, n = s.trades || 0, w = s.wins || 0, R = s.total_R || 0;
+    document.getElementById("sub").textContent = "Updated " + myt(s.updated || d.updated);
+    document.getElementById("stats").innerHTML = stat("Trades", n) + stat("Win rate", n ? (100 * w / n).toFixed(0) + "%" : "–")
+      + stat("Total", (R >= 0 ? "+" : "") + R.toFixed(2) + "R", R >= 0 ? "win" : "loss")
+      + stat("Avg per trade", n ? (R / n >= 0 ? "+" : "") + (R / n).toFixed(3) + "R" : "–") + stat("Needs", "≈70%+ wins");
+    const rows = [];
+    for (const day of Object.keys(st.days || {}).sort().reverse()) {
+      for (const [pair, p] of Object.entries(st.days[day])) {
+        if (!p.trade) continue;
+        const sc = p.score;
+        const res = !sc ? '<span class="pill">today / waiting</span>' : esc(sc.result) + (sc.note ? ` <span class="muted">${esc(sc.note)}</span>` : "");
+        const cls = !sc || sc.result === "none" ? "exp" : sc.R > 0 ? "win" : "loss";
+        rows.push(`<tr><td>${esc(day)}</td><td>${esc(pair)}</td><td>${sc && sc.side ? `<span class="${sc.side === "BUY" ? "buy" : "sell"}">${sc.side}</span>` : `SELL ${px(pair, p.vah)} / BUY ${px(pair, p.val)}`}</td>`
+          + `<td>${sc && sc.entry ? px(pair, sc.entry) : "–"}</td><td>${res}</td><td class="${cls}">${sc && sc.result !== "none" ? (sc.R >= 0 ? "+" : "") + sc.R.toFixed(2) : "–"}</td></tr>`);
+      }
+    }
+    document.getElementById("rows").innerHTML = rows.join("") || '<tr><td colspan="6" class="empty">No D-shape setups yet.</td></tr>';
+  }
+  const v = await load("dshape_volume.json");
+  if (v && v.summary) {
+    const s = v.summary;
+    document.getElementById("vol").innerHTML = `Scored ${esc(s.from)} to ${esc(s.to)}: <b>${s.trades}</b> trades, win rate <b>${s.trades ? (100 * s.wins / s.trades).toFixed(0) : 0}%</b>, total <b class="${s.total_R >= 0 ? "win" : "loss"}">${s.total_R >= 0 ? "+" : ""}${s.total_R.toFixed(2)}R</b> (checked ${myt(s.checked)}).`;
+  }
+})();
+</script>
+</body>
+</html>
