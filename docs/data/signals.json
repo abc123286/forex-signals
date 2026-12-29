@@ -3857,64 +3857,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-29T04:12:51Z",
+  "updated": "2026-12-29T05:10:19Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.06685,
+      "price": 1.06659,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 41.2,
-      "adx": 11.1,
-      "atr_pips": 8.2,
+      "rsi": 41.4,
+      "adx": 10.5,
+      "atr_pips": 7.8,
       "high_48h": 1.07178,
       "low_48h": 1.06648
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27809,
+      "price": 1.27806,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 50.3,
-      "adx": 12.6,
-      "atr_pips": 12.0,
+      "rsi": 54.1,
+      "adx": 12.3,
+      "atr_pips": 11.9,
       "high_48h": 1.28249,
       "low_48h": 1.27523
     },
     {
       "pair": "USD/JPY",
-      "price": 162.696,
+      "price": 162.677,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 61.6,
-      "adx": 27.9,
-      "atr_pips": 12.8,
+      "rsi": 54.9,
+      "adx": 26.7,
+      "atr_pips": 12.7,
       "high_48h": 162.913,
-      "low_48h": 161.757
+      "low_48h": 161.802
     },
     {
       "pair": "XAU/USD",
-      "price": 3613.96,
+      "price": 3605.7,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 55.2,
-      "adx": 22.4,
-      "atr_pips": 122.7,
+      "rsi": 52.2,
+      "adx": 21.4,
+      "atr_pips": 123.3,
       "high_48h": 3663.22,
       "low_48h": 3582.43
     }
   ],
-  "snapshot_time": "2026-12-29T04:12:51Z",
+  "snapshot_time": "2026-12-29T05:10:19Z",
   "news_log": [
-    {
-      "time": "2026-12-08T04:30:00Z",
-      "currency": "AUD",
-      "title": "RBA Press Conference"
-    },
     {
       "time": "2026-12-09T01:00:00Z",
       "currency": "NZD",
