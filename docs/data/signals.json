@@ -3810,6 +3810,40 @@
       "status_before_void": "loss",
       "void_reason": "Made from Christmas Day price data while brokers were closed. Not counted.",
       "review": null
+    },
+    {
+      "id": "high-GBPUSD-202612291600",
+      "profile": "high",
+      "pair": "GBP/USD",
+      "direction": "SELL",
+      "entry": 1.27764,
+      "sl": 1.28011,
+      "tp": 1.2727,
+      "sl_pips": 24.7,
+      "tp_pips": 49.4,
+      "rsi": 49.1,
+      "adx": 12.9,
+      "h4_trend": "down",
+      "score": 75,
+      "pros": [
+        "Daily trend agrees",
+        "Clear room to TP before the recent low",
+        "Signal candle closed in the trade's direction",
+        "Busy market hours (good liquidity)"
+      ],
+      "cons": [
+        "Weak / choppy trend (ADX 13)"
+      ],
+      "session": "New York",
+      "interval": 4,
+      "reason": "Downtrend (EMA50 below EMA200); RSI dropped back below 55",
+      "created": "2026-12-29T16:00:00Z",
+      "status": "open",
+      "closed_at": null,
+      "exit_price": null,
+      "price_at_alert": 1.27764,
+      "alerted_at": "2026-12-29T16:00:32Z",
+      "news_note": "none in next 24h"
     }
   ],
   "news_warned": [
@@ -3857,7 +3891,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-29T15:10:21Z",
+  "updated": "2026-12-29T16:00:32Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4251,5 +4285,10 @@
     },
     "holiday_fix_v1": "2026-12-27T02:50:21Z"
   },
-  "holiday_fix_v1": "2026-12-27T02:50:21Z"
+  "holiday_fix_v1": "2026-12-27T02:50:21Z",
+  "dshape": {
+    "days": {},
+    "done": [],
+    "alerted": []
+  }
 }
