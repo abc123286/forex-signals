@@ -3913,29 +3913,29 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-29T21:10:36Z",
+  "updated": "2026-12-29T22:10:19Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.06287,
+      "price": 1.06257,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 29.5,
-      "adx": 19.3,
-      "atr_pips": 11.3,
+      "rsi": 28.7,
+      "adx": 20.7,
+      "atr_pips": 10.8,
       "high_48h": 1.07121,
       "low_48h": 1.06214
     },
     {
       "pair": "GBP/USD",
-      "price": 1.2733,
+      "price": 1.27359,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 31.5,
-      "adx": 21.2,
-      "atr_pips": 14.9,
+      "rsi": 30.9,
+      "adx": 22.0,
+      "atr_pips": 14.2,
       "high_48h": 1.28064,
       "low_48h": 1.27234
     },
@@ -3945,26 +3945,26 @@
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 55.0,
-      "adx": 13.0,
-      "atr_pips": 9.9,
+      "rsi": 58.5,
+      "adx": 12.1,
+      "atr_pips": 9.7,
       "high_48h": 162.913,
       "low_48h": 161.844
     },
     {
       "pair": "XAU/USD",
-      "price": 3540.15,
+      "price": 3542.8,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 19.9,
-      "adx": 30.3,
-      "atr_pips": 121.3,
+      "rsi": 21.5,
+      "adx": 32.1,
+      "atr_pips": 116.0,
       "high_48h": 3642.91,
       "low_48h": 3537.44
     }
   ],
-  "snapshot_time": "2026-12-29T21:10:36Z",
+  "snapshot_time": "2026-12-29T22:10:19Z",
   "news_log": [
     {
       "time": "2026-12-09T01:00:00Z",
@@ -4309,8 +4309,93 @@
   },
   "holiday_fix_v1": "2026-12-27T02:50:21Z",
   "dshape": {
-    "days": {},
+    "days": {
+      "2026-12-30": {
+        "EUR/USD": {
+          "shape": "D",
+          "poc": 1.06664,
+          "vah": 1.06814,
+          "val": 1.06634,
+          "range": 0.006929999999999881,
+          "open": 1.06252,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-29"
+        },
+        "GBP/USD": {
+          "shape": "D",
+          "poc": 1.27804,
+          "vah": 1.27994,
+          "val": 1.27714,
+          "range": 0.008299999999999974,
+          "open": 1.27303,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-29"
+        },
+        "USD/JPY": {
+          "shape": "D",
+          "poc": 162.73415999999997,
+          "vah": 162.78415999999999,
+          "val": 162.68416,
+          "range": 0.2754500000000064,
+          "open": 162.78152,
+          "trade": true,
+          "sell_sl": 162.92188499999997,
+          "buy_sl": 162.54643499999997,
+          "from_day": "2026-12-29",
+          "touched_before_alert": "VAH"
+        },
+        "AUD/USD": {
+          "shape": "D",
+          "poc": 0.65113,
+          "vah": 0.65243,
+          "val": 0.6506299999999999,
+          "range": 0.0035400000000000986,
+          "open": 0.64949,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-29"
+        },
+        "NZD/USD": {
+          "shape": "b",
+          "poc": 0.53618,
+          "vah": 0.53808,
+          "val": 0.53588,
+          "range": 0.003390000000000004,
+          "open": 0.53612,
+          "trade": false,
+          "why": "b-shape (no trade)",
+          "from_day": "2026-12-29"
+        }
+      }
+    },
     "done": [],
-    "alerted": []
+    "alerted": [],
+    "tried": {
+      "day": "2026-12-30",
+      "EUR/USD": [
+        "2026-12-29T22:10:19Z"
+      ],
+      "GBP/USD": [
+        "2026-12-29T22:10:19Z"
+      ],
+      "USD/JPY": [
+        "2026-12-29T22:10:19Z"
+      ],
+      "AUD/USD": [
+        "2026-12-29T22:10:19Z"
+      ],
+      "NZD/USD": [
+        "2026-12-29T22:10:19Z"
+      ]
+    },
+    "summary": {
+      "trades": 0,
+      "wins": 0,
+      "total_R": 0,
+      "since": "2026-12-30",
+      "updated": "2026-12-29T22:10:19Z"
+    }
   }
 }
