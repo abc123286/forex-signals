@@ -1,0 +1,67 @@
+{
+ "XAU/USD": {
+  "2024-01..2025-06 (may overlap training)": {
+   "n": 386,
+   "hit_pct": 44.82,
+   "pips": -10087.7,
+   "t": -1.76,
+   "pct_long": 2.8
+  },
+  "2025-07..2026-12 (out of sample)": {
+   "n": 383,
+   "hit_pct": 44.13,
+   "pips": -17169.1,
+   "t": -1.19,
+   "pct_long": 16.7
+  }
+ },
+ "EUR/USD": {
+  "2024-01..2025-06 (may overlap training)": {
+   "n": 389,
+   "hit_pct": 48.84,
+   "pips": 109.1,
+   "t": 0.11,
+   "pct_long": 50.1
+  },
+  "2025-07..2026-12 (out of sample)": {
+   "n": 384,
+   "hit_pct": 50.26,
+   "pips": -1103.4,
+   "t": -1.32,
+   "pct_long": 36.5
+  }
+ },
+ "NZD/USD": {
+  "2024-01..2025-06 (may overlap training)": {
+   "n": 389,
+   "hit_pct": 48.59,
+   "pips": -311.8,
+   "t": -0.44,
+   "pct_long": 60.9
+  },
+  "2025-07..2026-12 (out of sample)": {
+   "n": 384,
+   "hit_pct": 49.74,
+   "pips": -556.0,
+   "t": -0.92,
+   "pct_long": 53.6
+  }
+ },
+ "USD/CAD": {
+  "2024-01..2025-06 (may overlap training)": {
+   "n": 389,
+   "hit_pct": 46.79,
+   "pips": -270.6,
+   "t": -0.29,
+   "pct_long": 36.0
+  },
+  "2025-07..2026-12 (out of sample)": {
+   "n": 384,
+   "hit_pct": 50.52,
+   "pips": -278.0,
+   "t": -0.37,
+   "pct_long": 44.8
+  }
+ },
+ "_note": "Stopped early on 29 Dec 2026: rule 1 (t>=2 on >=3 of the 4 main markets) became impossible once XAU/USD and EUR/USD were both negative out of sample. Remaining markets not run."
+}
