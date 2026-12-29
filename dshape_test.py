@@ -16,7 +16,7 @@ Rule (same as research/batch48_vp_shapes.py):
   Score in R after spread. All 10 markets scored; nothing is "record only" (all are test info).
 The volume version is scored separately from MT5 history (research/dshape_mt5_score.py).
 
-Cost: 1 request (1500 five-minute bars) per market per day (a retry at most every 30 min if the data is not ready),
+Cost: 1 request (1500 five-minute bars) per market per day (if the data is not ready: retry every 30 min, max 3 tries a day),
 at most 5 markets per run, 10 s apart. Gold is fetched from 70 min after the day starts (it opens about an hour later).
 Telegram: one message for the 9 currency pairs (~10-20 min after the day starts) and one for gold (~70 min after);
 if data is late, whatever is ready is sent 100 min after the day starts.
@@ -176,11 +176,16 @@ def run_dshape(data, now, api_key, fetch=None, send=None, sleep=time.sleep):
         plans = st["days"].setdefault(key, {})
         changed = False
         tried = st.setdefault("tried", {})
+        if tried.get("day") != key:
+            tried.clear(); tried["day"] = key
+        for p in PAIRS:                                                # holiday / no data: max 3 tries a day
+            if p not in plans and len(tried.get(p, [])) >= 3 and tried[p][-1] < S.iso(now - timedelta(minutes=25)):
+                plans[p] = {"trade": False, "why": "no prices today (market holiday?)"}
         todo = [p for p in PAIRS if p not in plans
                 and now >= day_start(today) + timedelta(minutes=70 if p == "XAU/USD" else 10)   # gold opens ~1 h later
-                and not (tried.get(p, "") > S.iso(now - timedelta(minutes=25)))]                # retry at most every 30 min
+                and not (tried.get(p) and tried[p][-1] > S.iso(now - timedelta(minutes=25)))]    # retry at most every 30 min
         for n, pair in enumerate(todo[:PER_RUN]):
-            tried[pair] = S.iso(now)
+            tried.setdefault(pair, []).append(S.iso(now))
             sleep(10)                                                 # free plan: 8 requests a minute
             try:
                 bars = [b for b in fetch(pair, api_key) if b["time"] + timedelta(minutes=5) <= now]
@@ -204,7 +209,7 @@ def run_dshape(data, now, api_key, fetch=None, send=None, sleep=time.sleep):
             # 2) plan today from the last complete day
             prev = [d for d in by if d < today]
             if today not in by:
-                print(f"[d-shape] {pair}: today's first bar not in the data yet - will retry")
+                print(f"[d-shape] {pair}: today's first bar not in the data yet - will retry (try {len(tried[pair])} of 3)")
                 continue
             if not prev or len(by[max(prev)]) < 100:
                 plans[pair] = {"trade": False, "why": "previous day too short (holiday?)"}
