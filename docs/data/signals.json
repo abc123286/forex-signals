@@ -3913,7 +3913,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-29T22:10:19Z",
+  "updated": "2026-12-29T22:20:20Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4367,11 +4367,59 @@
           "trade": false,
           "why": "b-shape (no trade)",
           "from_day": "2026-12-29"
+        },
+        "USD/CAD": {
+          "shape": "D",
+          "poc": 1.43641,
+          "vah": 1.43851,
+          "val": 1.43431,
+          "range": 0.007179999999999964,
+          "open": 1.441,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-29"
+        },
+        "USD/CHF": {
+          "shape": "D",
+          "poc": 0.86569,
+          "vah": 0.86659,
+          "val": 0.86419,
+          "range": 0.005280000000000062,
+          "open": 0.86855,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-29"
+        },
+        "EUR/GBP": {
+          "shape": "D",
+          "poc": 0.83466,
+          "vah": 0.83536,
+          "val": 0.83456,
+          "range": 0.0024000000000000687,
+          "open": 0.83463,
+          "trade": true,
+          "sell_sl": 0.83656,
+          "buy_sl": 0.8333599999999999,
+          "from_day": "2026-12-29",
+          "touched_before_alert": "VAL"
+        },
+        "EUR/JPY": {
+          "shape": "D",
+          "poc": 173.57824,
+          "vah": 173.82824,
+          "val": 173.48824000000002,
+          "range": 1.1282899999999927,
+          "open": 172.95722,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-29"
         }
       }
     },
     "done": [],
-    "alerted": [],
+    "alerted": [
+      "2026-12-30:fx"
+    ],
     "tried": {
       "day": "2026-12-30",
       "EUR/USD": [
@@ -4388,6 +4436,18 @@
       ],
       "NZD/USD": [
         "2026-12-29T22:10:19Z"
+      ],
+      "USD/CAD": [
+        "2026-12-29T22:20:20Z"
+      ],
+      "USD/CHF": [
+        "2026-12-29T22:20:20Z"
+      ],
+      "EUR/GBP": [
+        "2026-12-29T22:20:20Z"
+      ],
+      "EUR/JPY": [
+        "2026-12-29T22:20:20Z"
       ]
     },
     "summary": {
@@ -4395,7 +4455,7 @@
       "wins": 0,
       "total_R": 0,
       "since": "2026-12-30",
-      "updated": "2026-12-29T22:10:19Z"
+      "updated": "2026-12-29T22:20:20Z"
     }
   }
 }
