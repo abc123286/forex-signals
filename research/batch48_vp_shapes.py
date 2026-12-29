@@ -5,6 +5,8 @@ import numpy as np, pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "research"))
 import batch16_search as B
+TPO = "--tpo" in sys.argv   # time-at-price profile (every 5-min bar counts 1) - live data has no forex volume
+HOLD = []
 
 def profile(h, l, v, binw):
     lo, hi = l.min(), h.max()
@@ -27,14 +29,15 @@ CUT = pd.Timestamp("2020-01-01").date()   # 5-min data starts 2014: find 2014-20
 
 def trade(o, h, l, c, side, entry, stop, tgt, cost):
     """limit order at entry: fill on first touch, then stop before target on each bar; exit at day close"""
-    filled = False
+    filled = False; f = 0
     for j in range(len(c)):
         if not filled:
-            if (l[j] <= entry) if side > 0 else (h[j] >= entry): filled = True
+            if (l[j] <= entry) if side > 0 else (h[j] >= entry): filled = True; f = j
             else: continue
-        if (l[j] <= stop) if side > 0 else (h[j] >= stop): return (-abs(entry - stop) - cost) / abs(entry - stop)
-        if (h[j] >= tgt) if side > 0 else (l[j] <= tgt): return (abs(tgt - entry) - cost) / abs(entry - stop)
+        if (l[j] <= stop) if side > 0 else (h[j] >= stop): trade.held = j - f; return (-abs(entry - stop) - cost) / abs(entry - stop)
+        if (h[j] >= tgt) if side > 0 else (l[j] <= tgt): trade.held = j - f; return (abs(tgt - entry) - cost) / abs(entry - stop)
     if not filled: return None
+    trade.held = len(c) - 1 - f
     return (side * (c[-1] - entry) - cost) / abs(entry - stop)
 
 
@@ -50,6 +53,7 @@ res = {}; pooled = {s: {"old": [], "new": []} for s in ["P_buy_poc", "b_sell_poc
 for p in P:
     df = pd.read_csv(os.path.join(ROOT, f"research/data/mt5_m5v/{p.replace('/', '')}_5m.csv.gz"))
     t = pd.to_datetime(df.time, utc=True); o, h, l, c, v = (df[x].values for x in ["open", "high", "low", "close", "tick_volume"])
+    if TPO: v = np.ones(len(c))
     day = (t.dt.tz_convert("America/New_York") + pd.Timedelta(hours=7)).dt.date.values
     idx = np.flatnonzero(np.r_[True, day[1:] != day[:-1]]); idx = np.r_[idx, len(c)]
     D = [(day[idx[k]], idx[k], idx[k + 1]) for k in range(len(idx) - 1) if idx[k + 1] - idx[k] >= 100]
@@ -73,12 +77,13 @@ for p in P:
                 if r is not None: mine["b_sell_poc"][per].append(r)
         else:             # D shape: balanced -> fade value-area edges, first touch only
             if val < oo[0] < vah:
-                rs = trade(oo, hh, ll, cc, -1, vah, vah + 0.5 * rng, poc, cost)
-                rb = trade(oo, hh, ll, cc, 1, val, val - 0.5 * rng, poc, cost)
+                rs = trade(oo, hh, ll, cc, -1, vah, vah + 0.5 * rng, poc, cost); hs = getattr(trade, "held", 0)
+                rb = trade(oo, hh, ll, cc, 1, val, val - 0.5 * rng, poc, cost); hb = getattr(trade, "held", 0)
                 # one trade per day: take whichever level is touched first
                 tv = np.argmax(hh >= vah) if (hh >= vah).any() else 10**9
                 tl = np.argmax(ll <= val) if (ll <= val).any() else 10**9
                 r = rs if tv < tl else rb if tl < tv else None
+                if r is not None: HOLD.append(((hs if tv < tl else hb) * 5, r > 0))
                 if r is not None: mine["D_fade_edges"][per].append(r); YR.setdefault(d1.year, []).append(r)
     res[p] = {s: {"2014-2019": summ(mine[s]["old"]), "2020-2026": summ(mine[s]["new"])} for s in mine}
     for s in mine:
@@ -90,4 +95,7 @@ for s in pooled:
     PO["passes"] = bool(PO["2020-2026"].get("t", 0) >= 2 and pos >= 6 and PO["2014-2019"].get("R", 0) > 0)
     res["POOLED_" + s] = PO; print(s, json.dumps(PO))
 res["D_fade_by_year"] = {y: summ(YR[y]) for y in sorted(YR)}; print("D by year", {y: res["D_fade_by_year"][y].get("R") for y in sorted(YR)})
-json.dump(res, open(os.path.join(ROOT, "research/results/batch48_vp_shapes_2026-12-29.json"), "w"), indent=1)
+hm = np.array([x for x, _ in HOLD]); res["D_hold_minutes"] = {"median": float(np.median(hm)), "p25": float(np.percentile(hm, 25)), "p75": float(np.percentile(hm, 75)),
+    "median_win": float(np.median([x for x, w in HOLD if w])), "median_loss": float(np.median([x for x, w in HOLD if not w]))}
+print("hold", res["D_hold_minutes"])
+json.dump(res, open(os.path.join(ROOT, f"research/results/batch48_vp_shapes{'_tpo' if TPO else ''}_2026-12-29.json"), "w"), indent=1)

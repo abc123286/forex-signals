@@ -38,3 +38,5 @@ C) Volume-profile shapes (video 1), 1-day profiles from 5-minute bars with tick 
   Chart patterns often "work" (win rate 55-67%) but still lose overall; triple top daily: only 49 trades in 22 years, +2R/-3R.
 - Volume-profile shapes: P buy-POC +15/+21R (t 0.9), b sell-POC -28/-17R, D fade edges -57R (2014-19) / +135R (2020-26, t 2.94,
   7/10). D fails the both-periods rule: losing 2014-2018 and 2020, winning 2021-2026; gold -15R. Noted only, not adopted.
+- Follow-up (29 Dec, user question): D trades last a median 4 h (wins ~2.5 h, losses ~7.5 h) - day trading, not scalping.
+  Price-only "time at price" profile (live Twelve Data forex has no volume): 2014-19 -33R, 2020-26 +81R (t 1.95) - weaker.

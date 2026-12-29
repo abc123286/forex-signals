@@ -645,5 +645,12 @@
    "t": 2.21,
    "win_pct": 72.9
   }
+ },
+ "D_hold_minutes": {
+  "median": 240.0,
+  "p25": 65.0,
+  "p75": 540.0,
+  "median_win": 160.0,
+  "median_loss": 457.5
  }
 }
