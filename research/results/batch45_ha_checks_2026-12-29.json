@@ -1,0 +1,85 @@
+{
+ "check1_random_buy": {
+  "strategy_total_R": 141.9,
+  "random_median_R": 65.5,
+  "random_95th_pct_R": 333.6,
+  "beats_pct_of_random": 72.0,
+  "per_market_R": {
+   "XAU/USD": 50.9,
+   "EUR/USD": -21.8,
+   "GBP/USD": 1.8,
+   "USD/JPY": 55.4,
+   "AUD/USD": -44.5,
+   "NZD/USD": -22.2,
+   "USD/CAD": 24.5,
+   "USD/CHF": -11.3,
+   "EUR/GBP": 52.6,
+   "EUR/JPY": 56.4
+  },
+  "passes": false
+ },
+ "check2_mirror": {
+  "2004-2014": {
+   "n": 1386,
+   "R": -48.3,
+   "avgR": -0.035,
+   "t": -0.6
+  },
+  "2015-2026": {
+   "n": 1474,
+   "R": 11.7,
+   "avgR": 0.008,
+   "t": 0.15
+  },
+  "passes": false
+ },
+ "check3_new_markets": {
+  "per_market": {
+   "SPY": {
+    "n": 297,
+    "R": 118.3,
+    "avgR": 0.398,
+    "t": 2.92
+   },
+   "QQQ": {
+    "n": 288,
+    "R": 105.3,
+    "avgR": 0.366,
+    "t": 3.01
+   },
+   "DIA": {
+    "n": 276,
+    "R": 59.6,
+    "avgR": 0.216,
+    "t": 1.82
+   },
+   "USO": {
+    "n": 281,
+    "R": -21.4,
+    "avgR": -0.076,
+    "t": -0.49
+   },
+   "SLV": {
+    "n": 255,
+    "R": -25.3,
+    "avgR": -0.099,
+    "t": -0.74
+   },
+   "BTC/USD": {
+    "n": 172,
+    "R": 16.9,
+    "avgR": 0.098,
+    "t": 0.58
+   }
+  },
+  "pooled": {
+   "n": 1569,
+   "R": 253.4,
+   "avgR": 0.161,
+   "t": 2.85
+  },
+  "markets_positive": 4,
+  "passes": true
+ },
+ "PASSES_ALL": false
+}
