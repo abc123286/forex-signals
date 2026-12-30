@@ -3904,7 +3904,7 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-30T22:10:22Z",
+  "updated": "2026-12-30T22:20:18Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4350,6 +4350,14 @@
           "touch": {
             "side": "before alert",
             "sent": false
+          },
+          "score": {
+            "side": "BUY",
+            "entry": 0.83456,
+            "filled": "2026-12-29T22:00:00Z",
+            "result": "TP",
+            "R": -0.0,
+            "exit": 0.83466
           }
         },
         "EUR/JPY": {
@@ -4431,6 +4439,53 @@
           "trade": false,
           "why": "D-shape but opened outside the value area (no trade)",
           "from_day": "2026-12-30"
+        },
+        "USD/CAD": {
+          "shape": "D",
+          "poc": 1.44178,
+          "vah": 1.4432800000000001,
+          "val": 1.4408800000000002,
+          "range": 0.004899999999999904,
+          "open": 1.44251,
+          "trade": true,
+          "sell_sl": 1.4457300000000002,
+          "buy_sl": 1.4384300000000003,
+          "from_day": "2026-12-30"
+        },
+        "USD/CHF": {
+          "shape": "D",
+          "poc": 0.8678999999999999,
+          "vah": 0.8684,
+          "val": 0.867,
+          "range": 0.00273000000000001,
+          "open": 0.86889,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-30"
+        },
+        "EUR/GBP": {
+          "shape": "D",
+          "poc": 0.83478,
+          "vah": 0.83488,
+          "val": 0.83428,
+          "range": 0.0024100000000000232,
+          "open": 0.8344,
+          "trade": true,
+          "sell_sl": 0.836085,
+          "buy_sl": 0.833075,
+          "from_day": "2026-12-30",
+          "touched_before_alert": "VAL"
+        },
+        "EUR/JPY": {
+          "shape": "P",
+          "poc": 172.94466,
+          "vah": 173.01466,
+          "val": 172.29466000000002,
+          "range": 1.0242599999999982,
+          "open": 172.11871,
+          "trade": false,
+          "why": "P-shape (no trade)",
+          "from_day": "2026-12-30"
         }
       }
     },
@@ -4441,11 +4496,22 @@
         "result": "none",
         "R": 0.0,
         "note": "both levels touched in the same 5-min bar (not counted, same as backtest)"
+      },
+      {
+        "day": "2026-12-30",
+        "pair": "EUR/GBP",
+        "side": "BUY",
+        "entry": 0.83456,
+        "filled": "2026-12-29T22:00:00Z",
+        "result": "TP",
+        "R": -0.0,
+        "exit": 0.83466
       }
     ],
     "alerted": [
       "2026-12-30:fx",
-      "2026-12-30:gold"
+      "2026-12-30:gold",
+      "2026-12-31:fx"
     ],
     "tried": {
       "day": "2026-12-31",
@@ -4463,14 +4529,26 @@
       ],
       "NZD/USD": [
         "2026-12-30T22:10:22Z"
+      ],
+      "USD/CAD": [
+        "2026-12-30T22:20:18Z"
+      ],
+      "USD/CHF": [
+        "2026-12-30T22:20:18Z"
+      ],
+      "EUR/GBP": [
+        "2026-12-30T22:20:18Z"
+      ],
+      "EUR/JPY": [
+        "2026-12-30T22:20:18Z"
       ]
     },
     "summary": {
-      "trades": 0,
+      "trades": 1,
       "wins": 0,
-      "total_R": 0,
+      "total_R": 0.0,
       "since": "2026-12-30",
-      "updated": "2026-12-30T22:10:22Z"
+      "updated": "2026-12-30T22:20:18Z"
     }
   }
 }
