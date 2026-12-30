@@ -144,24 +144,33 @@ def pip_value_001(pair, price):
 
 
 def alert_text(day, plans, now):
+    """Morning heads-up (30 Dec 2026 change, user request): no two-sided levels. Markets to watch are listed; the one-direction
+    signal (entry, SL, TP) is sent when price touches a level. A setup already touched before this message is shown as that
+    single direction, marked late."""
     end_myt = (day_start(day) + timedelta(days=1)).astimezone(MYT)
     lines = [HEAD, f"Trade day {day} (ends {end_myt:%a %-I:%M%p} MYT)."]
     trades = [(p, pl) for p, pl in plans if pl["trade"]]
+    watch = [p for p, pl in trades if not pl.get("touched_before_alert")]
+    late = [(p, pl) for p, pl in trades if pl.get("touched_before_alert")]
     if not trades:
         lines.append(f"No D-shape setup today ({', '.join(p for p, _ in plans)}).")
-    for pair, pl in trades:
-        pv = pip_value_001(pair, pl["poc"]); pp = pip(pair)
-        s_risk = (pl["sell_sl"] - pl["vah"]) / pp; b_risk = (pl["val"] - pl["buy_sl"]) / pp
-        lines.append(f"\n<b>{pair}</b> (yesterday balanced, D-shape)\n"
-                     f"🔴 SELL limit {fmt(pair, pl['vah'])} · SL {fmt(pair, pl['sell_sl'])} ({s_risk:.0f} pips ≈ ${s_risk * pv:.2f} at 0.01) · TP {fmt(pair, pl['poc'])}\n"
-                     f"🟢 BUY limit {fmt(pair, pl['val'])} · SL {fmt(pair, pl['buy_sl'])} ({b_risk:.0f} pips ≈ ${b_risk * pv:.2f} at 0.01) · TP {fmt(pair, pl['poc'])}"
-                     + (f"\n⚠️ already touched {pl['touched_before_alert']} before this message" if pl.get("touched_before_alert") else ""))
-    if trades:
-        lines.append("\nOnly the FIRST level touched counts - cancel the other one. Anything still open closes at the day's end.")
-    skipped = [p for p, pl in plans if not pl["trade"]]
-    if skipped and trades:
-        lines.append(f"No setup: {', '.join(skipped)}.")
+    if watch:
+        lines.append(f"👀 Watching today: <b>{', '.join(watch)}</b>.\n"
+                     "A one-direction signal (BUY or SELL, with SL and TP) is sent when price reaches a level.")
+    for pair, pl in late:
+        side = "SELL" if pl["touched_before_alert"] == "VAH" else "BUY"
+        lines.append("\n" + signal_lines(pair, side, pl) + "\n⚠️ Already triggered BEFORE this message - late, entering now is not the tested trade.")
     return "\n".join(lines) + FOOT
+
+
+def signal_lines(pair, side, pl):
+    e = pl["vah"] if side == "SELL" else pl["val"]
+    sl = pl["sell_sl"] if side == "SELL" else pl["buy_sl"]
+    pp = pip(pair); risk = abs(e - sl) / pp; reward = abs(pl["poc"] - e) / pp
+    usd = risk * pip_value_001(pair, pl["poc"])
+    return (f"<b>{pair}</b> {'🔴 SELL' if side == 'SELL' else '🟢 BUY'} at {fmt(pair, e)}\n"
+            f"SL {fmt(pair, sl)} ({risk:.0f} pips ≈ ${usd:.2f} at 0.01) · TP {fmt(pair, pl['poc'])} ({reward:.0f} pips)\n"
+            f"Closes at the day's end if neither is hit.")
 
 
 def run_dshape(data, now, api_key, fetch=None, send=None, sleep=time.sleep):
@@ -289,15 +298,10 @@ def first_touch(bars, plan):
 
 def touch_text(pair, side, plan, when):
     if side == "BOTH":
-        return (f"🧪 <b>TEST · D-shape</b> {pair}: both levels were hit within the same 5 minutes "
-                f"(around {when.astimezone(MYT):%-I:%M%p} MYT) - not counted. Cancel both orders.")
-    e = plan["vah"] if side == "SELL" else plan["val"]
-    sl = plan["sell_sl"] if side == "SELL" else plan["buy_sl"]
-    other = "BUY" if side == "SELL" else "SELL"
-    return (f"🧪 <b>TEST · D-shape</b> {pair}: the {'🔴 SELL' if side == 'SELL' else '🟢 BUY'} level "
-            f"{fmt(pair, e)} was touched first (around {when.astimezone(MYT):%-I:%M%p} MYT).\n"
-            f"Cancel the {other} order. Target {fmt(pair, plan['poc'])} · stop {fmt(pair, sl)}. Closes at the day's end if neither.\n"
-            f"TEST ONLY - not financial advice.")
+        return (f"🧪 <b>TEST · D-shape</b> {pair}: price hit both levels within the same 5 minutes "
+                f"(around {when.astimezone(MYT):%-I:%M%p} MYT) - no signal today.")
+    return (f"🧪 <b>TEST · D-shape signal</b> (around {when.astimezone(MYT):%-I:%M%p} MYT)\n"
+            + signal_lines(pair, side, plan) + "\nTEST ONLY - not financial advice.")
 
 
 def run_touch_watch(data, now, api_key, h1=None, fetch=None, send=None, sleep=time.sleep, yahoo=None):
