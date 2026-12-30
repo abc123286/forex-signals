@@ -1,5 +1,9 @@
 id,made_utc,pair,ref_time_utc,ref_price,call,confidence,why,scored_utc,later_price,move,win,R
-20261229EURUSD,2026-12-29T22:23:51Z,EUR/USD,2026-12-29T22:00:00Z,1.06249,DOWN,2,"Fell 0.7% over 5 days, below 20h/60h averages; strong-dollar, hawkish-Fed theme; FOMC minutes due",,,,,
-20261229GBPUSD,2026-12-29T22:23:51Z,GBP/USD,2026-12-29T22:00:00Z,1.27302,DOWN,1,"Down 0.3% over 5 days and below averages, but losses milder than euro; dollar strength theme",,,,,
-20261229USDJPY,2026-12-29T22:23:51Z,USD/JPY,2026-12-29T22:00:00Z,162.78429,UP,1,"Up 0.6% over 5 days, above 60h average, flat last day; Fed hike bets support USD but 162+ intervention risk",,,,,
-20261229XAUUSD,2026-12-29T22:23:51Z,XAU/USD,2026-12-29T22:00:00Z,3542.80062,DOWN,2,"Down 2.2% in 5 days near 120h low, below averages; rate-hike bets and firm dollar weigh on gold",,,,,
+20261229EURUSD,2026-12-29T22:23:51Z,EUR/USD,2026-12-29T22:00:00Z,1.06249,DOWN,2,"Fell 0.7% over 5 days, below 20h/60h averages; strong-dollar, hawkish-Fed theme; FOMC minutes due",2026-12-30T22:23:45Z,1.05978,-0.00271,1,0.7590
+20261229GBPUSD,2026-12-29T22:23:51Z,GBP/USD,2026-12-29T22:00:00Z,1.27302,DOWN,1,"Down 0.3% over 5 days and below averages, but losses milder than euro; dollar strength theme",2026-12-30T22:23:45Z,1.27010,-0.00292,1,0.6425
+20261229USDJPY,2026-12-29T22:23:51Z,USD/JPY,2026-12-29T22:00:00Z,162.78429,UP,1,"Up 0.6% over 5 days, above 60h average, flat last day; Fed hike bets support USD but 162+ intervention risk",2026-12-30T22:23:45Z,162.41344,-0.37085,0,-0.8910
+20261229XAUUSD,2026-12-29T22:23:51Z,XAU/USD,2026-12-29T22:00:00Z,3542.80062,DOWN,2,"Down 2.2% in 5 days near 120h low, below averages; rate-hike bets and firm dollar weigh on gold",2026-12-30T22:23:45Z,3526.11852,-16.68210,1,0.3562
+20261230EURUSD,2026-12-30T22:24:04Z,EUR/USD,2026-12-30T22:00:00Z,1.05978,DOWN,2,"Down 0.9% over 5 days and 0.2% today, below 20h/60h averages near 120h low; dollar-strength theme, thin year-end trade",,,,,
+20261230GBPUSD,2026-12-30T22:24:04Z,GBP/USD,2026-12-30T22:00:00Z,1.27010,DOWN,1,"Down 0.7% over 5 days, below averages near 120h low; follows euro lower but milder; thin holiday liquidity",,,,,
+20261230USDJPY,2026-12-30T22:24:04Z,USD/JPY,2026-12-30T22:00:00Z,162.41344,DOWN,1,Slipped 0.2% today below 20h/60h averages after stalling near 162.9; Japan intervention watch caps upside,,,,,
+20261230XAUUSD,2026-12-30T22:24:04Z,XAU/USD,2026-12-30T22:00:00Z,3526.11852,DOWN,1,"Down 1.7% over 5 days, below averages near 120h low; firm dollar, but year-end thin trade could bring bounces",,,,,
