@@ -3913,64 +3913,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-30T15:10:45Z",
+  "updated": "2026-12-30T16:10:24Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.06119,
+      "price": 1.06098,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 40.4,
-      "adx": 37.8,
-      "atr_pips": 9.8,
+      "rsi": 42.6,
+      "adx": 37.2,
+      "atr_pips": 10.0,
       "high_48h": 1.06907,
       "low_48h": 1.05961
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27167,
+      "price": 1.27206,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 40.3,
-      "adx": 32.9,
-      "atr_pips": 13.2,
+      "rsi": 50.4,
+      "adx": 31.6,
+      "atr_pips": 14.2,
       "high_48h": 1.28064,
       "low_48h": 1.26986
     },
     {
       "pair": "USD/JPY",
-      "price": 162.382,
+      "price": 162.328,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 32.1,
-      "adx": 38.3,
-      "atr_pips": 13.0,
+      "rsi": 31.6,
+      "adx": 39.6,
+      "atr_pips": 13.2,
       "high_48h": 162.84,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3553.34,
+      "price": 3532.77,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 49.1,
-      "adx": 34.5,
-      "atr_pips": 125.4,
+      "rsi": 40.4,
+      "adx": 33.6,
+      "atr_pips": 132.7,
       "high_48h": 3623.32,
       "low_48h": 3521.39
     }
   ],
-  "snapshot_time": "2026-12-30T15:10:45Z",
+  "snapshot_time": "2026-12-30T16:10:24Z",
   "news_log": [
-    {
-      "time": "2026-12-09T15:30:00Z",
-      "currency": "CAD",
-      "title": "BOC Press Conference"
-    },
     {
       "time": "2026-12-09T19:00:00Z",
       "currency": "USD",
@@ -4448,7 +4443,7 @@
       "wins": 0,
       "total_R": 0,
       "since": "2026-12-30",
-      "updated": "2026-12-30T15:10:45Z"
+      "updated": "2026-12-30T16:10:24Z"
     }
   }
 }
