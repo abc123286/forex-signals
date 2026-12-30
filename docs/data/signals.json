@@ -3904,58 +3904,58 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-30T21:10:22Z",
+  "updated": "2026-12-30T22:10:22Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.05987,
+      "price": 1.06005,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 33.6,
-      "adx": 37.6,
-      "atr_pips": 10.4,
+      "rsi": 34.9,
+      "adx": 37.2,
+      "atr_pips": 9.8,
       "high_48h": 1.06907,
       "low_48h": 1.05954
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27011,
+      "price": 1.27089,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 36.0,
-      "adx": 31.4,
-      "atr_pips": 14.2,
+      "rsi": 37.5,
+      "adx": 31.6,
+      "atr_pips": 13.4,
       "high_48h": 1.28064,
       "low_48h": 1.26973
     },
     {
       "pair": "USD/JPY",
-      "price": 162.4,
+      "price": 162.397,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 43.5,
-      "adx": 42.2,
-      "atr_pips": 13.2,
+      "rsi": 44.0,
+      "adx": 42.8,
+      "atr_pips": 12.6,
       "high_48h": 162.84,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3522.89,
+      "price": 3526.12,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 37.2,
-      "adx": 32.2,
-      "atr_pips": 133.9,
+      "rsi": 40.3,
+      "adx": 31.6,
+      "atr_pips": 129.5,
       "high_48h": 3623.32,
       "low_48h": 3513.83
     }
   ],
-  "snapshot_time": "2026-12-30T21:10:22Z",
+  "snapshot_time": "2026-12-30T22:10:22Z",
   "news_log": [
     {
       "time": "2026-12-10T08:30:00Z",
@@ -4284,6 +4284,11 @@
           "touch": {
             "side": "before alert",
             "sent": false
+          },
+          "score": {
+            "result": "none",
+            "R": 0.0,
+            "note": "both levels touched in the same 5-min bar (not counted, same as backtest)"
           }
         },
         "AUD/USD": {
@@ -4369,44 +4374,95 @@
           "why": "D-shape but opened outside the value area (no trade)",
           "from_day": "2026-12-29"
         }
+      },
+      "2026-12-31": {
+        "EUR/USD": {
+          "shape": "P",
+          "poc": 1.06264,
+          "vah": 1.06314,
+          "val": 1.06054,
+          "range": 0.003790000000000182,
+          "open": 1.05978,
+          "trade": false,
+          "why": "P-shape (no trade)",
+          "from_day": "2026-12-30"
+        },
+        "GBP/USD": {
+          "shape": "P",
+          "poc": 1.27303,
+          "vah": 1.27353,
+          "val": 1.2709300000000001,
+          "range": 0.004249999999999865,
+          "open": 1.27012,
+          "trade": false,
+          "why": "P-shape (no trade)",
+          "from_day": "2026-12-30"
+        },
+        "USD/JPY": {
+          "shape": "D",
+          "poc": 162.47045,
+          "vah": 162.56045,
+          "val": 162.24045,
+          "range": 0.7184799999999996,
+          "open": 162.40908,
+          "trade": true,
+          "sell_sl": 162.91969,
+          "buy_sl": 161.88121,
+          "from_day": "2026-12-30"
+        },
+        "AUD/USD": {
+          "shape": "b",
+          "poc": 0.6471199999999999,
+          "vah": 0.6494199999999999,
+          "val": 0.64682,
+          "range": 0.003810000000000091,
+          "open": 0.64709,
+          "trade": false,
+          "why": "b-shape (no trade)",
+          "from_day": "2026-12-30"
+        },
+        "NZD/USD": {
+          "shape": "D",
+          "poc": 0.5357299999999999,
+          "vah": 0.5370299999999999,
+          "val": 0.53503,
+          "range": 0.003390000000000004,
+          "open": 0.53465,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-30"
+        }
       }
     },
-    "done": [],
+    "done": [
+      {
+        "day": "2026-12-30",
+        "pair": "USD/JPY",
+        "result": "none",
+        "R": 0.0,
+        "note": "both levels touched in the same 5-min bar (not counted, same as backtest)"
+      }
+    ],
     "alerted": [
       "2026-12-30:fx",
       "2026-12-30:gold"
     ],
     "tried": {
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "EUR/USD": [
-        "2026-12-29T22:10:19Z"
+        "2026-12-30T22:10:22Z"
       ],
       "GBP/USD": [
-        "2026-12-29T22:10:19Z"
+        "2026-12-30T22:10:22Z"
       ],
       "USD/JPY": [
-        "2026-12-29T22:10:19Z"
+        "2026-12-30T22:10:22Z"
       ],
       "AUD/USD": [
-        "2026-12-29T22:10:19Z"
+        "2026-12-30T22:10:22Z"
       ],
       "NZD/USD": [
-        "2026-12-29T22:10:19Z"
-      ],
-      "USD/CAD": [
-        "2026-12-29T22:20:20Z"
-      ],
-      "USD/CHF": [
-        "2026-12-29T22:20:20Z"
-      ],
-      "EUR/GBP": [
-        "2026-12-29T22:20:20Z"
-      ],
-      "EUR/JPY": [
-        "2026-12-29T22:20:20Z"
-      ],
-      "XAU/USD": [
-        "2026-12-29T23:10:22Z"
+        "2026-12-30T22:10:22Z"
       ]
     },
     "summary": {
@@ -4414,7 +4470,7 @@
       "wins": 0,
       "total_R": 0,
       "since": "2026-12-30",
-      "updated": "2026-12-30T21:10:22Z"
+      "updated": "2026-12-30T22:10:22Z"
     }
   }
 }
