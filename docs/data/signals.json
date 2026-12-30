@@ -3913,69 +3913,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-30T14:10:21Z",
+  "updated": "2026-12-30T15:10:45Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.06134,
+      "price": 1.06119,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 33.4,
-      "adx": 38.4,
-      "atr_pips": 9.4,
+      "rsi": 40.4,
+      "adx": 37.8,
+      "atr_pips": 9.8,
       "high_48h": 1.06907,
       "low_48h": 1.05961
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27208,
+      "price": 1.27167,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 38.1,
-      "adx": 32.8,
-      "atr_pips": 13.1,
+      "rsi": 40.3,
+      "adx": 32.9,
+      "atr_pips": 13.2,
       "high_48h": 1.28064,
       "low_48h": 1.26986
     },
     {
       "pair": "USD/JPY",
-      "price": 162.45,
+      "price": 162.382,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 40.7,
-      "adx": 37.0,
-      "atr_pips": 12.2,
+      "rsi": 32.1,
+      "adx": 38.3,
+      "atr_pips": 13.0,
       "high_48h": 162.84,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3546.17,
+      "price": 3553.34,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 35.3,
-      "adx": 35.4,
-      "atr_pips": 118.9,
+      "rsi": 49.1,
+      "adx": 34.5,
+      "atr_pips": 125.4,
       "high_48h": 3623.32,
       "low_48h": 3521.39
     }
   ],
-  "snapshot_time": "2026-12-30T14:10:21Z",
+  "snapshot_time": "2026-12-30T15:10:45Z",
   "news_log": [
-    {
-      "time": "2026-12-09T14:45:00Z",
-      "currency": "CAD",
-      "title": "BOC Rate Statement"
-    },
-    {
-      "time": "2026-12-09T14:45:00Z",
-      "currency": "CAD",
-      "title": "Overnight Rate"
-    },
     {
       "time": "2026-12-09T15:30:00Z",
       "currency": "CAD",
@@ -4458,7 +4448,7 @@
       "wins": 0,
       "total_R": 0,
       "since": "2026-12-30",
-      "updated": "2026-12-30T14:10:21Z"
+      "updated": "2026-12-30T15:10:45Z"
     }
   }
 }
