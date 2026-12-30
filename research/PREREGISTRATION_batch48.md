@@ -45,3 +45,9 @@ C) Volume-profile shapes (video 1), 1-day profiles from 5-minute bars with tick 
   | >= 30 min: 3,526, -77.7R (t -2.02). ALL of the 2020-2026 profit comes from touches in the first 15 minutes after the
   17:00 New York rollover - the minutes when real broker spreads are much wider than the fixed spreads used here.
   So the "edge" is very likely a spread artifact and not tradable. Forward test kept running for the record only.
+- Real broker spreads (30 Dec): SpreadExport.mq5 (Strategy Tester, read-only) exported JustMarkets M1 bar spreads (the minute's
+  LOWEST spread, so best case) around server midnight = 6am MYT rollover, last ~4 months (research/data/broker_spreads/).
+  Best-case spread in pips, minutes 0-4 / 5-14 after 6am: EUR/USD~GBP/USD 2.9/1.1, USD/JPY 2.8/1.5, AUD/USD 5.2/1.7,
+  NZD/USD 3.9/1.2, USD/CAD 3.1/1.2, USD/CHF 3.0/1.2, EUR/GBP 4.7/2.8, EUR/JPY 11.2/6.0 (backtest assumed 0.6-1.2).
+  Re-scored D fade 2020-2026 with these costs at each trade's fill minute: +136.1R -> -11.4R (t -0.25).
+  CONCLUSION: the D-shape edge is a spread artifact; not tradable. Forward test kept for the record only.
