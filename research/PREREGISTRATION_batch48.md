@@ -57,3 +57,11 @@ C) Volume-profile shapes (video 1), 1-day profiles from 5-minute bars with tick 
   account (JustMarkets symbols carry a ".s" suffix on the user's account). The rollover-spread result is therefore from
   MetaQuotes-Demo. Rollover spread widening happens at every broker, but JustMarkets' exact sizes are NOT verified;
   re-run SpreadExport with the terminal logged in to JustMarkets to confirm.
+- JustMarkets real spreads (30 Dec): SpreadReadLive.mq5 (read-only script, no trading functions) on the user's
+  JustMarkets-Live6 account (".s" symbols) read real bid/ask TICKS for 42 trading days (research/data/broker_spreads_justmarkets/).
+  Tick history came back for EUR/USD, GBP/USD, USD/JPY only. Median AVERAGE spread in pips:
+    EUR/USD: 0.7 before 6am | 3.4 (min 0-4 after) | 2.1 (5-14) | 1.9 (15-59) | 0.6 normal hour
+    GBP/USD: 0.8 | 7.2 | 3.1 | 2.4 | 0.8      USD/JPY: 0.8 | 6.4 | 3.1 | 2.6 | 0.8
+  (normal-hour spreads match the backtest assumptions; rollover hour is 3-9x wider and stays ~2-3 pips for the first hour.)
+  D fade 2020-2026 on these 3 pairs: assumed spreads +1.8R (1,634 trades) -> JustMarkets spreads -70.9R;
+  start 6:15 with JustMarkets spreads -39.0R. CONFIRMED: not tradable on the user's account.
