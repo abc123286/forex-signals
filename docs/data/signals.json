@@ -3913,74 +3913,59 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-30T18:10:23Z",
+  "updated": "2026-12-30T19:10:20Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.06034,
+      "price": 1.0604,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 37.4,
-      "adx": 38.1,
-      "atr_pips": 10.8,
+      "rsi": 36.8,
+      "adx": 38.5,
+      "atr_pips": 10.4,
       "high_48h": 1.06907,
       "low_48h": 1.05954
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27069,
+      "price": 1.27092,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 40.1,
-      "adx": 31.1,
-      "atr_pips": 15.1,
+      "rsi": 39.2,
+      "adx": 30.9,
+      "atr_pips": 14.5,
       "high_48h": 1.28064,
       "low_48h": 1.26986
     },
     {
       "pair": "USD/JPY",
-      "price": 162.38,
+      "price": 162.337,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 42.2,
-      "adx": 40.0,
-      "atr_pips": 13.3,
+      "rsi": 40.0,
+      "adx": 40.4,
+      "atr_pips": 12.8,
       "high_48h": 162.84,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3519.39,
+      "price": 3529.92,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 32.9,
-      "adx": 34.0,
-      "atr_pips": 132.5,
+      "rsi": 38.7,
+      "adx": 33.9,
+      "atr_pips": 133.2,
       "high_48h": 3623.32,
       "low_48h": 3513.83
     }
   ],
-  "snapshot_time": "2026-12-30T18:10:23Z",
+  "snapshot_time": "2026-12-30T19:10:20Z",
   "news_log": [
-    {
-      "time": "2026-12-09T19:00:00Z",
-      "currency": "USD",
-      "title": "Federal Funds Rate"
-    },
-    {
-      "time": "2026-12-09T19:00:00Z",
-      "currency": "USD",
-      "title": "FOMC Economic Projections"
-    },
-    {
-      "time": "2026-12-09T19:00:00Z",
-      "currency": "USD",
-      "title": "FOMC Statement"
-    },
     {
       "time": "2026-12-09T19:30:00Z",
       "currency": "USD",
@@ -4443,7 +4428,7 @@
       "wins": 0,
       "total_R": 0,
       "since": "2026-12-30",
-      "updated": "2026-12-30T18:10:23Z"
+      "updated": "2026-12-30T19:10:20Z"
     }
   }
 }
