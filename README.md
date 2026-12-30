@@ -122,8 +122,9 @@ signal 3 Telegram group with the day's SELL-at-VAH / BUY-at-VAL levels, and scor
 Page: `docs/dshape.html`. The live version is price-only (Twelve Data has no forex volume); the exact volume version
 is scored from an MT5 5-minute export with `python research/dshape_mt5_score.py <folder>`. ~10 extra requests a day.
 A second **TEST** message says which level was touched first (cancel the other order): EUR/USD, GBP/USD, USD/JPY and gold
-are checked every 10 min from the main bot's hourly candles (free); the other 6 markets use Twelve Data 5-min bars every
-30 min, only on days they have a setup (~11 extra requests a day on average). Message only - scoring is unchanged.
+are checked every 10 min from the main bot's hourly candles (free); the other 6 markets use Yahoo Finance 5-min bars
+every 10 min (free, unofficial). If Yahoo fails, Twelve Data 5-min bars every 30 min are used instead, only on days
+they have a setup (~13 extra requests a day on average). Message only - scoring is unchanged.
 
 ## Good to know
 - **Not every 15 minutes exactly.** GitHub sometimes starts scheduled runs a few minutes late. That's fine for a 1-hour strategy.

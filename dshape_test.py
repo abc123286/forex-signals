@@ -249,11 +249,31 @@ def run_dshape(data, now, api_key, fetch=None, send=None, sleep=time.sleep):
 # When price first reaches one of today's two levels, send which side happened and remind to cancel the other order.
 #  - EUR/USD, GBP/USD, USD/JPY, XAU/USD: checked every run (10 min) from the main bot's own hourly candles (free).
 #    If both levels show inside the same check, one 5-min download decides which came first.
-#  - The other 6 markets: backup source = Twelve Data 5-min bars, at most every 30 min, only on days they have a setup.
-#    (A broker demo-account price feed may replace this later; see README.)
+#  - The other 6 markets: Yahoo Finance 5-min bars every run (free); if Yahoo fails, Twelve Data 5-min bars at most
+#    every 30 min. Only on days they have a setup.
 # Setups already touched before the morning message are skipped (the morning message already said so).
 WATCH_EVERY_MIN = 30
 WATCH_PER_RUN = 2
+# Yahoo Finance (free, unofficial, no key) checks the 6 markets the main bot does not download, every run (10 min).
+# If Yahoo fails, the Twelve Data 30-min check above is used instead. Message only - never used for scoring.
+YAHOO = {"AUD/USD": "AUDUSD=X", "NZD/USD": "NZDUSD=X", "USD/CAD": "CAD=X", "USD/CHF": "CHF=X",
+         "EUR/GBP": "EURGBP=X", "EUR/JPY": "EURJPY=X"}
+
+
+def yahoo_5m(pair):
+    r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{YAHOO[pair]}",
+                     params={"interval": "5m", "range": "2d"}, headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+    r.raise_for_status()
+    res = r.json()["chart"]["result"][0]; q = res["indicators"]["quote"][0]
+    out = []
+    for k, ts in enumerate(res.get("timestamp") or []):
+        if None in (q["open"][k], q["high"][k], q["low"][k], q["close"][k]):
+            continue
+        out.append({"time": datetime.fromtimestamp(ts, timezone.utc), "open": q["open"][k], "high": q["high"][k],
+                    "low": q["low"][k], "close": q["close"][k]})
+    if not out:
+        raise RuntimeError("no Yahoo prices")
+    return out
 
 
 def first_touch(bars, plan):
@@ -280,8 +300,8 @@ def touch_text(pair, side, plan, when):
             f"TEST ONLY - not financial advice.")
 
 
-def run_touch_watch(data, now, api_key, h1=None, fetch=None, send=None, sleep=time.sleep):
-    """Returns True if data changed. Never raises."""
+def run_touch_watch(data, now, api_key, h1=None, fetch=None, send=None, sleep=time.sleep, yahoo=None):
+    """yahoo: None = live Yahoo, False = off (tests), or a function(pair) returning 5-min bars"""
     try:
         fetch = fetch or fetch_5m
         st = data.get("dshape")
@@ -315,7 +335,27 @@ def run_touch_watch(data, now, api_key, h1=None, fetch=None, send=None, sleep=ti
                         when = b["time"] if b else when
                     except Exception as e:
                         print(f"[d-shape watch] {pair}: {e}"); continue
-            else:                                                     # backup: Twelve Data 5-min, every 30 min
+            else:
+                ybars = None
+                if pair in YAHOO and yahoo is not False:              # Yahoo every run (free); failure -> Twelve Data
+                    try:
+                        ybars = [b for b in (yahoo or yahoo_5m)(pair) if b["time"] >= start]
+                    except Exception as e:
+                        print(f"[d-shape watch] {pair}: Yahoo failed ({e}) - using Twelve Data backup")
+                if ybars is not None:
+                    side, b = first_touch(ybars, pl)
+                    when = b["time"] if b else None
+                    if side:
+                        pl["touch_source"] = "Yahoo"
+                    if not side:
+                        continue
+                    pl["touch"] = {"side": side, "time": S.iso(when), "seen": S.iso(now), "sent": bool(send)}
+                    if send:
+                        send(touch_text(pair, side, pl, when))
+                    print(f"[d-shape watch] {pair}: {side} touched first (Yahoo)")
+                    changed = True
+                    continue
+                # backup: Twelve Data 5-min, every 30 min
                 last = pl.get("watch_checked", "")
                 if last > S.iso(now - timedelta(minutes=WATCH_EVERY_MIN - 2)) or used >= WATCH_PER_RUN:
                     continue

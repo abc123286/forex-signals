@@ -1274,7 +1274,8 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
             changed = True
         if dshape_test.run_touch_watch(data, now, api_key, h1=h1_for_demo,
                                        fetch=None if fetch is fetch_candles else (lambda *a, **k: []),
-                                       send=send_signal3_telegram):
+                                       send=send_signal3_telegram,
+                                       yahoo=None if fetch is fetch_candles else False):
             changed = True
     except Exception as e:
         print(f"[d-shape] skipped: {e}")
