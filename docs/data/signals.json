@@ -3913,7 +3913,7 @@
       "previous": ""
     }
   ],
-  "updated": "2026-12-30T02:10:21Z",
+  "updated": "2026-12-30T03:00:29Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4324,7 +4324,11 @@
           "sell_sl": 162.92188499999997,
           "buy_sl": 162.54643499999997,
           "from_day": "2026-12-29",
-          "touched_before_alert": "VAH"
+          "touched_before_alert": "VAH",
+          "touch": {
+            "side": "before alert",
+            "sent": false
+          }
         },
         "AUD/USD": {
           "shape": "D",
@@ -4381,7 +4385,11 @@
           "sell_sl": 0.83656,
           "buy_sl": 0.8333599999999999,
           "from_day": "2026-12-29",
-          "touched_before_alert": "VAL"
+          "touched_before_alert": "VAL",
+          "touch": {
+            "side": "before alert",
+            "sent": false
+          }
         },
         "EUR/JPY": {
           "shape": "D",
@@ -4450,7 +4458,7 @@
       "wins": 0,
       "total_R": 0,
       "since": "2026-12-30",
-      "updated": "2026-12-30T02:10:21Z"
+      "updated": "2026-12-30T03:00:29Z"
     }
   }
 }
