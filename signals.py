@@ -1268,14 +1268,10 @@ def run(fetch=fetch_candles, now=None, news_fetch=fetch_news):
     except Exception as e:
         print(f"[signal 3] skipped: {e}")
     try:
-        import dshape_test                      # D-shape forward test (from 30 Dec 2026): TEST info alerts, signal 3 group
+        import dshape_test                      # D-shape forward test: RECORD ONLY since 30 Dec 2026 (no Telegram;
+        # confirmed not tradable with JustMarkets' real 6am spreads - research batch 48). Scored quietly on dshape.html.
         if dshape_test.run_dshape(data, now, api_key, fetch=None if fetch is fetch_candles else (lambda *a, **k: []),
-                                  send=send_signal3_telegram):
-            changed = True
-        if dshape_test.run_touch_watch(data, now, api_key, h1=h1_for_demo,
-                                       fetch=None if fetch is fetch_candles else (lambda *a, **k: []),
-                                       send=send_signal3_telegram,
-                                       yahoo=None if fetch is fetch_candles else False):
+                                  send=None):
             changed = True
     except Exception as e:
         print(f"[d-shape] skipped: {e}")

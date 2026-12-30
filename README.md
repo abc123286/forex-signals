@@ -114,7 +114,11 @@ After 1–2 minutes your dashboard is at: `https://YOUR-USERNAME.github.io/forex
 
 ---
 
-## D-shape forward test (from 30 Dec 2026)
+## D-shape forward test (from 30 Dec 2026) - RECORD ONLY
+
+**Telegram messages switched off 30 Dec 2026** (user's choice): JustMarkets' real rollover spreads turn the backtest's
++136R into a loss (research batch 48). It keeps scoring quietly on `docs/dshape.html`; the 'touched' checks are off.
+
 
 `dshape_test.py` forward-tests the "D-shape volume profile" rule from research batch 48 (it failed the backtest rule:
 2014-2019 −57R, 2020-2026 +135R). Each forex day (~6:10am MYT in winter) it sends a **TEST** info message to the
