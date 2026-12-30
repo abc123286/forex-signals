@@ -242,3 +242,99 @@ def run_dshape(data, now, api_key, fetch=None, send=None, sleep=time.sleep):
     except Exception as e:
         print(f"[d-shape] error (main bot not affected): {e}")
         return False
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# "TOUCHED" MESSAGE (added 30 Dec 2026, user request). Message only: scoring above is NOT affected.
+# When price first reaches one of today's two levels, send which side happened and remind to cancel the other order.
+#  - EUR/USD, GBP/USD, USD/JPY, XAU/USD: checked every run (10 min) from the main bot's own hourly candles (free).
+#    If both levels show inside the same check, one 5-min download decides which came first.
+#  - The other 6 markets: backup source = Twelve Data 5-min bars, at most every 30 min, only on days they have a setup.
+#    (A broker demo-account price feed may replace this later; see README.)
+# Setups already touched before the morning message are skipped (the morning message already said so).
+WATCH_EVERY_MIN = 30
+WATCH_PER_RUN = 2
+
+
+def first_touch(bars, plan):
+    """first 5-min bar touching VAH or VAL -> ("SELL"/"BUY", bar) ; ("BOTH", bar) if one bar touches both"""
+    for b in bars:
+        up, dn = b["high"] >= plan["vah"], b["low"] <= plan["val"]
+        if up and dn:
+            return "BOTH", b
+        if up or dn:
+            return ("SELL" if up else "BUY"), b
+    return None, None
+
+
+def touch_text(pair, side, plan, when):
+    if side == "BOTH":
+        return (f"🧪 <b>TEST · D-shape</b> {pair}: both levels were hit within the same 5 minutes "
+                f"(around {when.astimezone(MYT):%-I:%M%p} MYT) - not counted. Cancel both orders.")
+    e = plan["vah"] if side == "SELL" else plan["val"]
+    sl = plan["sell_sl"] if side == "SELL" else plan["buy_sl"]
+    other = "BUY" if side == "SELL" else "SELL"
+    return (f"🧪 <b>TEST · D-shape</b> {pair}: the {'🔴 SELL' if side == 'SELL' else '🟢 BUY'} level "
+            f"{fmt(pair, e)} was touched first (around {when.astimezone(MYT):%-I:%M%p} MYT).\n"
+            f"Cancel the {other} order. Target {fmt(pair, plan['poc'])} · stop {fmt(pair, sl)}. Closes at the day's end if neither.\n"
+            f"TEST ONLY - not financial advice.")
+
+
+def run_touch_watch(data, now, api_key, h1=None, fetch=None, send=None, sleep=time.sleep):
+    """Returns True if data changed. Never raises."""
+    try:
+        fetch = fetch or fetch_5m
+        st = data.get("dshape")
+        today = day_of(now)
+        if not st or today.weekday() >= 5:
+            return False
+        plans = st.get("days", {}).get(str(today), {})
+        start = day_start(today)
+        changed = False; used = 0
+        for pair in PAIRS:
+            pl = plans.get(pair)
+            if not pl or not pl.get("trade") or pl.get("touch"):
+                continue
+            if pl.get("touched_before_alert"):
+                pl["touch"] = {"side": "before alert", "sent": False}; changed = True
+                continue
+            side = when = None
+            if h1 and pair in h1:                                     # free: main bot's hourly candles (incl. forming)
+                hrs = [c for c in h1[pair] if c["time"] >= start]
+                for c in hrs:
+                    up, dn = c["high"] >= pl["vah"], c["low"] <= pl["val"]
+                    if up or dn:
+                        side, when = ("BOTH" if up and dn else "SELL" if up else "BUY"), c["time"]
+                        break
+                if side == "BOTH":                                    # rare: decide with one 5-min download
+                    if used >= WATCH_PER_RUN:
+                        continue
+                    sleep(10); used += 1
+                    try:
+                        side, b = first_touch([b for b in fetch(pair, api_key, 400) if b["time"] >= start], pl)
+                        when = b["time"] if b else when
+                    except Exception as e:
+                        print(f"[d-shape watch] {pair}: {e}"); continue
+            else:                                                     # backup: Twelve Data 5-min, every 30 min
+                last = pl.get("watch_checked", "")
+                if last > S.iso(now - timedelta(minutes=WATCH_EVERY_MIN - 2)) or used >= WATCH_PER_RUN:
+                    continue
+                pl["watch_checked"] = S.iso(now); changed = True
+                sleep(10); used += 1
+                try:
+                    bars = [b for b in fetch(pair, api_key, 400) if b["time"] >= start
+                            and b["time"] + timedelta(minutes=5) <= now]
+                except Exception as e:
+                    print(f"[d-shape watch] {pair}: {e}"); continue
+                side, b = first_touch(bars, pl)
+                when = b["time"] if b else None
+            if side:
+                pl["touch"] = {"side": side, "time": S.iso(when), "seen": S.iso(now), "sent": bool(send)}
+                if send:
+                    send(touch_text(pair, side, pl, when))
+                print(f"[d-shape watch] {pair}: {side} touched first")
+                changed = True
+        return changed
+    except Exception as e:
+        print(f"[d-shape watch] error (main bot not affected): {e}")
+        return False
