@@ -3904,47 +3904,47 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-30T22:20:18Z",
+  "updated": "2026-12-30T23:10:22Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.06005,
+      "price": 1.05974,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 34.9,
-      "adx": 37.2,
-      "atr_pips": 9.8,
+      "rsi": 35.3,
+      "adx": 36.3,
+      "atr_pips": 9.5,
       "high_48h": 1.06907,
       "low_48h": 1.05954
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27089,
+      "price": 1.27015,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 37.5,
-      "adx": 31.6,
-      "atr_pips": 13.4,
+      "rsi": 40.5,
+      "adx": 30.7,
+      "atr_pips": 13.3,
       "high_48h": 1.28064,
       "low_48h": 1.26973
     },
     {
       "pair": "USD/JPY",
-      "price": 162.397,
+      "price": 162.41,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 44.0,
-      "adx": 42.8,
-      "atr_pips": 12.6,
+      "rsi": 44.1,
+      "adx": 43.5,
+      "atr_pips": 12.4,
       "high_48h": 162.84,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3526.12,
+      "price": 3523.66,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
@@ -3955,7 +3955,7 @@
       "low_48h": 3513.83
     }
   ],
-  "snapshot_time": "2026-12-30T22:10:22Z",
+  "snapshot_time": "2026-12-30T23:10:22Z",
   "news_log": [
     {
       "time": "2026-12-10T08:30:00Z",
@@ -4486,6 +4486,17 @@
           "trade": false,
           "why": "P-shape (no trade)",
           "from_day": "2026-12-30"
+        },
+        "XAU/USD": {
+          "shape": "D",
+          "poc": 3543.07691,
+          "vah": 3568.82691,
+          "val": 3530.32691,
+          "range": 58.11193999999978,
+          "open": 3526.30276,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-30"
         }
       }
     },
@@ -4511,7 +4522,8 @@
     "alerted": [
       "2026-12-30:fx",
       "2026-12-30:gold",
-      "2026-12-31:fx"
+      "2026-12-31:fx",
+      "2026-12-31:gold"
     ],
     "tried": {
       "day": "2026-12-31",
@@ -4541,6 +4553,9 @@
       ],
       "EUR/JPY": [
         "2026-12-30T22:20:18Z"
+      ],
+      "XAU/USD": [
+        "2026-12-30T23:10:22Z"
       ]
     },
     "summary": {
@@ -4548,7 +4563,7 @@
       "wins": 0,
       "total_R": 0.0,
       "since": "2026-12-30",
-      "updated": "2026-12-30T22:20:18Z"
+      "updated": "2026-12-30T23:10:22Z"
     }
   }
 }
