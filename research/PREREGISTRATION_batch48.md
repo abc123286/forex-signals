@@ -40,3 +40,8 @@ C) Volume-profile shapes (video 1), 1-day profiles from 5-minute bars with tick 
   7/10). D fails the both-periods rule: losing 2014-2018 and 2020, winning 2021-2026; gold -15R. Noted only, not adopted.
 - Follow-up (29 Dec, user question): D trades last a median 4 h (wins ~2.5 h, losses ~7.5 h) - day trading, not scalping.
   Price-only "time at price" profile (live Twelve Data forex has no volume): 2014-19 -33R, 2020-26 +81R (t 1.95) - weaker.
+- Follow-up (30 Dec, user question "start at 6:15 instead?"), D fade, volume version, 2020-2026:
+  all trades: 5,348, +136.1R (t 2.95, 71% wins) | only trades first touched >= 15 min after the day opens: 3,710, -68.4R (t -1.73)
+  | >= 30 min: 3,526, -77.7R (t -2.02). ALL of the 2020-2026 profit comes from touches in the first 15 minutes after the
+  17:00 New York rollover - the minutes when real broker spreads are much wider than the fixed spreads used here.
+  So the "edge" is very likely a spread artifact and not tradable. Forward test kept running for the record only.
