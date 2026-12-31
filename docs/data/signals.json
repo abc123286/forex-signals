@@ -3904,7 +3904,7 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-31T22:20:18Z",
+  "updated": "2026-12-31T23:10:18Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -3955,7 +3955,7 @@
       "low_48h": 3509.26
     }
   ],
-  "snapshot_time": "2026-12-31T22:10:17Z",
+  "snapshot_time": "2026-12-31T23:10:18Z",
   "news_log": [
     {
       "time": "2026-12-11T07:00:00Z",
@@ -4591,6 +4591,17 @@
           "trade": false,
           "why": "D-shape but opened outside the value area (no trade)",
           "from_day": "2026-12-31"
+        },
+        "XAU/USD": {
+          "shape": "P",
+          "poc": 3576.01446,
+          "vah": 3582.26446,
+          "val": 3552.76446,
+          "range": 84.36761999999999,
+          "open": 3576.85334,
+          "trade": false,
+          "why": "P-shape (no trade)",
+          "from_day": "2026-12-31"
         }
       }
     },
@@ -4648,7 +4659,8 @@
       "2026-12-30:gold",
       "2026-12-31:fx",
       "2026-12-31:gold",
-      "2027-01-01:fx"
+      "2027-01-01:fx",
+      "2027-01-01:gold"
     ],
     "tried": {
       "day": "2027-01-01",
@@ -4678,6 +4690,9 @@
       ],
       "EUR/JPY": [
         "2026-12-31T22:20:18Z"
+      ],
+      "XAU/USD": [
+        "2026-12-31T23:10:18Z"
       ]
     },
     "summary": {
@@ -4685,7 +4700,7 @@
       "wins": 3,
       "total_R": 1.28,
       "since": "2026-12-30",
-      "updated": "2026-12-31T22:20:18Z"
+      "updated": "2026-12-31T23:10:18Z"
     }
   }
 }
