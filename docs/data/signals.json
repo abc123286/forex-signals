@@ -3904,58 +3904,58 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-31T04:10:39Z",
+  "updated": "2026-12-31T05:10:22Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.05941,
+      "price": 1.05944,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 36.7,
-      "adx": 34.1,
-      "atr_pips": 9.5,
+      "rsi": 39.3,
+      "adx": 34.0,
+      "atr_pips": 9.1,
       "high_48h": 1.06907,
       "low_48h": 1.05857
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27001,
+      "price": 1.26975,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 39.0,
+      "rsi": 41.2,
       "adx": 29.7,
-      "atr_pips": 12.4,
+      "atr_pips": 12.1,
       "high_48h": 1.28064,
       "low_48h": 1.26875
     },
     {
       "pair": "USD/JPY",
-      "price": 162.351,
+      "price": 162.409,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 42.5,
-      "adx": 45.8,
-      "atr_pips": 12.0,
+      "rsi": 46.5,
+      "adx": 45.9,
+      "atr_pips": 11.7,
       "high_48h": 162.84,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3575.8,
+      "price": 3574.19,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 61.0,
-      "adx": 28.3,
-      "atr_pips": 162.0,
+      "rsi": 64.2,
+      "adx": 29.3,
+      "atr_pips": 160.4,
       "high_48h": 3623.32,
       "low_48h": 3509.26
     }
   ],
-  "snapshot_time": "2026-12-31T04:10:39Z",
+  "snapshot_time": "2026-12-31T05:10:22Z",
   "news_log": [
     {
       "time": "2026-12-10T08:30:00Z",
@@ -4563,7 +4563,7 @@
       "wins": 0,
       "total_R": 0.0,
       "since": "2026-12-30",
-      "updated": "2026-12-31T04:10:39Z"
+      "updated": "2026-12-31T05:10:22Z"
     }
   }
 }
