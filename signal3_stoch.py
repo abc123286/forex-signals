@@ -11,8 +11,8 @@ the best near miss of a 90-idea search; it did not pass the strict bar). User ch
   Pairs alerted: EUR/USD GBP/USD USD/JPY AUD/USD NZD/USD USD/CAD USD/CHF EUR/GBP EUR/JPY.
   Gold (XAU/USD) is recorded only (stop ~ $35 at 0.01 lot - too large for the user's account), like signal 2.
 Checked once a day, 21:10-21:55 UTC on weekdays. Pairs the main bot downloads are reused; the other 6 cost
-1 request each per day. TP/SL on EUR/USD, GBP/USD, USD/JPY (and gold) are checked every run from the hourly candles
-(result within ~10 min); the other pairs and the 20-day limit are confirmed once a day.
+1 request each per day. TP/SL on EUR/USD, GBP/USD, USD/JPY (and gold) are checked every run from the hourly candles; the other 6 pairs every
+run from free Yahoo Finance 5-min candles (31 Dec 2026) - results within ~10 min. The 20-day limit is confirmed once a day.
 Never raises: errors are printed and the main bot goes on.
 """
 from datetime import datetime, timedelta, timezone
@@ -166,13 +166,34 @@ def follow_intraday(st, h1_by_pair, send):
     return changed
 
 
+def follow_yahoo(st, h1_by_pair, send, yahoo=None):
+    """Every run (added 31 Dec 2026): open trades on the 6 pairs the main bot does not download are checked against
+    free Yahoo Finance 5-min candles (no Twelve Data requests), so their TP/SL messages also arrive within ~10 min.
+    A Yahoo failure is skipped quietly - the once-a-day check still catches it."""
+    try:
+        import dshape_test as D
+        yahoo = yahoo or D.yahoo_5m
+        bars = {}
+        for pair in st.get("open", {}):
+            if h1_by_pair.get(pair) or pair not in D.YAHOO:
+                continue
+            try:
+                bars[pair] = yahoo(pair)
+            except Exception as e:
+                print(f"[signal 3] {pair}: Yahoo check skipped ({e})")
+        return follow_intraday(st, bars, send) if bars else False
+    except Exception as e:
+        print(f"[signal 3] Yahoo check error: {e}")
+        return False
+
+
 def get_h1(pair, h1_by_pair, fetch, api_key):
     if h1_by_pair.get(pair) and len(h1_by_pair[pair]) >= 900:
         return [c for c in h1_by_pair[pair] if not c.get("forming")]
     return fetch(pair, api_key, 2000)
 
 
-def run_signal3(data, h1_by_pair, now, fetch, api_key, send=None):
+def run_signal3(data, h1_by_pair, now, fetch, api_key, send=None, yahoo=None):
     """Returns True if data changed."""
     try:
         st = data.setdefault("signal3", {"open": {}, "done": [], "checked": {}})
@@ -187,6 +208,7 @@ def run_signal3(data, h1_by_pair, now, fetch, api_key, send=None):
                     print(f"[signal 3] {pair}: voided (signal day was a market holiday)")
             st["holiday_fix_v1"] = S.iso(now)
         moved = follow_intraday(st, h1_by_pair, send)
+        moved = follow_yahoo(st, h1_by_pair, send, yahoo) or moved
         if now.weekday() >= 5 or not (now.hour == 21 and 10 <= now.minute <= 55):
             return moved
         day_key = int((now.timestamp() + 3 * 3600) // 86400)          # the new day that just started
@@ -238,7 +260,7 @@ def run_signal3(data, h1_by_pair, now, fetch, api_key, send=None):
                      f"TP: {fmt(pair, tp)} ({tp_pips:.0f} pips ≈ ${tp_pips * pv:.2f} at 0.01 lot)\n"
                      f"Why: daily Stochastic turned {'up from below 20' if sig == 1 else 'down from above 80'}.\n"
                      f"Hold up to 20 trading days. Please set the SL and TP in MT5 when you enter - "
-                     f"I confirm results once a day (about 5am MYT)." + FOOT)
+                     f"I send the TP/SL result within about 10 minutes." + FOOT)
         del st["done"][:-3000]
         return changed
     except Exception as e:
