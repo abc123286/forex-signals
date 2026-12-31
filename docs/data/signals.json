@@ -3904,7 +3904,7 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-31T22:10:17Z",
+  "updated": "2026-12-31T22:20:18Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
@@ -4427,7 +4427,15 @@
           "trade": true,
           "sell_sl": 1.4457300000000002,
           "buy_sl": 1.4384300000000003,
-          "from_day": "2026-12-30"
+          "from_day": "2026-12-30",
+          "score": {
+            "side": "BUY",
+            "entry": 1.4408800000000002,
+            "filled": "2026-12-31T07:00:00Z",
+            "result": "TP",
+            "R": 0.327,
+            "exit": 1.44178
+          }
         },
         "USD/CHF": {
           "shape": "D",
@@ -4451,7 +4459,15 @@
           "sell_sl": 0.836085,
           "buy_sl": 0.833075,
           "from_day": "2026-12-30",
-          "touched_before_alert": "VAL"
+          "touched_before_alert": "VAL",
+          "score": {
+            "side": "BUY",
+            "entry": 0.83428,
+            "filled": "2026-12-30T22:00:00Z",
+            "result": "TP",
+            "R": 0.332,
+            "exit": 0.83478
+          }
         },
         "EUR/JPY": {
           "shape": "P",
@@ -4531,6 +4547,50 @@
           "trade": false,
           "why": "P-shape (no trade)",
           "from_day": "2026-12-31"
+        },
+        "USD/CAD": {
+          "shape": "D",
+          "poc": 1.44262,
+          "vah": 1.44392,
+          "val": 1.44132,
+          "range": 0.00662000000000007,
+          "open": 1.44695,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-31"
+        },
+        "USD/CHF": {
+          "shape": "D",
+          "poc": 0.87007,
+          "vah": 0.87237,
+          "val": 0.8683700000000001,
+          "range": 0.006989999999999941,
+          "open": 0.87461,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-31"
+        },
+        "EUR/GBP": {
+          "shape": "P",
+          "poc": 0.83443,
+          "vah": 0.83473,
+          "val": 0.83253,
+          "range": 0.003489999999999993,
+          "open": 0.83215,
+          "trade": false,
+          "why": "P-shape (no trade)",
+          "from_day": "2026-12-31"
+        },
+        "EUR/JPY": {
+          "shape": "D",
+          "poc": 172.05913,
+          "vah": 172.20913,
+          "val": 171.86913,
+          "range": 0.9278500000000065,
+          "open": 171.80772,
+          "trade": false,
+          "why": "D-shape but opened outside the value area (no trade)",
+          "from_day": "2026-12-31"
         }
       }
     },
@@ -4561,13 +4621,34 @@
         "result": "TP",
         "R": 0.618,
         "exit": 162.47045
+      },
+      {
+        "day": "2026-12-31",
+        "pair": "USD/CAD",
+        "side": "BUY",
+        "entry": 1.4408800000000002,
+        "filled": "2026-12-31T07:00:00Z",
+        "result": "TP",
+        "R": 0.327,
+        "exit": 1.44178
+      },
+      {
+        "day": "2026-12-31",
+        "pair": "EUR/GBP",
+        "side": "BUY",
+        "entry": 0.83428,
+        "filled": "2026-12-30T22:00:00Z",
+        "result": "TP",
+        "R": 0.332,
+        "exit": 0.83478
       }
     ],
     "alerted": [
       "2026-12-30:fx",
       "2026-12-30:gold",
       "2026-12-31:fx",
-      "2026-12-31:gold"
+      "2026-12-31:gold",
+      "2027-01-01:fx"
     ],
     "tried": {
       "day": "2027-01-01",
@@ -4585,14 +4666,26 @@
       ],
       "NZD/USD": [
         "2026-12-31T22:10:17Z"
+      ],
+      "USD/CAD": [
+        "2026-12-31T22:20:18Z"
+      ],
+      "USD/CHF": [
+        "2026-12-31T22:20:18Z"
+      ],
+      "EUR/GBP": [
+        "2026-12-31T22:20:18Z"
+      ],
+      "EUR/JPY": [
+        "2026-12-31T22:20:18Z"
       ]
     },
     "summary": {
-      "trades": 2,
-      "wins": 1,
-      "total_R": 0.62,
+      "trades": 4,
+      "wins": 3,
+      "total_R": 1.28,
       "since": "2026-12-30",
-      "updated": "2026-12-31T22:10:17Z"
+      "updated": "2026-12-31T22:20:18Z"
     }
   }
 }
