@@ -3904,58 +3904,58 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-31T20:10:17Z",
+  "updated": "2026-12-31T21:10:19Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.05411,
+      "price": 1.05391,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 26.8,
-      "adx": 39.7,
-      "atr_pips": 13.1,
+      "rsi": 24.9,
+      "adx": 40.9,
+      "atr_pips": 12.7,
       "high_48h": 1.06333,
-      "low_48h": 1.05414
+      "low_48h": 1.05386
     },
     {
       "pair": "GBP/USD",
-      "price": 1.26716,
+      "price": 1.2668,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 36.5,
-      "adx": 33.1,
-      "atr_pips": 16.5,
+      "rsi": 34.0,
+      "adx": 34.3,
+      "atr_pips": 15.9,
       "high_48h": 1.27398,
       "low_48h": 1.26613
     },
     {
       "pair": "USD/JPY",
-      "price": 162.955,
+      "price": 162.975,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 75.7,
-      "adx": 33.8,
-      "atr_pips": 10.3,
-      "high_48h": 162.951,
+      "rsi": 76.8,
+      "adx": 34.7,
+      "atr_pips": 10.0,
+      "high_48h": 162.992,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3576.15,
+      "price": 3572.12,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 58.6,
-      "adx": 32.9,
-      "atr_pips": 152.8,
+      "rsi": 55.2,
+      "adx": 33.1,
+      "atr_pips": 148.6,
       "high_48h": 3593.63,
       "low_48h": 3509.26
     }
   ],
-  "snapshot_time": "2026-12-31T20:10:17Z",
+  "snapshot_time": "2026-12-31T21:10:19Z",
   "news_log": [
     {
       "time": "2026-12-11T07:00:00Z",
@@ -4199,16 +4199,16 @@
       }
     ],
     "checked": {
-      "EUR/USD": 20818,
-      "GBP/USD": 20818,
-      "USD/JPY": 20818,
-      "AUD/USD": 20818,
-      "NZD/USD": 20818,
-      "USD/CAD": 20818,
-      "USD/CHF": 20818,
-      "EUR/GBP": 20818,
-      "EUR/JPY": 20818,
-      "XAU/USD": 20818
+      "EUR/USD": 20819,
+      "GBP/USD": 20819,
+      "USD/JPY": 20819,
+      "AUD/USD": 20819,
+      "NZD/USD": 20819,
+      "USD/CAD": 20819,
+      "USD/CHF": 20819,
+      "EUR/GBP": 20819,
+      "EUR/JPY": 20819,
+      "XAU/USD": 20819
     },
     "holiday_fix_v1": "2026-12-27T02:50:21Z"
   },
@@ -4532,7 +4532,7 @@
       "wins": 0,
       "total_R": 0.0,
       "since": "2026-12-30",
-      "updated": "2026-12-31T20:10:17Z"
+      "updated": "2026-12-31T21:10:19Z"
     }
   }
 }
