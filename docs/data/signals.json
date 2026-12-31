@@ -3904,58 +3904,58 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-31T16:10:21Z",
+  "updated": "2026-12-31T17:10:17Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.057,
+      "price": 1.0552,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 35.0,
-      "adx": 34.9,
-      "atr_pips": 13.7,
-      "high_48h": 1.06621,
-      "low_48h": 1.0556
+      "rsi": 30.1,
+      "adx": 35.9,
+      "atr_pips": 14.2,
+      "high_48h": 1.06405,
+      "low_48h": 1.0551
     },
     {
       "pair": "GBP/USD",
-      "price": 1.26971,
+      "price": 1.26861,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 46.0,
-      "adx": 28.5,
-      "atr_pips": 17.0,
-      "high_48h": 1.27773,
+      "rsi": 41.4,
+      "adx": 29.5,
+      "atr_pips": 17.6,
+      "high_48h": 1.27442,
       "low_48h": 1.26613
     },
     {
       "pair": "USD/JPY",
-      "price": 162.793,
+      "price": 162.898,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 72.1,
-      "adx": 31.8,
-      "atr_pips": 10.3,
-      "high_48h": 162.807,
+      "rsi": 75.0,
+      "adx": 32.3,
+      "atr_pips": 10.7,
+      "high_48h": 162.9,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3568.73,
+      "price": 3580.49,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 57.4,
-      "adx": 30.3,
-      "atr_pips": 164.2,
+      "rsi": 60.0,
+      "adx": 30.8,
+      "atr_pips": 163.3,
       "high_48h": 3593.63,
       "low_48h": 3509.26
     }
   ],
-  "snapshot_time": "2026-12-31T16:10:21Z",
+  "snapshot_time": "2026-12-31T17:10:17Z",
   "news_log": [
     {
       "time": "2026-12-11T07:00:00Z",
@@ -4532,7 +4532,7 @@
       "wins": 0,
       "total_R": 0.0,
       "since": "2026-12-30",
-      "updated": "2026-12-31T16:10:21Z"
+      "updated": "2026-12-31T17:10:17Z"
     }
   }
 }
