@@ -3904,58 +3904,58 @@
     "USD/JPY|2026-12-24T04:35:00Z|BOJ Gov Ueda Speaks"
   ],
   "news": [],
-  "updated": "2026-12-31T14:10:24Z",
+  "updated": "2026-12-31T15:10:19Z",
   "snapshot": [
     {
       "pair": "EUR/USD",
-      "price": 1.05828,
+      "price": 1.05835,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 38.8,
-      "adx": 34.1,
-      "atr_pips": 12.5,
-      "high_48h": 1.06835,
+      "rsi": 36.8,
+      "adx": 34.5,
+      "atr_pips": 13.2,
+      "high_48h": 1.06776,
       "low_48h": 1.0556
     },
     {
       "pair": "GBP/USD",
-      "price": 1.27051,
+      "price": 1.27069,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 46.8,
-      "adx": 27.4,
-      "atr_pips": 16.2,
-      "high_48h": 1.27998,
+      "rsi": 46.0,
+      "adx": 27.7,
+      "atr_pips": 16.5,
+      "high_48h": 1.27985,
       "low_48h": 1.26613
     },
     {
       "pair": "USD/JPY",
-      "price": 162.7,
+      "price": 162.756,
       "trend_1h": "up",
       "trend_4h": "up",
       "trend_daily": "up",
-      "rsi": 67.5,
-      "adx": 32.5,
-      "atr_pips": 10.1,
-      "high_48h": 162.799,
+      "rsi": 72.6,
+      "adx": 32.1,
+      "atr_pips": 10.5,
+      "high_48h": 162.807,
       "low_48h": 162.08
     },
     {
       "pair": "XAU/USD",
-      "price": 3574.12,
+      "price": 3590.83,
       "trend_1h": "down",
       "trend_4h": "down",
       "trend_daily": "down",
-      "rsi": 57.5,
-      "adx": 27.9,
-      "atr_pips": 154.9,
+      "rsi": 58.6,
+      "adx": 29.1,
+      "atr_pips": 159.5,
       "high_48h": 3599.32,
       "low_48h": 3509.26
     }
   ],
-  "snapshot_time": "2026-12-31T14:10:24Z",
+  "snapshot_time": "2026-12-31T15:10:19Z",
   "news_log": [
     {
       "time": "2026-12-11T07:00:00Z",
@@ -4532,7 +4532,7 @@
       "wins": 0,
       "total_R": 0.0,
       "since": "2026-12-30",
-      "updated": "2026-12-31T14:10:24Z"
+      "updated": "2026-12-31T15:10:19Z"
     }
   }
 }
