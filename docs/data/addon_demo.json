@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:15:48Z",
+ "generated": "2027-01-02T11:44:47Z",
  "live_start": "2026-12-14T00:00:00Z",
  "backtest": {
   "trades": 382,
@@ -227,6 +227,11 @@
    "time": "2026-12-24T04:35:00Z",
    "currency": "JPY",
    "title": "BOJ Gov Ueda Speaks"
+  },
+  {
+   "time": "2026-12-30T19:00:00Z",
+   "currency": "USD",
+   "title": "FOMC Meeting Minutes"
   }
  ]
 }

@@ -1,0 +1,343 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02T11:42:48Z",
+ "library": {
+  "EUR/USD": "42728 candles 2020-01-30 -> 2026-12-31 21:00:00+00:00 (+8 new)",
+  "GBP/USD": "42757 candles 2020-01-30 -> 2026-12-31 21:00:00+00:00 (+-7 new)",
+  "USD/JPY": "42727 candles 2020-01-29 -> 2026-12-31 21:00:00+00:00 (+12 new)",
+  "XAU/USD": "40819 candles 2020-01-24 -> 2026-12-31 21:00:00+00:00 (+23 new)",
+  "AUD/USD": "42727 candles 2020-01-29 -> 2026-12-31 21:00:00+00:00 (+-5 new)",
+  "NZD/USD": "42740 candles 2020-01-29 -> 2026-12-31 21:00:00+00:00 (+-10 new)",
+  "USD/CAD": "42737 candles 2020-01-29 -> 2026-12-31 21:00:00+00:00 (+-15 new)",
+  "USD/CHF": "42739 candles 2020-01-29 -> 2026-12-31 21:00:00+00:00 (+7 new)",
+  "EUR/JPY": "37882 candles 2020-11-10 -> 2026-12-31 21:00:00+00:00 (+-10 new)",
+  "GBP/JPY": "23124 candles 2023-03-31 -> 2026-12-31 21:00:00+00:00 (+29 new)",
+  "EUR/GBP": "42748 candles 2020-01-30 -> 2026-12-31 21:00:00+00:00 (+-16 new)"
+ },
+ "forex_signals_main": {
+  "generated": "2027-01-02T09:18:56Z",
+  "period": "2023-07-24 -> 2026-12-31",
+  "levels": {
+   "low": {
+    "trades": 154,
+    "win_%": 50.0,
+    "total_R": 0.0
+   },
+   "moderate": {
+    "trades": 366,
+    "win_%": 38.6,
+    "total_R": -11.89
+   },
+   "high": {
+    "trades": 749,
+    "win_%": 33.2,
+    "total_R": -2.0
+   },
+   "focused": {
+    "trades": 90,
+    "win_%": 41.6,
+    "total_R": 4.11
+   }
+  }
+ },
+ "forex_signals_2_order_block": {
+  "its_pairs": {
+   "fair": {
+    "all": {
+     "trades": 452,
+     "win_%": 38.1,
+     "total_R": 42.6,
+     "avg_R": 0.094
+    },
+    "period": "2020-01-31 -> 2026-12-10",
+    "last_52_weeks": {
+     "trades": 53,
+     "win_%": 54.7,
+     "total_R": 31.5,
+     "avg_R": 0.594
+    },
+    "last_13_weeks": {
+     "trades": 11,
+     "win_%": 63.6,
+     "total_R": 8.6,
+     "avg_R": 0.783
+    },
+    "beats_random_%": 92.8,
+    "pairs_positive": "2/3",
+    "per_pair": {
+     "EUR/USD": -8.6,
+     "GBP/USD": 24.6,
+     "USD/JPY": 26.7
+    }
+   },
+   "cautious": {
+    "all": {
+     "trades": 452,
+     "win_%": 36.3,
+     "total_R": 18.6,
+     "avg_R": 0.041
+    },
+    "period": "2020-01-31 -> 2026-12-10",
+    "last_52_weeks": {
+     "trades": 53,
+     "win_%": 52.8,
+     "total_R": 28.5,
+     "avg_R": 0.538
+    },
+    "last_13_weeks": {
+     "trades": 11,
+     "win_%": 63.6,
+     "total_R": 8.6,
+     "avg_R": 0.783
+    },
+    "beats_random_%": 100.0,
+    "pairs_positive": "2/3",
+    "per_pair": {
+     "EUR/USD": -14.6,
+     "GBP/USD": 18.6,
+     "USD/JPY": 14.7
+    }
+   }
+  },
+  "other_pairs_check": {
+   "fair": {
+    "all": {
+     "trades": 780,
+     "win_%": 33.8,
+     "total_R": -30.3,
+     "avg_R": -0.039
+    },
+    "period": "2020-01-31 -> 2026-12-17",
+    "last_52_weeks": {
+     "trades": 112,
+     "win_%": 45.5,
+     "total_R": 29.8,
+     "avg_R": 0.266
+    },
+    "last_13_weeks": {
+     "trades": 22,
+     "win_%": 40.9,
+     "total_R": 3.2,
+     "avg_R": 0.147
+    },
+    "beats_random_%": 25.1,
+    "pairs_positive": "2/7",
+    "per_pair": {
+     "AUD/USD": -13.4,
+     "NZD/USD": -5.5,
+     "USD/CAD": -4.0,
+     "USD/CHF": -4.2,
+     "EUR/JPY": 5.7,
+     "GBP/JPY": 1.0,
+     "EUR/GBP": -9.9
+    }
+   },
+   "cautious": {
+    "all": {
+     "trades": 780,
+     "win_%": 32.7,
+     "total_R": -57.3,
+     "avg_R": -0.073
+    },
+    "period": "2020-01-31 -> 2026-12-17",
+    "last_52_weeks": {
+     "trades": 112,
+     "win_%": 42.0,
+     "total_R": 17.8,
+     "avg_R": 0.159
+    },
+    "last_13_weeks": {
+     "trades": 22,
+     "win_%": 40.9,
+     "total_R": 3.2,
+     "avg_R": 0.147
+    },
+    "beats_random_%": 83.3,
+    "pairs_positive": "1/7",
+    "per_pair": {
+     "AUD/USD": -16.4,
+     "NZD/USD": -11.5,
+     "USD/CAD": -7.0,
+     "USD/CHF": -10.2,
+     "EUR/JPY": 2.7,
+     "GBP/JPY": -2.0,
+     "EUR/GBP": -12.9
+    }
+   }
+  },
+  "live_demo": {
+   "started": "2026-12-04T12:00:00Z",
+   "stats": {
+    "closed": 1,
+    "wins": 1,
+    "win_rate": 100.0,
+    "total_r": 1.98,
+    "avg_r": 1.98,
+    "pending": 2,
+    "open": 0
+   },
+   "news_check": {
+    "near_news": {
+     "closed": 0,
+     "win_rate": null,
+     "total_r": 0
+    },
+    "away_from_news": {
+     "closed": 1,
+     "win_rate": 100.0,
+     "total_r": 1.98
+    }
+   }
+  }
+ },
+ "forex_signals_3_fair_value_gap": {
+  "its_pairs": {
+   "fair": {
+    "all": {
+     "trades": 1827,
+     "win_%": 37.2,
+     "total_R": 69.3,
+     "avg_R": 0.038
+    },
+    "period": "2020-02-03 -> 2026-12-28",
+    "last_52_weeks": {
+     "trades": 246,
+     "win_%": 39.4,
+     "total_R": 31.6,
+     "avg_R": 0.129
+    },
+    "last_13_weeks": {
+     "trades": 62,
+     "win_%": 30.6,
+     "total_R": -8.3,
+     "avg_R": -0.133
+    },
+    "beats_random_%": 98.0,
+    "pairs_positive": "4/4",
+    "per_pair": {
+     "GBP/USD": 11.0,
+     "USD/CAD": 4.0,
+     "NZD/USD": 39.7,
+     "EUR/GBP": 14.6
+    }
+   },
+   "cautious": {
+    "all": {
+     "trades": 1828,
+     "win_%": 37.1,
+     "total_R": 65.3,
+     "avg_R": 0.036
+    },
+    "period": "2020-02-03 -> 2026-12-28",
+    "last_52_weeks": {
+     "trades": 247,
+     "win_%": 38.9,
+     "total_R": 27.6,
+     "avg_R": 0.112
+    },
+    "last_13_weeks": {
+     "trades": 62,
+     "win_%": 30.6,
+     "total_R": -8.3,
+     "avg_R": -0.133
+    },
+    "beats_random_%": 99.8,
+    "pairs_positive": "4/4",
+    "per_pair": {
+     "GBP/USD": 11.0,
+     "USD/CAD": 3.0,
+     "NZD/USD": 36.7,
+     "EUR/GBP": 14.6
+    }
+   }
+  },
+  "other_pairs_check": {
+   "fair": {
+    "all": {
+     "trades": 2606,
+     "win_%": 35.8,
+     "total_R": 27.1,
+     "avg_R": 0.01
+    },
+    "period": "2020-01-31 -> 2026-12-31",
+    "last_52_weeks": {
+     "trades": 395,
+     "win_%": 32.7,
+     "total_R": -31.3,
+     "avg_R": -0.079
+    },
+    "last_13_weeks": {
+     "trades": 98,
+     "win_%": 31.6,
+     "total_R": -8.8,
+     "avg_R": -0.089
+    },
+    "beats_random_%": 88.7,
+    "pairs_positive": "5/6",
+    "per_pair": {
+     "EUR/USD": 5.0,
+     "USD/JPY": 1.3,
+     "AUD/USD": -4.2,
+     "USD/CHF": 4.7,
+     "EUR/JPY": 4.2,
+     "GBP/JPY": 16.1
+    }
+   },
+   "cautious": {
+    "all": {
+     "trades": 2607,
+     "win_%": 35.3,
+     "total_R": -12.9,
+     "avg_R": -0.005
+    },
+    "period": "2020-01-31 -> 2026-12-31",
+    "last_52_weeks": {
+     "trades": 395,
+     "win_%": 31.6,
+     "total_R": -43.3,
+     "avg_R": -0.11
+    },
+    "last_13_weeks": {
+     "trades": 98,
+     "win_%": 29.6,
+     "total_R": -14.8,
+     "avg_R": -0.151
+    },
+    "beats_random_%": 99.9,
+    "pairs_positive": "1/6",
+    "per_pair": {
+     "EUR/USD": -4.0,
+     "USD/JPY": -11.7,
+     "AUD/USD": -4.2,
+     "USD/CHF": -4.3,
+     "EUR/JPY": -1.8,
+     "GBP/JPY": 13.1
+    }
+   }
+  },
+  "live_demo": {
+   "started": "2026-12-05T04:00:00Z",
+   "stats": {
+    "closed": 14,
+    "wins": 3,
+    "win_rate": 21.4,
+    "total_r": -7.35,
+    "avg_r": -0.525,
+    "pending": 2,
+    "open": 0
+   },
+   "news_check": {
+    "near_news": {
+     "closed": 2,
+     "win_rate": 50.0,
+     "total_r": -0.11
+    },
+    "away_from_news": {
+     "closed": 12,
+     "win_rate": 16.7,
+     "total_r": -7.24
+    }
+   }
+  }
+ }
+}
